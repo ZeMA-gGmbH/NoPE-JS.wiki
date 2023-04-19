@@ -16,54 +16,11 @@ M.Karkowski
 
   ↳ **`InjectableNopeGenericWrapper`**
 
-## Table of contents
-
-### Constructors
-
-- [constructor](../wiki/modules.InjectableNopeGenericWrapper#constructor)
-
-### Properties
-
-- [\_markedElements](../wiki/modules.InjectableNopeGenericWrapper#_markedelements)
-- [author](../wiki/modules.InjectableNopeGenericWrapper#author)
-- [description](../wiki/modules.InjectableNopeGenericWrapper#description)
-- [dynamicInstanceEvents](../wiki/modules.InjectableNopeGenericWrapper#dynamicinstanceevents)
-- [dynamicInstanceMethods](../wiki/modules.InjectableNopeGenericWrapper#dynamicinstancemethods)
-- [dynamicInstanceMethodsWithOptions](../wiki/modules.InjectableNopeGenericWrapper#dynamicinstancemethodswithoptions)
-- [dynamicInstanceProperties](../wiki/modules.InjectableNopeGenericWrapper#dynamicinstanceproperties)
-- [identifier](../wiki/modules.InjectableNopeGenericWrapper#identifier)
-- [uiLinks](../wiki/modules.InjectableNopeGenericWrapper#uilinks)
-- [version](../wiki/modules.InjectableNopeGenericWrapper#version)
-
-### Accessors
-
-- [events](../wiki/modules.InjectableNopeGenericWrapper#events)
-- [methods](../wiki/modules.InjectableNopeGenericWrapper#methods)
-- [properties](../wiki/modules.InjectableNopeGenericWrapper#properties)
-- [type](../wiki/modules.InjectableNopeGenericWrapper#type)
-
-### Methods
-
-- [dispose](../wiki/modules.InjectableNopeGenericWrapper#dispose)
-- [fromDescription](../wiki/modules.InjectableNopeGenericWrapper#fromdescription)
-- [getIdentifierOf](../wiki/modules.InjectableNopeGenericWrapper#getidentifierof)
-- [init](../wiki/modules.InjectableNopeGenericWrapper#init)
-- [listEvents](../wiki/modules.InjectableNopeGenericWrapper#listevents)
-- [listMethods](../wiki/modules.InjectableNopeGenericWrapper#listmethods)
-- [listProperties](../wiki/modules.InjectableNopeGenericWrapper#listproperties)
-- [registerEvent](../wiki/modules.InjectableNopeGenericWrapper#registerevent)
-- [registerMethod](../wiki/modules.InjectableNopeGenericWrapper#registermethod)
-- [registerProperty](../wiki/modules.InjectableNopeGenericWrapper#registerproperty)
-- [toDescription](../wiki/modules.InjectableNopeGenericWrapper#todescription)
-- [unregisterEvent](../wiki/modules.InjectableNopeGenericWrapper#unregisterevent)
-- [unregisterFunction](../wiki/modules.InjectableNopeGenericWrapper#unregisterfunction)
-- [unregisterProperty](../wiki/modules.InjectableNopeGenericWrapper#unregisterproperty)
-
 ## Constructors
 
 ### constructor
 
-• **new InjectableNopeGenericWrapper**(`_core`, `_observableFactory`, `_emitterFactory`)
+**new InjectableNopeGenericWrapper**(`_core`, `_observableFactory`, `_emitterFactory`)
 
 Creates an instance of NopeGenericModule.
 
@@ -83,15 +40,11 @@ NopeGenericModule
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[constructor](../wiki/modules.NopeGenericWrapper#constructor)
 
-#### Defined in
-
-[lib/module/GenericWrapper.injectable.ts:24](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/GenericWrapper.injectable.ts#L24)
-
 ## Properties
 
 ### \_markedElements
 
-• **\_markedElements**: { `accessor`: `string` ; `options`: [`IEventOptions`](../wiki/modules.IEventOptions) \| [`IServiceOptions`](../wiki/modules.IServiceOptions)<`any`\> ; `type`: ``"event"`` \| ``"method"`` \| ``"prop"``  }[]
+ **\_markedElements**: { `accessor`: `string` ; `options`: [`IEventOptions`](../wiki/modules.IEventOptions) \| [`IServiceOptions`](../wiki/modules.IServiceOptions)<`any`\> ; `type`: ``"event"`` \| ``"method"`` \| ``"prop"``  }[]
 
 Internal Element, which is used to store elements, that should be added
 automaticallay.
@@ -104,15 +57,11 @@ INopeModule
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[_markedElements](../wiki/modules.NopeGenericWrapper#_markedelements)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:152](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L152)
-
 ___
 
 ### author
 
-• **author**: [`IAuthor`](../wiki/modules.IAuthor)
+ **author**: [`IAuthor`](../wiki/modules.IAuthor)
 
 A Description of the Author. Use to Mail etc.
 
@@ -124,15 +73,11 @@ BaseModule
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[author](../wiki/modules.NopeGenericWrapper#author)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:62](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L62)
-
 ___
 
 ### description
 
-• **description**: `string`
+ **description**: `string`
 
 A Description of the Module. This is used to Describe roughly
 what the module is capable of
@@ -146,15 +91,11 @@ BaseModule
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[description](../wiki/modules.NopeGenericWrapper#description)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:54](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L54)
-
 ___
 
 ### dynamicInstanceEvents
 
-• **dynamicInstanceEvents**: `Object` = `{}`
+ **dynamicInstanceEvents**: `Object` = `{}`
 
 #### Index signature
 
@@ -164,15 +105,11 @@ ___
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[dynamicInstanceEvents](../wiki/modules.NopeGenericWrapper#dynamicinstanceevents)
 
-#### Defined in
-
-[lib/module/GenericWrapper.ts:68](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/GenericWrapper.ts#L68)
-
 ___
 
 ### dynamicInstanceMethods
 
-• **dynamicInstanceMethods**: `Object` = `{}`
+ **dynamicInstanceMethods**: `Object` = `{}`
 
 #### Index signature
 
@@ -182,15 +119,11 @@ ___
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[dynamicInstanceMethods](../wiki/modules.NopeGenericWrapper#dynamicinstancemethods)
 
-#### Defined in
-
-[lib/module/GenericWrapper.ts:62](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/GenericWrapper.ts#L62)
-
 ___
 
 ### dynamicInstanceMethodsWithOptions
 
-• **dynamicInstanceMethodsWithOptions**: `Object` = `{}`
+ **dynamicInstanceMethodsWithOptions**: `Object` = `{}`
 
 #### Index signature
 
@@ -200,15 +133,11 @@ ___
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[dynamicInstanceMethodsWithOptions](../wiki/modules.NopeGenericWrapper#dynamicinstancemethodswithoptions)
 
-#### Defined in
-
-[lib/module/GenericWrapper.ts:72](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/GenericWrapper.ts#L72)
-
 ___
 
 ### dynamicInstanceProperties
 
-• **dynamicInstanceProperties**: `Object` = `{}`
+ **dynamicInstanceProperties**: `Object` = `{}`
 
 #### Index signature
 
@@ -218,15 +147,11 @@ ___
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[dynamicInstanceProperties](../wiki/modules.NopeGenericWrapper#dynamicinstanceproperties)
 
-#### Defined in
-
-[lib/module/GenericWrapper.ts:65](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/GenericWrapper.ts#L65)
-
 ___
 
 ### identifier
 
-• **identifier**: `string`
+ **identifier**: `string`
 
 The Identifier of the Module.
 
@@ -238,29 +163,21 @@ BaseModule
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[identifier](../wiki/modules.NopeGenericWrapper#identifier)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:150](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L150)
-
 ___
 
 ### uiLinks
 
-• **uiLinks**: { `description`: `string` ; `link`: `string` ; `name`: `string`  }[]
+ **uiLinks**: { `description`: `string` ; `link`: `string` ; `name`: `string`  }[]
 
 #### Inherited from
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[uiLinks](../wiki/modules.NopeGenericWrapper#uilinks)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:176](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L176)
-
 ___
 
 ### version
 
-• **version**: [`IVersion`](../wiki/modules.IVersion)
+ **version**: [`IVersion`](../wiki/modules.IVersion)
 
 Description of the provided Version of the Module.
 
@@ -272,15 +189,11 @@ BaseModule
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[version](../wiki/modules.NopeGenericWrapper#version)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:70](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L70)
-
 ## Accessors
 
 ### events
 
-• `get` **events**(): `Object`
+`get` **events**(): `Object`
 
 Public get to receive a Description of the Properties
 
@@ -296,15 +209,11 @@ BaseModule
 
 NopeGenericWrapper.events
 
-#### Defined in
-
-[lib/module/BaseModule.ts:134](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L134)
-
 ___
 
 ### methods
 
-• `get` **methods**(): `Object`
+`get` **methods**(): `Object`
 
 Public getter for the functions
 
@@ -320,15 +229,11 @@ BaseModule
 
 NopeGenericWrapper.methods
 
-#### Defined in
-
-[lib/module/BaseModule.ts:102](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L102)
-
 ___
 
 ### properties
 
-• `get` **properties**(): `Object`
+`get` **properties**(): `Object`
 
 Public get to receive a Description of the Properties
 
@@ -344,15 +249,11 @@ BaseModule
 
 NopeGenericWrapper.properties
 
-#### Defined in
-
-[lib/module/BaseModule.ts:118](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L118)
-
 ___
 
 ### type
 
-• `get` **type**(): `string`
+`get` **type**(): `string`
 
 Return the Class Identifier.
 
@@ -364,11 +265,7 @@ Return the Class Identifier.
 
 NopeGenericWrapper.type
 
-#### Defined in
-
-[lib/module/GenericWrapper.ts:51](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/GenericWrapper.ts#L51)
-
-• `set` **type**(`value`): `void`
+`set` **type**(`value`): `void`
 
 Return the Class Identifier.
 
@@ -386,15 +283,11 @@ Return the Class Identifier.
 
 NopeGenericWrapper.type
 
-#### Defined in
-
-[lib/module/GenericWrapper.ts:58](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/GenericWrapper.ts#L58)
-
 ## Methods
 
 ### dispose
 
-▸ **dispose**(): `Promise`<`void`\>
+**dispose**(): `Promise`<`void`\>
 
 Function, which is used to unregister the element.
 
@@ -410,15 +303,11 @@ NopeBaseModule
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[dispose](../wiki/modules.NopeGenericWrapper#dispose)
 
-#### Defined in
-
-[lib/module/GenericWrapper.ts:313](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/GenericWrapper.ts#L313)
-
 ___
 
 ### fromDescription
 
-▸ **fromDescription**(`description`, `mode?`): `Promise`<`void`\>
+**fromDescription**(`description`, `mode?`): `Promise`<`void`\>
 
 Function, used to add the Attributes based on the Description.
 
@@ -441,15 +330,11 @@ NopeGenericModule
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[fromDescription](../wiki/modules.NopeGenericWrapper#fromdescription)
 
-#### Defined in
-
-[lib/module/GenericWrapper.ts:88](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/GenericWrapper.ts#L88)
-
 ___
 
 ### getIdentifierOf
 
-▸ **getIdentifierOf**(`prop_event_or_func`, `type?`): `string`
+**getIdentifierOf**(`prop_event_or_func`, `type?`): `string`
 
 Helper Function to extract the used identifiert of Property
 
@@ -474,15 +359,11 @@ NopeBaseModule
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[getIdentifierOf](../wiki/modules.NopeGenericWrapper#getidentifierof)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:528](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L528)
-
 ___
 
 ### init
 
-▸ **init**(): `Promise`<`void`\>
+**init**(): `Promise`<`void`\>
 
 An init Function. Used to initialize the Element.
 
@@ -500,15 +381,11 @@ NopeBaseModule
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[init](../wiki/modules.NopeGenericWrapper#init)
 
-#### Defined in
-
-[lib/module/GenericWrapper.ts:305](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/GenericWrapper.ts#L305)
-
 ___
 
 ### listEvents
 
-▸ **listEvents**(): `Promise`<{ `emitter`: [`INopeEventEmitter`](../wiki/eventEmitter.INopeEventEmitter)<`any`, `any`, `any`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\> ; `options`: [`IEventOptions`](../wiki/modules.IEventOptions)  }[]\>
+**listEvents**(): `Promise`<{ `emitter`: [`INopeEventEmitter`](../wiki/eventEmitter.INopeEventEmitter)<`any`, `any`, `any`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\> ; `options`: [`IEventOptions`](../wiki/modules.IEventOptions)  }[]\>
 
 Function used to list all available Properties.
 
@@ -526,15 +403,11 @@ NopeBaseModule
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[listEvents](../wiki/modules.NopeGenericWrapper#listevents)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:414](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L414)
-
 ___
 
 ### listMethods
 
-▸ **listMethods**(): `Promise`<{ `method`: <T\>(...`args`: `any`[]) => [`INopePromise`](../wiki/promises.INopePromise)<`T`, `any`\> ; `options`: `any` = null }[]\>
+**listMethods**(): `Promise`<{ `method`: <T\>(...`args`: `any`[]) => [`INopePromise`](../wiki/promises.INopePromise)<`T`, `any`\> ; `options`: `any` = null }[]\>
 
 Function to return all available Methods.
 
@@ -552,15 +425,11 @@ NopeBaseModule
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[listMethods](../wiki/modules.NopeGenericWrapper#listmethods)
 
-#### Defined in
-
-[lib/module/GenericWrapper.ts:269](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/GenericWrapper.ts#L269)
-
 ___
 
 ### listProperties
 
-▸ **listProperties**(): `Promise`<{ `observable`: [`INopeObservable`](../wiki/observables.INopeObservable)<`any`, `any`, `any`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\> ; `options`: [`IEventOptions`](../wiki/modules.IEventOptions)  }[]\>
+**listProperties**(): `Promise`<{ `observable`: [`INopeObservable`](../wiki/observables.INopeObservable)<`any`, `any`, `any`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\> ; `options`: [`IEventOptions`](../wiki/modules.IEventOptions)  }[]\>
 
 Function used to list all available Properties.
 
@@ -578,15 +447,11 @@ NopeBaseModule
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[listProperties](../wiki/modules.NopeGenericWrapper#listproperties)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:402](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L402)
-
 ___
 
 ### registerEvent
 
-▸ **registerEvent**<`T`, `S`, `G`\>(`name`, `emitter`, `options`): `Promise`<`void`\>
+**registerEvent**<`T`, `S`, `G`\>(`name`, `emitter`, `options`): `Promise`<`void`\>
 
 Helper Function to register an Event(Emitter) (a Property.)
 
@@ -620,15 +485,11 @@ NopeBaseModule
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[registerEvent](../wiki/modules.NopeGenericWrapper#registerevent)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:251](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L251)
-
 ___
 
 ### registerMethod
 
-▸ **registerMethod**(`name`, `func`, `options`): `Promise`<`void`\>
+**registerMethod**(`name`, `func`, `options`): `Promise`<`void`\>
 
 Function used to register a Method. This Method will be available in the shared network.
 
@@ -654,15 +515,11 @@ NopeBaseModule
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[registerMethod](../wiki/modules.NopeGenericWrapper#registermethod)
 
-#### Defined in
-
-[lib/module/GenericWrapper.ts:289](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/GenericWrapper.ts#L289)
-
 ___
 
 ### registerProperty
 
-▸ **registerProperty**<`T`, `S`, `G`\>(`name`, `observable`, `options`): `Promise`<`void`\>
+**registerProperty**<`T`, `S`, `G`\>(`name`, `observable`, `options`): `Promise`<`void`\>
 
 Helper Function to register an Observable (a Property.)
 
@@ -696,15 +553,11 @@ NopeBaseModule
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[registerProperty](../wiki/modules.NopeGenericWrapper#registerproperty)
 
-#### Defined in
-
-[lib/module/GenericWrapper.ts:281](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/GenericWrapper.ts#L281)
-
 ___
 
 ### toDescription
 
-▸ **toDescription**(): [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription)
+**toDescription**(): [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription)
 
 Helper function to extract an description of the Module.
 
@@ -722,15 +575,11 @@ a parsed description
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[toDescription](../wiki/modules.NopeGenericWrapper#todescription)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:620](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L620)
-
 ___
 
 ### unregisterEvent
 
-▸ **unregisterEvent**(`name`): `Promise`<`void`\>
+**unregisterEvent**(`name`): `Promise`<`void`\>
 
 Helper Function to unregister an Eventbased Property
 
@@ -754,15 +603,11 @@ NopeBaseModule
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[unregisterEvent](../wiki/modules.NopeGenericWrapper#unregisterevent)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:359](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L359)
-
 ___
 
 ### unregisterFunction
 
-▸ **unregisterFunction**(`name`): `Promise`<`void`\>
+**unregisterFunction**(`name`): `Promise`<`void`\>
 
 Unregister a Function
 
@@ -786,15 +631,11 @@ NopeBaseModule
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[unregisterFunction](../wiki/modules.NopeGenericWrapper#unregisterfunction)
 
-#### Defined in
-
-[lib/module/GenericWrapper.ts:297](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/GenericWrapper.ts#L297)
-
 ___
 
 ### unregisterProperty
 
-▸ **unregisterProperty**(`name`): `Promise`<`void`\>
+**unregisterProperty**(`name`): `Promise`<`void`\>
 
 Helper Function to unregister an Observable (a Property.)
 
@@ -817,7 +658,3 @@ NopeBaseModule
 #### Inherited from
 
 [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper).[unregisterProperty](../wiki/modules.NopeGenericWrapper#unregisterproperty)
-
-#### Defined in
-
-[lib/module/GenericWrapper.ts:301](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/GenericWrapper.ts#L301)

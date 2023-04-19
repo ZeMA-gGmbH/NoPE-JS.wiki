@@ -21,37 +21,17 @@ Central Elements are:
 - [listFiles](../wiki/helpers.files#listfiles): list files of a specific type in defined path.
 - [listFolders](../wiki/helpers.files#listfolders): list Folders in defined path.
 
-## Table of contents
-
-### Variables
-
-- [FOLDER\_SPLIT](../wiki/helpers.files#folder_split)
-
-### Functions
-
-- [createFile](../wiki/helpers.files#createfile)
-- [createPath](../wiki/helpers.files#createpath)
-- [deletePath](../wiki/helpers.files#deletepath)
-- [exists](../wiki/helpers.files#exists)
-- [listFiles](../wiki/helpers.files#listfiles)
-- [listFolders](../wiki/helpers.files#listfolders)
-- [relativePath](../wiki/helpers.files#relativepath)
-
 ## Variables
 
 ### FOLDER\_SPLIT
 
-• `Const` **FOLDER\_SPLIT**: ``"/"`` \| ``"\\"``
-
-#### Defined in
-
-[lib/helpers/fileMethods.ts:29](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/fileMethods.ts#L29)
+ `Const` **FOLDER\_SPLIT**: ``"/"`` \| ``"\\"``
 
 ## Functions
 
 ### createFile
 
-▸ **createFile**(`fileName`, `content`, `options?`): `Promise`<`string`\>
+**createFile**(`fileName`, `content`, `options?`): `Promise`<`string`\>
 
 Function to create a File
 
@@ -67,15 +47,11 @@ Function to create a File
 
 `Promise`<`string`\>
 
-#### Defined in
-
-[lib/helpers/fileMethods.ts:37](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/fileMethods.ts#L37)
-
 ___
 
 ### createPath
 
-▸ **createPath**(`path`): `Promise`<`string`\>
+**createPath**(`path`): `Promise`<`string`\>
 
 Function to create a File at a given Path. If the File or the dir doesnt exists it will be created.
 
@@ -89,15 +65,11 @@ Function to create a File at a given Path. If the File or the dir doesnt exists 
 
 `Promise`<`string`\>
 
-#### Defined in
-
-[lib/helpers/fileMethods.ts:83](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/fileMethods.ts#L83)
-
 ___
 
 ### deletePath
 
-▸ **deletePath**(`dir_path`): `Promise`<`void`\>
+**deletePath**(`dir_path`): `Promise`<`void`\>
 
 Deletes the complete Path recursevly.
 > *WARNING: * Deletes Everything in the Folder.
@@ -120,15 +92,11 @@ Furthermore the Folder Test itself is removed.
 
 `Promise`<`void`\>
 
-#### Defined in
-
-[lib/helpers/fileMethods.ts:101](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/fileMethods.ts#L101)
-
 ___
 
 ### exists
 
-▸ **exists**(`path`): `Promise`<`boolean`\>
+**exists**(`path`): `Promise`<`boolean`\>
 
 #### Parameters
 
@@ -140,15 +108,11 @@ ___
 
 `Promise`<`boolean`\>
 
-#### Defined in
-
-node_modules/@types/node/fs.d.ts:3126
-
 ___
 
 ### listFiles
 
-▸ **listFiles**(`_dir_path`, `type?`): `Promise`<`string`[]\>
+**listFiles**(`_dir_path`, `type?`): `Promise`<`string`[]\>
 
 Returns a List of File-Names.
 
@@ -167,15 +131,11 @@ Returns a List of File-Names.
 
 List containing all Files
 
-#### Defined in
-
-[lib/helpers/fileMethods.ts:156](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/fileMethods.ts#L156)
-
 ___
 
 ### listFolders
 
-▸ **listFolders**(`_dir_path`): `Promise`<`string`[]\>
+**listFolders**(`_dir_path`): `Promise`<`string`[]\>
 
 Lists all Subfolders in the given Path
 
@@ -193,15 +153,11 @@ Lists all Subfolders in the given Path
 
 Array containing all Pathes to the Subfolders
 
-#### Defined in
-
-[lib/helpers/fileMethods.ts:202](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/fileMethods.ts#L202)
-
 ___
 
 ### relativePath
 
-▸ **relativePath**(`_dirPath`, `_currentPath?`): `string`
+**relativePath**(`_dirPath`, `_currentPath?`): `string`
 
 Creates a relative Path based on the Folder where
 'node ...' was typed.
@@ -216,7 +172,3 @@ Creates a relative Path based on the Folder where
 #### Returns
 
 `string`
-
-#### Defined in
-
-[lib/helpers/fileMethods.ts:141](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/fileMethods.ts#L141)

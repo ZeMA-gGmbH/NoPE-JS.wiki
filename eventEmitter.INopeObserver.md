@@ -12,26 +12,11 @@ an [INopeEventEmitter](../wiki/eventEmitter.INopeEventEmitter) or an nope.types.
 
   ↳ **`INopeObserver`**
 
-## Table of contents
-
-### Properties
-
-- [closed](../wiki/eventEmitter.INopeObserver#closed)
-- [options](../wiki/eventEmitter.INopeObserver#options)
-
-### Methods
-
-- [add](../wiki/eventEmitter.INopeObserver#add)
-- [pause](../wiki/eventEmitter.INopeObserver#pause)
-- [remove](../wiki/eventEmitter.INopeObserver#remove)
-- [unpause](../wiki/eventEmitter.INopeObserver#unpause)
-- [unsubscribe](../wiki/eventEmitter.INopeObserver#unsubscribe)
-
 ## Properties
 
 ### closed
 
-• **closed**: `boolean`
+ **closed**: `boolean`
 
 A flag to indicate whether this Subscription has already been unsubscribed.
 
@@ -39,25 +24,17 @@ A flag to indicate whether this Subscription has already been unsubscribed.
 
 Subscription.closed
 
-#### Defined in
-
-node_modules/rxjs/dist/types/internal/Subscription.d.ts:21
-
 ___
 
 ### options
 
-• **options**: [`INopeSubscriptionOptions`](../wiki/eventEmitter.INopeSubscriptionOptions)
-
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:58](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L58)
+ **options**: [`INopeSubscriptionOptions`](../wiki/eventEmitter.INopeSubscriptionOptions)
 
 ## Methods
 
 ### add
 
-▸ **add**(`teardown`): `void`
+**add**(`teardown`): `void`
 
 Adds a finalizer to this subscription, so that finalization will be unsubscribed/called
 when this subscription is unsubscribed. If this subscription is already [#closed](../wiki/eventEmitter),
@@ -88,15 +65,11 @@ will need to be removed manually with [#remove](../wiki/eventEmitter)
 
 Subscription.add
 
-#### Defined in
-
-node_modules/rxjs/dist/types/internal/Subscription.d.ts:58
-
 ___
 
 ### pause
 
-▸ **pause**(): `void`
+**pause**(): `void`
 
 Pauses the Subscription
 
@@ -104,15 +77,11 @@ Pauses the Subscription
 
 `void`
 
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:62](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L62)
-
 ___
 
 ### remove
 
-▸ **remove**(`teardown`): `void`
+**remove**(`teardown`): `void`
 
 Removes a finalizer from this subscription that was previously added with the [#add](../wiki/eventEmitter) method.
 
@@ -139,15 +108,11 @@ All finalizer instances are removed to free up memory upon unsubscription.
 
 Subscription.remove
 
-#### Defined in
-
-node_modules/rxjs/dist/types/internal/Subscription.d.ts:92
-
 ___
 
 ### unpause
 
-▸ **unpause**(): `void`
+**unpause**(): `void`
 
 Unpauses the Subscription
 
@@ -155,15 +120,11 @@ Unpauses the Subscription
 
 `void`
 
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:66](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L66)
-
 ___
 
 ### unsubscribe
 
-▸ **unsubscribe**(): `void`
+**unsubscribe**(): `void`
 
 Disposes the resources held by the subscription. May, for instance, cancel
 an ongoing Observable execution or cancel any other type of work that
@@ -176,7 +137,3 @@ started when the Subscription was created.
 #### Inherited from
 
 Subscription.unsubscribe
-
-#### Defined in
-
-node_modules/rxjs/dist/types/internal/Subscription.d.ts:39

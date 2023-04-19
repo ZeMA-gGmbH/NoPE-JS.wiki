@@ -2,21 +2,15 @@
 
 [dispatcher](../wiki/dispatcher).instanceManager
 
-## Table of contents
-
-### Classes
+## Classes
 
 - [NopeInstanceManager](../wiki/dispatcher.instanceManager.NopeInstanceManager)
-
-### Functions
-
-- [generateAssignmentChecker](../wiki/dispatcher.instanceManager#generateassignmentchecker)
 
 ## Functions
 
 ### generateAssignmentChecker
 
-▸ **generateAssignmentChecker**(`selector`, `core`): [`TValidAsssignmentChecker`](../wiki/types.nope#tvalidasssignmentchecker)
+**generateAssignmentChecker**(`selector`, `core`): [`TValidAsssignmentChecker`](../wiki/types.nope#tvalidasssignmentchecker)
 
 A Helper Function, to generate the Basic selector Functions.
 
@@ -36,7 +30,3 @@ M.Karkowski
 #### Returns
 
 [`TValidAsssignmentChecker`](../wiki/types.nope#tvalidasssignmentchecker)
-
-#### Defined in
-
-[lib/dispatcher/InstanceManager/assignmentCheckers.ts:25](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/dispatcher/InstanceManager/assignmentCheckers.ts#L25)

@@ -8,33 +8,17 @@ Helper Entry for a Radio Menu Entry
 
 IRadioMenuItemDescription
 
-## Table of contents
-
-### Properties
-
-- [checked](../wiki/types.ui.layout.IRadioMenuItemDescription#checked)
-- [disabled](../wiki/types.ui.layout.IRadioMenuItemDescription#disabled)
-- [icon](../wiki/types.ui.layout.IRadioMenuItemDescription#icon)
-- [id](../wiki/types.ui.layout.IRadioMenuItemDescription#id)
-- [img](../wiki/types.ui.layout.IRadioMenuItemDescription#img)
-- [selected](../wiki/types.ui.layout.IRadioMenuItemDescription#selected)
-- [text](../wiki/types.ui.layout.IRadioMenuItemDescription#text)
-
 ## Properties
 
 ### checked
 
-• `Optional` **checked**: `boolean`
-
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:204](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L204)
+ `Optional` **checked**: `boolean`
 
 ___
 
 ### disabled
 
-• `Optional` **disabled**: `boolean`
+ `Optional` **disabled**: `boolean`
 
 Option, to disable the entry.
 
@@ -42,15 +26,11 @@ Option, to disable the entry.
 
 IRadioMenuItemDescription
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:202](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L202)
-
 ___
 
 ### icon
 
-• `Optional` **icon**: `string`
+ `Optional` **icon**: `string`
 
 An icon, which will be rendered.
 
@@ -58,25 +38,17 @@ An icon, which will be rendered.
 
 IRadioMenuItemDescription
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:188](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L188)
-
 ___
 
 ### id
 
-• **id**: `string`
-
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:174](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L174)
+ **id**: `string`
 
 ___
 
 ### img
 
-• `Optional` **img**: `string`
+ `Optional` **img**: `string`
 
 An image instead of the icon.
 
@@ -84,32 +56,20 @@ An image instead of the icon.
 
 IRadioMenuItemDescription
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:195](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L195)
-
 ___
 
 ### selected
 
-• `Optional` **selected**: `boolean`
-
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:205](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L205)
+ `Optional` **selected**: `boolean`
 
 ___
 
 ### text
 
-• `Optional` **text**: `string`
+ `Optional` **text**: `string`
 
 Text of the Radio element. It will usally be render next to the icon
 
 **`Memberof`**
 
 IRadioMenuItemDescription
-
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:181](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L181)

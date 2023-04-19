@@ -8,28 +8,15 @@ Default Emitter, which will be used
 
 IEmitter
 
-## Table of contents
-
-### Properties
-
-- [getMaxListeners](../wiki/types.nope.IEmitter#getmaxlisteners)
-- [setMaxListeners](../wiki/types.nope.IEmitter#setmaxlisteners)
-
-### Methods
-
-- [emit](../wiki/types.nope.IEmitter#emit)
-- [off](../wiki/types.nope.IEmitter#off)
-- [on](../wiki/types.nope.IEmitter#on)
-
 ## Properties
 
 ### getMaxListeners
 
-• `Optional` **getMaxListeners**: () => `number`
+ `Optional` **getMaxListeners**: () => `number`
 
 #### Type declaration
 
-▸ (): `number`
+(): `number`
 
 Sometimes the max amount of emitters is limited. This
 function returns this amount
@@ -38,19 +25,15 @@ function returns this amount
 
 `number`
 
-#### Defined in
-
-[lib/types/nope/nopeCommunication.interface.ts:44](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCommunication.interface.ts#L44)
-
 ___
 
 ### setMaxListeners
 
-• `Optional` **setMaxListeners**: (`n`: `number`) => `void`
+ `Optional` **setMaxListeners**: (`n`: `number`) => `void`
 
 #### Type declaration
 
-▸ (`n`): `void`
+(`n`): `void`
 
 Sometimes the max amount of emitters is limited. This
 function uüdates this amount.
@@ -65,15 +48,11 @@ function uüdates this amount.
 
 `void`
 
-#### Defined in
-
-[lib/types/nope/nopeCommunication.interface.ts:51](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCommunication.interface.ts#L51)
-
 ## Methods
 
 ### emit
 
-▸ **emit**(`event`, `...args`): `boolean`
+**emit**(`event`, `...args`): `boolean`
 
 Function to emit an event
 
@@ -88,15 +67,11 @@ Function to emit an event
 
 `boolean`
 
-#### Defined in
-
-[lib/types/nope/nopeCommunication.interface.ts:38](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCommunication.interface.ts#L38)
-
 ___
 
 ### off
 
-▸ **off**(`event`, `listener`): [`IEmitter`](../wiki/types.nope.IEmitter)
+**off**(`event`, `listener`): [`IEmitter`](../wiki/types.nope.IEmitter)
 
 Method to unsubscribe to events
 
@@ -111,15 +86,11 @@ Method to unsubscribe to events
 
 [`IEmitter`](../wiki/types.nope.IEmitter)
 
-#### Defined in
-
-[lib/types/nope/nopeCommunication.interface.ts:32](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCommunication.interface.ts#L32)
-
 ___
 
 ### on
 
-▸ **on**(`event`, `listener`): [`IEmitter`](../wiki/types.nope.IEmitter)
+**on**(`event`, `listener`): [`IEmitter`](../wiki/types.nope.IEmitter)
 
 Method to subscribe to events
 
@@ -133,7 +104,3 @@ Method to subscribe to events
 #### Returns
 
 [`IEmitter`](../wiki/types.nope.IEmitter)
-
-#### Defined in
-
-[lib/types/nope/nopeCommunication.interface.ts:26](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCommunication.interface.ts#L26)

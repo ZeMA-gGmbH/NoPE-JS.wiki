@@ -14,84 +14,41 @@ Helper Class to Build an inversify Container.
 
   ↳ **`NopePackageLoader`**
 
-## Table of contents
-
-### Constructors
-
-- [constructor](../wiki/loader.NopePackageLoader#constructor)
-
-### Properties
-
-- [\_logger](../wiki/loader.NopePackageLoader#_logger)
-- [availableElements](../wiki/loader.NopePackageLoader#availableelements)
-- [container](../wiki/loader.NopePackageLoader#container)
-- [packages](../wiki/loader.NopePackageLoader#packages)
-
-### Accessors
-
-- [activationHandlers](../wiki/loader.NopePackageLoader#activationhandlers)
-- [dispatcher](../wiki/loader.NopePackageLoader#dispatcher)
-
-### Methods
-
-- [addActivationHandler](../wiki/loader.NopePackageLoader#addactivationhandler)
-- [addContainers](../wiki/loader.NopePackageLoader#addcontainers)
-- [addDecoratedElements](../wiki/loader.NopePackageLoader#adddecoratedelements)
-- [addDescription](../wiki/loader.NopePackageLoader#adddescription)
-- [addPackage](../wiki/loader.NopePackageLoader#addpackage)
-- [dispose](../wiki/loader.NopePackageLoader#dispose)
-- [generateInstances](../wiki/loader.NopePackageLoader#generateinstances)
-- [loadPackageFile](../wiki/loader.NopePackageLoader#loadpackagefile)
-- [provideLinkedServices](../wiki/loader.NopePackageLoader#providelinkedservices)
-- [reset](../wiki/loader.NopePackageLoader#reset)
-
 ## Constructors
 
 ### constructor
 
-• **new NopePackageLoader**()
+**new NopePackageLoader**()
 
 #### Inherited from
 
 NopePackageLoader.constructor
 
-#### Defined in
-
-[lib/loader/nopePackageLoader.ts:512](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/nopePackageLoader.ts#L512)
-
 ## Properties
 
 ### \_logger
 
-• **\_logger**: [`ILogger`](../wiki/logger.ILogger)
+ **\_logger**: [`ILogger`](../wiki/logger.ILogger)
 
 #### Inherited from
 
 NopePackageLoader.\_logger
 
-#### Defined in
-
-[lib/loader/nopePackageLoader.ts:44](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/nopePackageLoader.ts#L44)
-
 ___
 
 ### availableElements
 
-• **availableElements**: [`IClassDescriptor`](../wiki/types.nope.IClassDescriptor)<[`INopeModule`](../wiki/modules.INopeModule)\>[]
+ **availableElements**: [`IClassDescriptor`](../wiki/types.nope.IClassDescriptor)<[`INopeModule`](../wiki/modules.INopeModule)\>[]
 
 #### Inherited from
 
 NopePackageLoader.availableElements
 
-#### Defined in
-
-[lib/loader/nopePackageLoader.ts:111](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/nopePackageLoader.ts#L111)
-
 ___
 
 ### container
 
-• **container**: `Container`
+ **container**: `Container`
 
 The Inversify-Container see https://github.com/inversify/InversifyJS
 
@@ -103,15 +60,11 @@ NopePackageLoader
 
 NopePackageLoader.container
 
-#### Defined in
-
-[lib/loader/nopePackageLoader.ts:499](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/nopePackageLoader.ts#L499)
-
 ___
 
 ### packages
 
-• **packages**: `Object` = `{}`
+ **packages**: `Object` = `{}`
 
 #### Index signature
 
@@ -121,15 +74,11 @@ ___
 
 NopePackageLoader.packages
 
-#### Defined in
-
-[lib/loader/nopePackageLoader.ts:516](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/nopePackageLoader.ts#L516)
-
 ## Accessors
 
 ### activationHandlers
 
-• `get` **activationHandlers**(): [`INopeActivationHanlder`](../wiki/types.nope#inopeactivationhanlder)[]
+`get` **activationHandlers**(): [`INopeActivationHanlder`](../wiki/types.nope#inopeactivationhanlder)[]
 
 #### Returns
 
@@ -139,15 +88,11 @@ NopePackageLoader.packages
 
 NopePackageLoader.activationHandlers
 
-#### Defined in
-
-[lib/loader/nopePackageLoader.ts:46](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/nopePackageLoader.ts#L46)
-
 ___
 
 ### dispatcher
 
-• `get` **dispatcher**(): [`INopeDispatcher`](../wiki/dispatcher.INopeDispatcher)
+`get` **dispatcher**(): [`INopeDispatcher`](../wiki/dispatcher.INopeDispatcher)
 
 #### Returns
 
@@ -157,15 +102,11 @@ ___
 
 NopePackageLoader.dispatcher
 
-#### Defined in
-
-[lib/loader/nopePackageLoader.ts:75](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/nopePackageLoader.ts#L75)
-
 ## Methods
 
 ### addActivationHandler
 
-▸ **addActivationHandler**(`func`): `Promise`<`void`\>
+**addActivationHandler**(`func`): `Promise`<`void`\>
 
 Adds an Activation Handler. (Those are called, after an Object has been created)
 
@@ -187,15 +128,11 @@ NopePackageLoader
 
 NopePackageLoader.addActivationHandler
 
-#### Defined in
-
-[lib/loader/nopePackageLoader.ts:56](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/nopePackageLoader.ts#L56)
-
 ___
 
 ### addContainers
 
-▸ **addContainers**(`container`): `void`
+**addContainers**(`container`): `void`
 
 Adds the Container to the given Container.
 
@@ -217,15 +154,11 @@ NopePackageLoader
 
 NopePackageLoader.addContainers
 
-#### Defined in
-
-[lib/loader/nopePackageLoader.ts:90](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/nopePackageLoader.ts#L90)
-
 ___
 
 ### addDecoratedElements
 
-▸ **addDecoratedElements**(`options?`): `Promise`<`void`\>
+**addDecoratedElements**(`options?`): `Promise`<`void`\>
 
 Function to load all decorated elements with the decorators `exportAsNopeService`
 
@@ -246,15 +179,11 @@ Function to load all decorated elements with the decorators `exportAsNopeService
 
 NopePackageLoader.addDecoratedElements
 
-#### Defined in
-
-[lib/loader/nopePackageLoader.ts:735](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/nopePackageLoader.ts#L735)
-
 ___
 
 ### addDescription
 
-▸ **addDescription**(`_elements`, `_instance?`): `Promise`<`void`\>
+**addDescription**(`_elements`, `_instance?`): `Promise`<`void`\>
 
 Method to add an Element to the Build
 
@@ -277,15 +206,11 @@ NopePackageLoader
 
 NopePackageLoader.addDescription
 
-#### Defined in
-
-[lib/loader/nopePackageLoader.ts:184](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/nopePackageLoader.ts#L184)
-
 ___
 
 ### addPackage
 
-▸ **addPackage**(`element`): `Promise`<`void`\>
+**addPackage**(`element`): `Promise`<`void`\>
 
 Loader Function. This function will register all provided functions,
 create the desired instances. Additionally it will add all descriptors.
@@ -308,15 +233,11 @@ NopePackageLoader
 
 NopePackageLoader.addPackage
 
-#### Defined in
-
-[lib/loader/nopePackageLoader.ts:527](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/nopePackageLoader.ts#L527)
-
 ___
 
 ### dispose
 
-▸ **dispose**(): `Promise`<`void`\>
+**dispose**(): `Promise`<`void`\>
 
 #### Returns
 
@@ -326,15 +247,11 @@ ___
 
 NopePackageLoader.dispose
 
-#### Defined in
-
-[lib/loader/nopePackageLoader.ts:808](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/nopePackageLoader.ts#L808)
-
 ___
 
 ### generateInstances
 
-▸ **generateInstances**(`testRequirements?`): `Promise`<`void`\>
+**generateInstances**(`testRequirements?`): `Promise`<`void`\>
 
 Function to initialize all the instances.
 
@@ -356,15 +273,11 @@ NopePackageLoader
 
 NopePackageLoader.generateInstances
 
-#### Defined in
-
-[lib/loader/nopePackageLoader.ts:619](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/nopePackageLoader.ts#L619)
-
 ___
 
 ### loadPackageFile
 
-▸ **loadPackageFile**(`path`, `useAutostart?`, `useInstance?`): `Promise`<`void`\>
+**loadPackageFile**(`path`, `useAutostart?`, `useInstance?`): `Promise`<`void`\>
 
 A Method, to load a package file, located at the given path.
 
@@ -380,15 +293,11 @@ A Method, to load a package file, located at the given path.
 
 `Promise`<`void`\>
 
-#### Defined in
-
-[lib/loader/nopePackageLoader.nodejs.ts:28](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/nopePackageLoader.nodejs.ts#L28)
-
 ___
 
 ### provideLinkedServices
 
-▸ **provideLinkedServices**(): `Promise`<`void`\>
+**provideLinkedServices**(): `Promise`<`void`\>
 
 Helper to provide all linked services.
 
@@ -400,15 +309,11 @@ Helper to provide all linked services.
 
 NopePackageLoader.provideLinkedServices
 
-#### Defined in
-
-[lib/loader/nopePackageLoader.ts:712](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/nopePackageLoader.ts#L712)
-
 ___
 
 ### reset
 
-▸ **reset**(): `Promise`<`void`\>
+**reset**(): `Promise`<`void`\>
 
 #### Returns
 
@@ -417,7 +322,3 @@ ___
 #### Inherited from
 
 NopePackageLoader.reset
-
-#### Defined in
-
-[lib/loader/nopePackageLoader.ts:501](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/nopePackageLoader.ts#L501)

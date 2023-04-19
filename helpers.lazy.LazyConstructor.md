@@ -21,22 +21,11 @@ Type of the Instance
 | :------ | :------ |
 | `T` | Args which are required to Construct an Instance |
 
-## Table of contents
-
-### Constructors
-
-- [constructor](../wiki/helpers.lazy.LazyConstructor#constructor)
-
-### Methods
-
-- [createInstance](../wiki/helpers.lazy.LazyConstructor#createinstance)
-- [releaseInstance](../wiki/helpers.lazy.LazyConstructor#releaseinstance)
-
 ## Constructors
 
 ### constructor
 
-• **new LazyConstructor**<`T`\>(`_ctor`)
+**new LazyConstructor**<`T`\>(`_ctor`)
 
 Creates an instance of LazyConstructor.
 
@@ -56,15 +45,11 @@ LazyConstructor
 | :------ | :------ |
 | `_ctor` | (...`arggs`: `any`[]) => `T` |
 
-#### Defined in
-
-[lib/helpers/lazyMethods.ts:29](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/lazyMethods.ts#L29)
-
 ## Methods
 
 ### createInstance
 
-▸ **createInstance**(`...args`): `T`
+**createInstance**(`...args`): `T`
 
 Creates a new Instance and tries to use an already existing
 one if possible.
@@ -85,15 +70,11 @@ LazyConstructor
 
 new Object
 
-#### Defined in
-
-[lib/helpers/lazyMethods.ts:39](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/lazyMethods.ts#L39)
-
 ___
 
 ### releaseInstance
 
-▸ **releaseInstance**(`instance`): `void`
+**releaseInstance**(`instance`): `void`
 
 Releases a used Instance. Thereby it could be
 used again.
@@ -111,7 +92,3 @@ LazyConstructor
 #### Returns
 
 `void`
-
-#### Defined in
-
-[lib/helpers/lazyMethods.ts:61](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/lazyMethods.ts#L61)

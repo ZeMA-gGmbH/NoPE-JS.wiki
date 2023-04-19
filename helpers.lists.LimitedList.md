@@ -12,37 +12,11 @@ will be removed.
 | :------ |
 | `T` |
 
-## Table of contents
-
-### Constructors
-
-- [constructor](../wiki/helpers.lists.LimitedList#constructor)
-
-### Properties
-
-- [maxLength](../wiki/helpers.lists.LimitedList#maxlength)
-
-### Accessors
-
-- [currentPointer](../wiki/helpers.lists.LimitedList#currentpointer)
-- [length](../wiki/helpers.lists.LimitedList#length)
-
-### Methods
-
-- [current](../wiki/helpers.lists.LimitedList#current)
-- [first](../wiki/helpers.lists.LimitedList#first)
-- [forEach](../wiki/helpers.lists.LimitedList#foreach)
-- [last](../wiki/helpers.lists.LimitedList#last)
-- [next](../wiki/helpers.lists.LimitedList#next)
-- [pop](../wiki/helpers.lists.LimitedList#pop)
-- [previous](../wiki/helpers.lists.LimitedList#previous)
-- [push](../wiki/helpers.lists.LimitedList#push)
-
 ## Constructors
 
 ### constructor
 
-• **new LimitedList**<`T`\>(`maxLength`)
+**new LimitedList**<`T`\>(`maxLength`)
 
 #### Type parameters
 
@@ -56,25 +30,17 @@ will be removed.
 | :------ | :------ |
 | `maxLength` | `number` |
 
-#### Defined in
-
-[lib/helpers/lists.ts:114](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/lists.ts#L114)
-
 ## Properties
 
 ### maxLength
 
-• **maxLength**: `number`
-
-#### Defined in
-
-[lib/helpers/lists.ts:114](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/lists.ts#L114)
+ **maxLength**: `number`
 
 ## Accessors
 
 ### currentPointer
 
-• `get` **currentPointer**(): `number`
+`get` **currentPointer**(): `number`
 
 Gets the current pointer.
 
@@ -86,15 +52,11 @@ LimitedList
 
 `number`
 
-#### Defined in
-
-[lib/helpers/lists.ts:158](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/lists.ts#L158)
-
 ___
 
 ### length
 
-• `get` **length**(): `number`
+`get` **length**(): `number`
 
 Contains the Length of the list.
 
@@ -106,15 +68,11 @@ LimitedList
 
 `number`
 
-#### Defined in
-
-[lib/helpers/lists.ts:148](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/lists.ts#L148)
-
 ## Methods
 
 ### current
 
-▸ **current**(): `T`
+**current**(): `T`
 
 Returns the current item, the pointer is showing at.
 
@@ -122,15 +80,11 @@ Returns the current item, the pointer is showing at.
 
 `T`
 
-#### Defined in
-
-[lib/helpers/lists.ts:211](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/lists.ts#L211)
-
 ___
 
 ### first
 
-▸ **first**(): `T`
+**first**(): `T`
 
 Returns the Pointer to the first item.
 
@@ -138,15 +92,11 @@ Returns the Pointer to the first item.
 
 `T`
 
-#### Defined in
-
-[lib/helpers/lists.ts:176](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/lists.ts#L176)
-
 ___
 
 ### forEach
 
-▸ **forEach**(`callbackFn`, `thisArg?`): `void`
+**forEach**(`callbackFn`, `thisArg?`): `void`
 
 Helper to iterate over all items.
 
@@ -161,43 +111,31 @@ Helper to iterate over all items.
 
 `void`
 
-#### Defined in
-
-[lib/helpers/lists.ts:253](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/lists.ts#L253)
-
 ___
 
 ### last
 
-▸ **last**(): `T`
+**last**(): `T`
 
 #### Returns
 
 `T`
-
-#### Defined in
-
-[lib/helpers/lists.ts:162](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/lists.ts#L162)
 
 ___
 
 ### next
 
-▸ **next**(): `T`
+**next**(): `T`
 
 #### Returns
 
 `T`
 
-#### Defined in
-
-[lib/helpers/lists.ts:221](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/lists.ts#L221)
-
 ___
 
 ### pop
 
-▸ **pop**(`current?`): `T`
+**pop**(`current?`): `T`
 
 Pops the last element. If there is no element undefined is returned.
 
@@ -213,15 +151,11 @@ Pops the last element. If there is no element undefined is returned.
 
 The last element.
 
-#### Defined in
-
-[lib/helpers/lists.ts:235](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/lists.ts#L235)
-
 ___
 
 ### previous
 
-▸ **previous**(): `T`
+**previous**(): `T`
 
 Returns the last item. Adapts the pointer and the
 current item is the last item.
@@ -237,15 +171,11 @@ example:
 
 The last element.
 
-#### Defined in
-
-[lib/helpers/lists.ts:197](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/lists.ts#L197)
-
 ___
 
 ### push
 
-▸ **push**(`data`): `number`
+**push**(`data`): `number`
 
 Adds Data to the Stack. The Pointer is getting adapted.
 
@@ -262,7 +192,3 @@ LimitedList
 #### Returns
 
 `number`
-
-#### Defined in
-
-[lib/helpers/lists.ts:126](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/lists.ts#L126)

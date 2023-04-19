@@ -219,26 +219,19 @@ setTimeout(() => $$.done(), 5000);
 >       removed = []
 >```
 
-## Table of contents
-
-### Classes
+## Classes
 
 - [NopeConnectivityManager](../wiki/dispatcher.connectivityManager.NopeConnectivityManager)
 
-### Interfaces
+## Interfaces
 
 - [INopeConnectivityManager](../wiki/dispatcher.connectivityManager.INopeConnectivityManager)
-
-### Type Aliases
-
-- [INopeINopeConnectivityOptions](../wiki/dispatcher.connectivityManager#inopeinopeconnectivityoptions)
-- [INopeINopeConnectivityTimeOptions](../wiki/dispatcher.connectivityManager#inopeinopeconnectivitytimeoptions)
 
 ## Type Aliases
 
 ### INopeINopeConnectivityOptions
 
-Ƭ **INopeINopeConnectivityOptions**: `Object`
+ **INopeINopeConnectivityOptions**: `Object`
 
 #### Type declaration
 
@@ -249,15 +242,11 @@ setTimeout(() => $$.done(), 5000);
 | `logger?` | [`ValidLoggerDefinition`](../wiki/logger#validloggerdefinition) | A Specific logger which should be used. **`Author`** M.Karkowski |
 | `timeouts?` | `Partial`<[`INopeINopeConnectivityTimeOptions`](../wiki/dispatcher.connectivityManager#inopeinopeconnectivitytimeoptions)\> | Timeout Definitions. These are relevant, to determine alive, slow, dead, ... dispatchers. **`Author`** M.Karkowski |
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:199](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L199)
-
 ___
 
 ### INopeINopeConnectivityTimeOptions
 
-Ƭ **INopeINopeConnectivityTimeOptions**: `Object`
+ **INopeINopeConnectivityTimeOptions**: `Object`
 
 #### Type declaration
 
@@ -269,7 +258,3 @@ ___
 | `sendAliveInterval` | `number` | Interval for the alive message given in [ms]. If "0" is provided, no alive messages are provided **`Author`** M.Karkowski |
 | `slow` | `number` | Amount of Time, after which an external dispatcher is declared as slow. The value is given in [ms] **`Author`** M.Karkowski |
 | `warn` | `number` | Time, after which an warning is given. The value is given in [ms] **`Author`** M.Karkowski |
-
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:145](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L145)

@@ -2,21 +2,11 @@
 
 [helpers](../wiki/helpers).schema
 
-## Table of contents
-
-### Functions
-
-- [flattenSchema](../wiki/helpers.schema#flattenschema)
-- [isJsonSchema](../wiki/helpers.schema#isjsonschema)
-- [nestSchema](../wiki/helpers.schema#nestschema)
-- [reduceSchema](../wiki/helpers.schema#reduceschema)
-- [schemaGetDefinition](../wiki/helpers.schema#schemagetdefinition)
-
 ## Functions
 
 ### flattenSchema
 
-▸ **flattenSchema**(`schema`, `prePath?`, `postPath?`, `splitChar?`, `definitions?`): [`IJsonSchema`](../wiki/types.IJsonSchema)
+**flattenSchema**(`schema`, `prePath?`, `postPath?`, `splitChar?`, `definitions?`): [`IJsonSchema`](../wiki/types.IJsonSchema)
 
 A Helper to flatten a schema. This will add additional "$ref" items instead of nested items.
 This will perhaps help to reduce the amount of data.
@@ -43,15 +33,11 @@ M.Karkowski
 
 The Adapted Item.
 
-#### Defined in
-
-[lib/helpers/jsonSchemaMethods.ts:82](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/jsonSchemaMethods.ts#L82)
-
 ___
 
 ### isJsonSchema
 
-▸ **isJsonSchema**(`schema`): `boolean`
+**isJsonSchema**(`schema`): `boolean`
 
 A Helper Function, to test, if the given schema is a JSON Schema or whether it contains a method description
 
@@ -65,15 +51,11 @@ A Helper Function, to test, if the given schema is a JSON Schema or whether it c
 
 `boolean`
 
-#### Defined in
-
-[lib/helpers/jsonSchemaMethods.ts:389](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/jsonSchemaMethods.ts#L389)
-
 ___
 
 ### nestSchema
 
-▸ **nestSchema**(`schema`): [`IJsonSchema`](../wiki/types.IJsonSchema)
+**nestSchema**(`schema`): [`IJsonSchema`](../wiki/types.IJsonSchema)
 
 Function to Flatten a JSON-Schema.
 
@@ -87,15 +69,11 @@ Function to Flatten a JSON-Schema.
 
 [`IJsonSchema`](../wiki/types.IJsonSchema)
 
-#### Defined in
-
-[lib/helpers/jsonSchemaMethods.ts:22](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/jsonSchemaMethods.ts#L22)
-
 ___
 
 ### reduceSchema
 
-▸ **reduceSchema**(`schema`, `getName?`): [`IJsonSchema`](../wiki/types.IJsonSchema)
+**reduceSchema**(`schema`, `getName?`): [`IJsonSchema`](../wiki/types.IJsonSchema)
 
 Helper Function to reduce the Schema and remove multiple definitions.
 
@@ -110,15 +88,11 @@ Helper Function to reduce the Schema and remove multiple definitions.
 
 [`IJsonSchema`](../wiki/types.IJsonSchema)
 
-#### Defined in
-
-[lib/helpers/jsonSchemaMethods.ts:279](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/jsonSchemaMethods.ts#L279)
-
 ___
 
 ### schemaGetDefinition
 
-▸ **schemaGetDefinition**(`schema`, `reference`): `any`
+**schemaGetDefinition**(`schema`, `reference`): `any`
 
 Function to get a Schemas Definition
 
@@ -132,7 +106,3 @@ Function to get a Schemas Definition
 #### Returns
 
 `any`
-
-#### Defined in
-
-[lib/helpers/jsonSchemaMethods.ts:65](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/jsonSchemaMethods.ts#L65)

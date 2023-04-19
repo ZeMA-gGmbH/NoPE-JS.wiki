@@ -2,8 +2,6 @@
 
 [helpers](../wiki/helpers).taskQueues
 
-## Table of contents
-
-### Classes
+## Classes
 
 - [ParallelPriorityTaskQueue](../wiki/helpers.taskQueues.ParallelPriorityTaskQueue)

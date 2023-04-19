@@ -2,36 +2,22 @@
 
 [helpers](../wiki/helpers).cli
 
-## Table of contents
-
-### Interfaces
+## Interfaces
 
 - [IChoice](../wiki/helpers.cli.IChoice)
 - [ICliMenu](../wiki/helpers.cli.ICliMenu)
-
-### Type Aliases
-
-- [TMenuDefinition](../wiki/helpers.cli#tmenudefinition)
-
-### Functions
-
-- [createInteractiveMenu](../wiki/helpers.cli#createinteractivemenu)
 
 ## Type Aliases
 
 ### TMenuDefinition
 
-Ƭ **TMenuDefinition**: ([`IChoice`](../wiki/helpers.cli.IChoice) \| [`ICliMenu`](../wiki/helpers.cli.ICliMenu))[]
-
-#### Defined in
-
-[lib/helpers/cli.ts:26](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/cli.ts#L26)
+ **TMenuDefinition**: ([`IChoice`](../wiki/helpers.cli.IChoice) \| [`ICliMenu`](../wiki/helpers.cli.ICliMenu))[]
 
 ## Functions
 
 ### createInteractiveMenu
 
-▸ **createInteractiveMenu**(`menu`, `options?`): `Promise`<`void`\>
+**createInteractiveMenu**(`menu`, `options?`): `Promise`<`void`\>
 
 Helper to create an interactive menu using Inquirer.
 Therefore definition of the menu is required. Once,
@@ -53,7 +39,3 @@ option to leave the app.
 #### Returns
 
 `Promise`<`void`\>
-
-#### Defined in
-
-[lib/helpers/cli.ts:40](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/cli.ts#L40)

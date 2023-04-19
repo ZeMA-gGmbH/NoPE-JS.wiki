@@ -36,137 +36,82 @@ IBaseElement
 
   ↳ [`ITextColor`](../wiki/types.ui.layout.ITextColor)
 
-## Table of contents
-
-### Properties
-
-- [count](../wiki/types.ui.layout.IBaseElement#count)
-- [disabled](../wiki/types.ui.layout.IBaseElement#disabled)
-- [hidden](../wiki/types.ui.layout.IBaseElement#hidden)
-- [id](../wiki/types.ui.layout.IBaseElement#id)
-- [onClick](../wiki/types.ui.layout.IBaseElement#onclick)
-- [onRefresh](../wiki/types.ui.layout.IBaseElement#onrefresh)
-- [style](../wiki/types.ui.layout.IBaseElement#style)
-- [text](../wiki/types.ui.layout.IBaseElement#text)
-- [tooltip](../wiki/types.ui.layout.IBaseElement#tooltip)
-- [type](../wiki/types.ui.layout.IBaseElement#type)
-
 ## Properties
 
 ### count
 
-• `Optional` **count**: `number`
+ `Optional` **count**: `number`
 
 Badge to be rendered as counter (number)
-
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:104](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L104)
 
 ___
 
 ### disabled
 
-• `Optional` **disabled**: `boolean`
+ `Optional` **disabled**: `boolean`
 
 Flag to disable the Element
-
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:86](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L86)
 
 ___
 
 ### hidden
 
-• `Optional` **hidden**: `boolean`
+ `Optional` **hidden**: `boolean`
 
 Flag to hide the element.
-
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:92](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L92)
 
 ___
 
 ### id
 
-• **id**: `string`
+ **id**: `string`
 
 Id of the Element
-
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:80](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L80)
 
 ___
 
 ### onClick
 
-• `Optional` **onClick**: [`ICallback`](../wiki/types.ui.layout#icallback)<`D`\>
+ `Optional` **onClick**: [`ICallback`](../wiki/types.ui.layout#icallback)<`D`\>
 
 Callback which will be called, on clicking the element
-
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:120](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L120)
 
 ___
 
 ### onRefresh
 
-• `Optional` **onRefresh**: [`ICallback`](../wiki/types.ui.layout#icallback)<`D`\>
+ `Optional` **onRefresh**: [`ICallback`](../wiki/types.ui.layout#icallback)<`D`\>
 
 Callback which will be called, on refresing (rerendering) the element
-
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:124](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L124)
 
 ___
 
 ### style
 
-• `Optional` **style**: `string`
+ `Optional` **style**: `string`
 
 Style sheet
-
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:100](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L100)
 
 ___
 
 ### text
 
-• `Optional` **text**: `string` \| (`item`: `any`) => `string`
+ `Optional` **text**: `string` \| (`item`: `any`) => `string`
 
 Text to render
-
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:96](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L96)
 
 ___
 
 ### tooltip
 
-• `Optional` **tooltip**: `string`
+ `Optional` **tooltip**: `string`
 
 A Tooltip, which will be renderd on hovering.
-
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:116](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L116)
 
 ___
 
 ### type
 
-• `Optional` **type**: `string`
+ `Optional` **type**: `string`
 
 The Type. This will be overwritten by the elements.
-
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:110](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L110)

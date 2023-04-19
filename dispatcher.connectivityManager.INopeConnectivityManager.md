@@ -40,37 +40,11 @@ of the master is based on the operation time and the connection time.
 
 - [`NopeConnectivityManager`](../wiki/dispatcher.connectivityManager.NopeConnectivityManager)
 
-## Table of contents
-
-### Properties
-
-- [connectedSince](../wiki/dispatcher.connectivityManager.INopeConnectivityManager#connectedsince)
-- [dispatchers](../wiki/dispatcher.connectivityManager.INopeConnectivityManager#dispatchers)
-- [id](../wiki/dispatcher.connectivityManager.INopeConnectivityManager#id)
-- [info](../wiki/dispatcher.connectivityManager.INopeConnectivityManager#info)
-- [isMaster](../wiki/dispatcher.connectivityManager.INopeConnectivityManager#ismaster)
-- [master](../wiki/dispatcher.connectivityManager.INopeConnectivityManager#master)
-- [now](../wiki/dispatcher.connectivityManager.INopeConnectivityManager#now)
-- [options](../wiki/dispatcher.connectivityManager.INopeConnectivityManager#options)
-- [ready](../wiki/dispatcher.connectivityManager.INopeConnectivityManager#ready)
-- [upTime](../wiki/dispatcher.connectivityManager.INopeConnectivityManager#uptime)
-
-### Methods
-
-- [dispose](../wiki/dispatcher.connectivityManager.INopeConnectivityManager#dispose)
-- [emitBonjour](../wiki/dispatcher.connectivityManager.INopeConnectivityManager#emitbonjour)
-- [getAllHosts](../wiki/dispatcher.connectivityManager.INopeConnectivityManager#getallhosts)
-- [getStatus](../wiki/dispatcher.connectivityManager.INopeConnectivityManager#getstatus)
-- [reset](../wiki/dispatcher.connectivityManager.INopeConnectivityManager#reset)
-- [setTimings](../wiki/dispatcher.connectivityManager.INopeConnectivityManager#settimings)
-- [syncTime](../wiki/dispatcher.connectivityManager.INopeConnectivityManager#synctime)
-- [toDescription](../wiki/dispatcher.connectivityManager.INopeConnectivityManager#todescription)
-
 ## Properties
 
 ### connectedSince
 
-• `Readonly` **connectedSince**: `number`
+ `Readonly` **connectedSince**: `number`
 
 Timestamp of the connection since it has been established.
 
@@ -82,15 +56,11 @@ M.Karkowski
 
 INopeConnectivityManager
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:433](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L433)
-
 ___
 
 ### dispatchers
 
-• **dispatchers**: [`IMapBasedMergeData`](../wiki/types.nope.IMapBasedMergeData)<`string`, [`INopeStatusInfo`](../wiki/types.nope.INopeStatusInfo), `string`, `string`\>
+ **dispatchers**: [`IMapBasedMergeData`](../wiki/types.nope.IMapBasedMergeData)<`string`, [`INopeStatusInfo`](../wiki/types.nope.INopeStatusInfo), `string`, `string`\>
 
 Mapping for the External Dispatchers.
 You can use the Event, onChange, to
@@ -110,15 +80,11 @@ M.Karkowski
 
 INopeStatusManager
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:290](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L290)
-
 ___
 
 ### id
 
-• `Readonly` **id**: `string`
+ `Readonly` **id**: `string`
 
 The utilized ID, which will be used
 for the Status Messages etc.
@@ -131,15 +97,11 @@ M.Karkowski
 
 INopeStatusManager
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:314](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L314)
-
 ___
 
 ### info
 
-• `Readonly` **info**: [`INopeStatusInfo`](../wiki/types.nope.INopeStatusInfo)
+ `Readonly` **info**: [`INopeStatusInfo`](../wiki/types.nope.INopeStatusInfo)
 
 The current info of this connectivity-manager.
 
@@ -151,15 +113,11 @@ M.Karkowski
 
 INopeConnectivityManager
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:323](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L323)
-
 ___
 
 ### isMaster
 
-• **isMaster**: `boolean`
+ **isMaster**: `boolean`
 
 Flag, showing, that we
 
@@ -171,15 +129,11 @@ M.Karkowski
 
 INopeDispatcher
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:406](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L406)
-
 ___
 
 ### master
 
-• `Readonly` **master**: [`INopeStatusInfo`](../wiki/types.nope.INopeStatusInfo)
+ `Readonly` **master**: [`INopeStatusInfo`](../wiki/types.nope.INopeStatusInfo)
 
 Returns the Status of the Master.
 
@@ -191,15 +145,11 @@ M.Karkowski
 
 INopeConnectivityManager
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:442](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L442)
-
 ___
 
 ### now
 
-• `Readonly` **now**: `number`
+ `Readonly` **now**: `number`
 
 Returns the current timestamp.
 
@@ -211,15 +161,11 @@ M.Karkowski
 
 INopeConnectivityManager
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:415](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L415)
-
 ___
 
 ### options
 
-• **options**: [`INopeINopeConnectivityOptions`](../wiki/dispatcher.connectivityManager#inopeinopeconnectivityoptions)
+ **options**: [`INopeINopeConnectivityOptions`](../wiki/dispatcher.connectivityManager#inopeinopeconnectivityoptions)
 
 Options of the StatusManager.
 
@@ -231,15 +177,11 @@ M.Karkowski
 
 INopeStatusManager
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:304](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L304)
-
 ___
 
 ### ready
 
-• **ready**: [`INopeObservable`](../wiki/observables.INopeObservable)<`boolean`, `boolean`, `boolean`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
+ **ready**: [`INopeObservable`](../wiki/observables.INopeObservable)<`boolean`, `boolean`, `boolean`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
 
 Flag, to show, that the System is ready
 
@@ -251,15 +193,11 @@ M.Karkowski
 
 INopeStatusManager
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:274](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L274)
-
 ___
 
 ### upTime
 
-• `Readonly` **upTime**: `number`
+ `Readonly` **upTime**: `number`
 
 The time since the systeme is connected.
 
@@ -271,15 +209,11 @@ M.Karkowski
 
 INopeConnectivityManager
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:424](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L424)
-
 ## Methods
 
 ### dispose
 
-▸ **dispose**(`quiet?`): `Promise`<`void`\>
+**dispose**(`quiet?`): `Promise`<`void`\>
 
 Disposes the StatusManager and thereby,
 
@@ -303,15 +237,11 @@ INopeStatusManager
 
 {Promise<void>}
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:371](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L371)
-
 ___
 
 ### emitBonjour
 
-▸ **emitBonjour**(): `Promise`<`void`\>
+**emitBonjour**(): `Promise`<`void`\>
 
 Emitts a Bonjour Message.
 
@@ -329,15 +259,11 @@ INopeStatusManager
 
 {Promise<void>}
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:353](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L353)
-
 ___
 
 ### getAllHosts
 
-▸ **getAllHosts**(): `string`[]
+**getAllHosts**(): `string`[]
 
 Returns all connected Hosts.
 
@@ -355,15 +281,11 @@ INopeConnectivityManager
 
 {string[]}
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:390](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L390)
-
 ___
 
 ### getStatus
 
-▸ **getStatus**(`id`): [`INopeStatusInfo`](../wiki/types.nope.INopeStatusInfo)
+**getStatus**(`id`): [`INopeStatusInfo`](../wiki/types.nope.INopeStatusInfo)
 
 Returns the Status of an other Manager.
 
@@ -387,15 +309,11 @@ INopeStatusManager
 
 {INopeStatusInfo}
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:381](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L381)
-
 ___
 
 ### reset
 
-▸ **reset**(): `void`
+**reset**(): `void`
 
 Resets the System
 
@@ -411,15 +329,11 @@ INopeStatusManager
 
 `void`
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:361](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L361)
-
 ___
 
 ### setTimings
 
-▸ **setTimings**(`options`): `void`
+**setTimings**(`options`): `void`
 
 Adapts the Timing Options and resets the internally used
 Timers etc.
@@ -442,15 +356,11 @@ INopeStatusManager
 
 `void`
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:344](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L344)
-
 ___
 
 ### syncTime
 
-▸ **syncTime**(`timestamp`, `delay?`): `void`
+**syncTime**(`timestamp`, `delay?`): `void`
 
 Helper function, which will synchronize the Timestamp.
 Timestamp must be provided in UTC (https://www.timeanddate.de/stadt/info/zeitzone/utc)
@@ -474,15 +384,11 @@ INopeStatusManager
 
 `void`
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:334](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L334)
-
 ___
 
 ### toDescription
 
-▸ **toDescription**(): `Object`
+**toDescription**(): `Object`
 
 Function to describe the System.
 
@@ -493,7 +399,3 @@ Function to describe the System.
 | Name | Type |
 | :------ | :------ |
 | `dispatchers` | `string`[] |
-
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:395](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L395)

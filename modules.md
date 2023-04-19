@@ -1,15 +1,13 @@
 # Namespace: modules
 
-## Table of contents
-
-### Classes
+## Classes
 
 - [InjectableNopeBaseModule](../wiki/modules.InjectableNopeBaseModule)
 - [InjectableNopeGenericWrapper](../wiki/modules.InjectableNopeGenericWrapper)
 - [NopeBaseModule](../wiki/modules.NopeBaseModule)
 - [NopeGenericWrapper](../wiki/modules.NopeGenericWrapper)
 
-### Interfaces
+## Interfaces
 
 - [IAuthor](../wiki/modules.IAuthor)
 - [IEventOptions](../wiki/modules.IEventOptions)

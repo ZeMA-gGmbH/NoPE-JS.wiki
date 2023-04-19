@@ -10,118 +10,7 @@ m.karkowski@zema.de
 
 # Helper Library containing different helpers, to simplify some elements.
 
-## Table of contents
-
-### References
-
-- [FOLDER\_SPLIT](../wiki/helpers#folder_split)
-- [IChoice](../wiki/helpers#ichoice)
-- [ICliMenu](../wiki/helpers#iclimenu)
-- [LazyConstructor](../wiki/helpers#lazyconstructor)
-- [LimitedList](../wiki/helpers#limitedlist)
-- [MULTI\_LEVEL\_WILDCARD](../wiki/helpers#multi_level_wildcard)
-- [ParallelPriorityTaskQueue](../wiki/helpers#parallelprioritytaskqueue)
-- [PriorityList](../wiki/helpers#prioritylist)
-- [RUNNINGINLINUX](../wiki/helpers#runninginlinux)
-- [RUNNINGINNODE](../wiki/helpers#runninginnode)
-- [RUNNINGINWINDOWS](../wiki/helpers#runninginwindows)
-- [SEPARATOR](../wiki/helpers#separator)
-- [SINGLE\_LEVEL\_WILDCARD](../wiki/helpers#single_level_wildcard)
-- [SPLITCHAR](../wiki/helpers#splitchar)
-- [TLimitedOptions](../wiki/helpers#tlimitedoptions)
-- [TMenuDefinition](../wiki/helpers#tmenudefinition)
-- [TPathCompareResult](../wiki/helpers#tpathcompareresult)
-- [TSubjectOptions](../wiki/helpers#tsubjectoptions)
-- [TcomparePatternAndPathFunc](../wiki/helpers#tcomparepatternandpathfunc)
-- [\_extractArgumentsPartFromFunction](../wiki/helpers#_extractargumentspartfromfunction)
-- [arraysEqual](../wiki/helpers#arraysequal)
-- [avgOfArray](../wiki/helpers#avgofarray)
-- [callDirect](../wiki/helpers#calldirect)
-- [callImmediate](../wiki/helpers#callimmediate)
-- [camelize](../wiki/helpers#camelize)
-- [capitalizeFirstLetter](../wiki/helpers#capitalizefirstletter)
-- [comparePatternAndPath](../wiki/helpers#comparepatternandpath)
-- [containsWildcards](../wiki/helpers#containswildcards)
-- [convertData](../wiki/helpers#convertdata)
-- [copy](../wiki/helpers#copy)
-- [countAllArguments](../wiki/helpers#countallarguments)
-- [countArguments](../wiki/helpers#countarguments)
-- [countElements](../wiki/helpers#countelements)
-- [createFile](../wiki/helpers#createfile)
-- [createInteractiveMenu](../wiki/helpers#createinteractivemenu)
-- [createPath](../wiki/helpers#createpath)
-- [deepAssign](../wiki/helpers#deepassign)
-- [deepClone](../wiki/helpers#deepclone)
-- [deepEqual](../wiki/helpers#deepequal)
-- [deflattenObject](../wiki/helpers#deflattenobject)
-- [deletePath](../wiki/helpers#deletepath)
-- [determineDifference](../wiki/helpers#determinedifference)
-- [difference](../wiki/helpers#difference)
-- [dynamicSort](../wiki/helpers#dynamicsort)
-- [elementInArray](../wiki/helpers#elementinarray)
-- [exists](../wiki/helpers#exists)
-- [extractListElement](../wiki/helpers#extractlistelement)
-- [fillOptionalArguments](../wiki/helpers#filloptionalarguments)
-- [flattenDeep](../wiki/helpers#flattendeep)
-- [flattenObject](../wiki/helpers#flattenobject)
-- [flattenObjectType](../wiki/helpers#flattenobjecttype)
-- [flattenSchema](../wiki/helpers#flattenschema)
-- [generateHash](../wiki/helpers#generatehash)
-- [generateId](../wiki/helpers#generateid)
-- [generateResult](../wiki/helpers#generateresult)
-- [getElement](../wiki/helpers#getelement)
-- [getEmitterPath](../wiki/helpers#getemitterpath)
-- [getLimitedOptions](../wiki/helpers#getlimitedoptions)
-- [getMethodPath](../wiki/helpers#getmethodpath)
-- [getPropertyPath](../wiki/helpers#getpropertypath)
-- [getSingleton](../wiki/helpers#getsingleton)
-- [getSubject](../wiki/helpers#getsubject)
-- [getType](../wiki/helpers#gettype)
-- [insert](../wiki/helpers#insert)
-- [insertNewLines](../wiki/helpers#insertnewlines)
-- [isAsyncFunction](../wiki/helpers#isasyncfunction)
-- [isEmitterPathCorrect](../wiki/helpers#isemitterpathcorrect)
-- [isFloat](../wiki/helpers#isfloat)
-- [isInt](../wiki/helpers#isint)
-- [isJsonSchema](../wiki/helpers#isjsonschema)
-- [isMethodPathCorrect](../wiki/helpers#ismethodpathcorrect)
-- [isObject](../wiki/helpers#isobject)
-- [isObjectOrArray](../wiki/helpers#isobjectorarray)
-- [isPropertyPathCorrect](../wiki/helpers#ispropertypathcorrect)
-- [keepPropertiesOfObject](../wiki/helpers#keeppropertiesofobject)
-- [limitString](../wiki/helpers#limitstring)
-- [limitedCalls](../wiki/helpers#limitedcalls)
-- [limitedPush](../wiki/helpers#limitedpush)
-- [listFiles](../wiki/helpers#listfiles)
-- [listFolders](../wiki/helpers#listfolders)
-- [maxOfArray](../wiki/helpers#maxofarray)
-- [minOfArray](../wiki/helpers#minofarray)
-- [nestSchema](../wiki/helpers#nestschema)
-- [objectToMap](../wiki/helpers#objecttomap)
-- [padString](../wiki/helpers#padstring)
-- [parse](../wiki/helpers#parse)
-- [parseFunctionToJsonSchema](../wiki/helpers#parsefunctiontojsonschema)
-- [parseWithFunctions](../wiki/helpers#parsewithfunctions)
-- [patternIsValid](../wiki/helpers#patternisvalid)
-- [recursiveForEach](../wiki/helpers#recursiveforeach)
-- [reduceSchema](../wiki/helpers#reduceschema)
-- [relativePath](../wiki/helpers#relativepath)
-- [replaceAll](../wiki/helpers#replaceall)
-- [rgetattr](../wiki/helpers#rgetattr)
-- [rqueryAttr](../wiki/helpers#rqueryattr)
-- [rsetattr](../wiki/helpers#rsetattr)
-- [schemaGetDefinition](../wiki/helpers#schemagetdefinition)
-- [sleep](../wiki/helpers#sleep)
-- [stringify](../wiki/helpers#stringify)
-- [stringifyWithFunctions](../wiki/helpers#stringifywithfunctions)
-- [toSet](../wiki/helpers#toset)
-- [underscore](../wiki/helpers#underscore)
-- [union](../wiki/helpers#union)
-- [varifyString](../wiki/helpers#varifystring)
-- [waitFor](../wiki/helpers#waitfor)
-- [zipArrays](../wiki/helpers#ziparrays)
-
-### Namespaces
+## Namespaces
 
 - [arrays](../wiki/helpers.arrays)
 - [async](../wiki/helpers.async)
@@ -145,11 +34,6 @@ m.karkowski@zema.de
 - [strings](../wiki/helpers.strings)
 - [subject](../wiki/helpers.subject)
 - [taskQueues](../wiki/helpers.taskQueues)
-
-### Functions
-
-- [forceGarbageCollection](../wiki/helpers#forcegarbagecollection)
-- [registerGarbageCallback](../wiki/helpers#registergarbagecallback)
 
 ## References
 
@@ -791,7 +675,7 @@ Re-exports [zipArrays](../wiki/helpers.arrays#ziparrays)
 
 ### forceGarbageCollection
 
-▸ **forceGarbageCollection**(): `void`
+**forceGarbageCollection**(): `void`
 
 Helper trying to call the carbage collection.
 - Wont raise an exception, if the gc is not available.
@@ -801,15 +685,11 @@ Helper trying to call the carbage collection.
 
 `void`
 
-#### Defined in
-
-[lib/helpers/gc.ts:18](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/gc.ts#L18)
-
 ___
 
 ### registerGarbageCallback
 
-▸ **registerGarbageCallback**(`item`, `callback`): `void`
+**registerGarbageCallback**(`item`, `callback`): `void`
 
 Helper to register a callback which will be called, if the item is getting remove by the gc.
 
@@ -823,7 +703,3 @@ Helper to register a callback which will be called, if the item is getting remov
 #### Returns
 
 `void`
-
-#### Defined in
-
-[lib/helpers/gc.ts:44](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/gc.ts#L44)

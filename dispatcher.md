@@ -63,40 +63,18 @@ The relevant Settings are described by the [INopeDispatcherOptions](../wiki/disp
 
 To play with a dispatcher, you can use the `nope-js` repl tool. this tool creates a `dispatcher` and you are able to interact with the dispatcher in an interactive console.
 
-## Table of contents
-
-### References
-
-- [IexportAsNopeServiceParameters](../wiki/dispatcher#iexportasnopeserviceparameters)
-- [exportAsNopeService](../wiki/dispatcher#exportasnopeservice)
-- [nopeEmitter](../wiki/dispatcher#nopeemitter)
-- [nopeMethod](../wiki/dispatcher#nopemethod)
-- [nopeProperty](../wiki/dispatcher#nopeproperty)
-
-### Namespaces
+## Namespaces
 
 - [baseServices](../wiki/dispatcher.baseServices)
 - [connectivityManager](../wiki/dispatcher.connectivityManager)
 - [instanceManager](../wiki/dispatcher.instanceManager)
 - [rpcManager](../wiki/dispatcher.rpcManager)
 
-### Interfaces
+## Interfaces
 
 - [IDispatcherConstructor](../wiki/dispatcher.IDispatcherConstructor)
 - [IHostOverview](../wiki/dispatcher.IHostOverview)
 - [INopeDispatcher](../wiki/dispatcher.INopeDispatcher)
-
-### Type Aliases
-
-- [IGenerateInstanceCallback](../wiki/dispatcher#igenerateinstancecallback)
-- [IGenerateRemoteInstanceCallback](../wiki/dispatcher#igenerateremoteinstancecallback)
-- [IGenerateRemoteInstanceForOtherDispatcherCallback](../wiki/dispatcher#igenerateremoteinstanceforotherdispatchercallback)
-- [INopeDispatcherOptions](../wiki/dispatcher#inopedispatcheroptions)
-- [IValidPromise](../wiki/dispatcher#ivalidpromise)
-
-### Functions
-
-- [getDispatcher](../wiki/dispatcher#getdispatcher)
 
 ## References
 
@@ -132,7 +110,7 @@ Re-exports [nopeProperty](../wiki/decorators#nopeproperty)
 
 ### IGenerateInstanceCallback
 
-Ƭ **IGenerateInstanceCallback**<`I`\>: () => `Promise`<`I`\>
+ **IGenerateInstanceCallback**<`I`\>: () => `Promise`<`I`\>
 
 #### Type parameters
 
@@ -142,21 +120,17 @@ Re-exports [nopeProperty](../wiki/decorators#nopeproperty)
 
 #### Type declaration
 
-▸ (): `Promise`<`I`\>
+(): `Promise`<`I`\>
 
 ##### Returns
 
 `Promise`<`I`\>
 
-#### Defined in
-
-[lib/types/nope/nopeDispatcher.interface.ts:27](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDispatcher.interface.ts#L27)
-
 ___
 
 ### IGenerateRemoteInstanceCallback
 
-Ƭ **IGenerateRemoteInstanceCallback**<`I`\>: (`dispatcher`: [`INopeDispatcher`](../wiki/dispatcher.INopeDispatcher), `description`: [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription), ...`args`: `any`) => `Promise`<`I`\>
+ **IGenerateRemoteInstanceCallback**<`I`\>: (`dispatcher`: [`INopeDispatcher`](../wiki/dispatcher.INopeDispatcher), `description`: [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription), ...`args`: `any`) => `Promise`<`I`\>
 
 #### Type parameters
 
@@ -166,7 +140,7 @@ ___
 
 #### Type declaration
 
-▸ (`dispatcher`, `description`, `...args`): `Promise`<`I`\>
+(`dispatcher`, `description`, `...args`): `Promise`<`I`\>
 
 ##### Parameters
 
@@ -180,15 +154,11 @@ ___
 
 `Promise`<`I`\>
 
-#### Defined in
-
-[lib/types/nope/nopeDispatcher.interface.ts:28](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDispatcher.interface.ts#L28)
-
 ___
 
 ### IGenerateRemoteInstanceForOtherDispatcherCallback
 
-Ƭ **IGenerateRemoteInstanceForOtherDispatcherCallback**<`I`\>: (`dispatcher`: [`INopeDispatcher`](../wiki/dispatcher.INopeDispatcher), `identifier`: `string`, ...`args`: `any`) => `Promise`<`I`\>
+ **IGenerateRemoteInstanceForOtherDispatcherCallback**<`I`\>: (`dispatcher`: [`INopeDispatcher`](../wiki/dispatcher.INopeDispatcher), `identifier`: `string`, ...`args`: `any`) => `Promise`<`I`\>
 
 #### Type parameters
 
@@ -198,7 +168,7 @@ ___
 
 #### Type declaration
 
-▸ (`dispatcher`, `identifier`, `...args`): `Promise`<`I`\>
+(`dispatcher`, `identifier`, `...args`): `Promise`<`I`\>
 
 ##### Parameters
 
@@ -212,25 +182,17 @@ ___
 
 `Promise`<`I`\>
 
-#### Defined in
-
-[lib/types/nope/nopeDispatcher.interface.ts:33](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDispatcher.interface.ts#L33)
-
 ___
 
 ### INopeDispatcherOptions
 
-Ƭ **INopeDispatcherOptions**: { `defaultSelector?`: [`ValidDefaultSelectors`](../wiki/dispatcher.rpcManager#validdefaultselectors-1) ; `forceUsingSelectors?`: `boolean` ; `forceUsingValidVarNames?`: `boolean` ; `id?`: `string` ; `useExportedServices?`: `boolean`  } & [`INopeINopeConnectivityOptions`](../wiki/dispatcher.connectivityManager#inopeinopeconnectivityoptions)
-
-#### Defined in
-
-[lib/types/nope/nopeDispatcher.interface.ts:39](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDispatcher.interface.ts#L39)
+ **INopeDispatcherOptions**: { `defaultSelector?`: [`ValidDefaultSelectors`](../wiki/dispatcher.rpcManager#validdefaultselectors-1) ; `forceUsingSelectors?`: `boolean` ; `forceUsingValidVarNames?`: `boolean` ; `id?`: `string` ; `useExportedServices?`: `boolean`  } & [`INopeINopeConnectivityOptions`](../wiki/dispatcher.connectivityManager#inopeinopeconnectivityoptions)
 
 ___
 
 ### IValidPromise
 
-Ƭ **IValidPromise**<`T`\>: `Promise`<`T`\> \| [`INopePromise`](../wiki/promises.INopePromise)<`T`\>
+ **IValidPromise**<`T`\>: `Promise`<`T`\> \| [`INopePromise`](../wiki/promises.INopePromise)<`T`\>
 
 #### Type parameters
 
@@ -238,15 +200,11 @@ ___
 | :------ |
 | `T` |
 
-#### Defined in
-
-[lib/types/nope/nopeDispatcher.interface.ts:37](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDispatcher.interface.ts#L37)
-
 ## Functions
 
 ### getDispatcher
 
-▸ **getDispatcher**(`dispatcherOptions`, `options?`): [`INopeDispatcher`](../wiki/dispatcher.INopeDispatcher)
+**getDispatcher**(`dispatcherOptions`, `options?`): [`INopeDispatcher`](../wiki/dispatcher.INopeDispatcher)
 
 Helper to get a Dispatcher.
 
@@ -271,7 +229,3 @@ const dispatcher = getDispatcher({communicator});
 [`INopeDispatcher`](../wiki/dispatcher.INopeDispatcher)
 
 The dispatcher.
-
-#### Defined in
-
-[lib/dispatcher/getDispatcher.ts:57](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/dispatcher/getDispatcher.ts#L57)

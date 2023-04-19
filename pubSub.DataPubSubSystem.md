@@ -21,45 +21,11 @@ Extends the [PubSubSystem](../wiki/pubSub.PubSubSystem) by adding the following 
 
 - [`IDataPubSubSystem`](../wiki/types.nope.IDataPubSubSystem)
 
-## Table of contents
-
-### Constructors
-
-- [constructor](../wiki/pubSub.DataPubSubSystem#constructor)
-
-### Properties
-
-- [\_options](../wiki/pubSub.DataPubSubSystem#_options)
-- [onIncrementalDataChange](../wiki/pubSub.DataPubSubSystem#onincrementaldatachange)
-- [publishers](../wiki/pubSub.DataPubSubSystem#publishers)
-- [subscriptions](../wiki/pubSub.DataPubSubSystem#subscriptions)
-
-### Accessors
-
-- [data](../wiki/pubSub.DataPubSubSystem#data)
-- [emitters](../wiki/pubSub.DataPubSubSystem#emitters)
-- [options](../wiki/pubSub.DataPubSubSystem#options)
-
-### Methods
-
-- [dispose](../wiki/pubSub.DataPubSubSystem#dispose)
-- [emit](../wiki/pubSub.DataPubSubSystem#emit)
-- [patternBasedPush](../wiki/pubSub.DataPubSubSystem#patternbasedpush)
-- [patternbasedPullData](../wiki/pubSub.DataPubSubSystem#patternbasedpulldata)
-- [pullData](../wiki/pubSub.DataPubSubSystem#pulldata)
-- [pushData](../wiki/pubSub.DataPubSubSystem#pushdata)
-- [register](../wiki/pubSub.DataPubSubSystem#register)
-- [registerSubscription](../wiki/pubSub.DataPubSubSystem#registersubscription)
-- [toDescription](../wiki/pubSub.DataPubSubSystem#todescription)
-- [unregister](../wiki/pubSub.DataPubSubSystem#unregister)
-- [updateMatching](../wiki/pubSub.DataPubSubSystem#updatematching)
-- [updateOptions](../wiki/pubSub.DataPubSubSystem#updateoptions)
-
 ## Constructors
 
 ### constructor
 
-• **new DataPubSubSystem**(`options?`)
+**new DataPubSubSystem**(`options?`)
 
 #### Parameters
 
@@ -71,29 +37,21 @@ Extends the [PubSubSystem](../wiki/pubSub.PubSubSystem) by adding the following 
 
 [PubSubSystem](../wiki/pubSub.PubSubSystem).[constructor](../wiki/pubSub.PubSubSystem#constructor)
 
-#### Defined in
-
-[lib/pubSub/nopePubSubSystem.ts:135](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopePubSubSystem.ts#L135)
-
 ## Properties
 
 ### \_options
 
-• **\_options**: [`IPubSubOptions`](../wiki/types.nope.IPubSubOptions)
+ **\_options**: [`IPubSubOptions`](../wiki/types.nope.IPubSubOptions)
 
 #### Inherited from
 
 [PubSubSystem](../wiki/pubSub.PubSubSystem).[_options](../wiki/pubSub.PubSubSystem#_options)
 
-#### Defined in
-
-[lib/pubSub/nopePubSubSystem.ts:64](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopePubSubSystem.ts#L64)
-
 ___
 
 ### onIncrementalDataChange
 
-• `Readonly` **onIncrementalDataChange**: [`INopeEventEmitter`](../wiki/eventEmitter.INopeEventEmitter)<[`IIncrementalChange`](../wiki/types.nope.IIncrementalChange), [`IIncrementalChange`](../wiki/types.nope.IIncrementalChange), [`IIncrementalChange`](../wiki/types.nope.IIncrementalChange), [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
+ `Readonly` **onIncrementalDataChange**: [`INopeEventEmitter`](../wiki/eventEmitter.INopeEventEmitter)<[`IIncrementalChange`](../wiki/types.nope.IIncrementalChange), [`IIncrementalChange`](../wiki/types.nope.IIncrementalChange), [`IIncrementalChange`](../wiki/types.nope.IIncrementalChange), [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
 
 An observable which holds the incremental data change.
 this will be triggered, if the an emitter (publisher) changes its data.
@@ -136,15 +94,11 @@ IPubSubSystem
 
 [PubSubSystem](../wiki/pubSub.PubSubSystem).[onIncrementalDataChange](../wiki/pubSub.PubSubSystem#onincrementaldatachange)
 
-#### Defined in
-
-[lib/pubSub/nopePubSubSystem.ts:76](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopePubSubSystem.ts#L76)
-
 ___
 
 ### publishers
 
-• `Readonly` **publishers**: [`IMapBasedMergeData`](../wiki/types.nope.IMapBasedMergeData)<[`INopeTopicWithDirectAccess`](../wiki/types.nope#inopetopicwithdirectaccess)<`any`, `any`, `any`\>, [`IPubSubEmitterOptions`](../wiki/types.nope.IPubSubEmitterOptions)<[`ITopicSetContentOptions`](../wiki/types.nope.ITopicSetContentOptions)\>, [`INopeTopicWithDirectAccess`](../wiki/types.nope#inopetopicwithdirectaccess)<`any`, `any`, `any`\>, `string`\>
+ `Readonly` **publishers**: [`IMapBasedMergeData`](../wiki/types.nope.IMapBasedMergeData)<[`INopeTopicWithDirectAccess`](../wiki/types.nope#inopetopicwithdirectaccess)<`any`, `any`, `any`\>, [`IPubSubEmitterOptions`](../wiki/types.nope.IPubSubEmitterOptions)<[`ITopicSetContentOptions`](../wiki/types.nope.ITopicSetContentOptions)\>, [`INopeTopicWithDirectAccess`](../wiki/types.nope#inopetopicwithdirectaccess)<`any`, `any`, `any`\>, `string`\>
 
 List containing all publishers.
 
@@ -164,15 +118,11 @@ IPubSubSystem
 
 [PubSubSystem](../wiki/pubSub.PubSubSystem).[publishers](../wiki/pubSub.PubSubSystem#publishers)
 
-#### Defined in
-
-[lib/pubSub/nopePubSubSystem.ts:87](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopePubSubSystem.ts#L87)
-
 ___
 
 ### subscriptions
 
-• `Readonly` **subscriptions**: [`IMapBasedMergeData`](../wiki/types.nope.IMapBasedMergeData)<[`INopeTopicWithDirectAccess`](../wiki/types.nope#inopetopicwithdirectaccess)<`any`, `any`, `any`\>, [`IPubSubEmitterOptions`](../wiki/types.nope.IPubSubEmitterOptions)<[`ITopicSetContentOptions`](../wiki/types.nope.ITopicSetContentOptions)\>, [`INopeTopicWithDirectAccess`](../wiki/types.nope#inopetopicwithdirectaccess)<`any`, `any`, `any`\>, `string`\>
+ `Readonly` **subscriptions**: [`IMapBasedMergeData`](../wiki/types.nope.IMapBasedMergeData)<[`INopeTopicWithDirectAccess`](../wiki/types.nope#inopetopicwithdirectaccess)<`any`, `any`, `any`\>, [`IPubSubEmitterOptions`](../wiki/types.nope.IPubSubEmitterOptions)<[`ITopicSetContentOptions`](../wiki/types.nope.ITopicSetContentOptions)\>, [`INopeTopicWithDirectAccess`](../wiki/types.nope#inopetopicwithdirectaccess)<`any`, `any`, `any`\>, `string`\>
 
 List, containing all subscribers.
 
@@ -192,15 +142,11 @@ IPubSubSystem
 
 [PubSubSystem](../wiki/pubSub.PubSubSystem).[subscriptions](../wiki/pubSub.PubSubSystem#subscriptions)
 
-#### Defined in
-
-[lib/pubSub/nopePubSubSystem.ts:79](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopePubSubSystem.ts#L79)
-
 ## Accessors
 
 ### data
 
-• `get` **data**(): `unknown`
+`get` **data**(): `unknown`
 
 A Getter to return a COPY of the item. Outside of the system,
 you'll never receive the original object. It is allways a clone.
@@ -221,15 +167,11 @@ PubSubSystemBase
 
 [IDataPubSubSystem](../wiki/types.nope.IDataPubSubSystem).[data](../wiki/types.nope.IDataPubSubSystem#data)
 
-#### Defined in
-
-[lib/pubSub/nopeDataPubSubSystem.ts:63](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopeDataPubSubSystem.ts#L63)
-
 ___
 
 ### emitters
 
-• `get` **emitters**(): `Object`
+`get` **emitters**(): `Object`
 
 List all known Emitters in the System.
 
@@ -250,15 +192,11 @@ List all known Emitters in the System.
 
 PubSubSystemBase.emitters
 
-#### Defined in
-
-[lib/pubSub/nopePubSubSystem.ts:373](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopePubSubSystem.ts#L373)
-
 ___
 
 ### options
 
-• `get` **options**(): [`IPubSubOptions`](../wiki/types.nope.IPubSubOptions)
+`get` **options**(): [`IPubSubOptions`](../wiki/types.nope.IPubSubOptions)
 
 Options which describe the Behavior
 
@@ -282,15 +220,11 @@ IPubSubSystem
 
 PubSubSystemBase.options
 
-#### Defined in
-
-[lib/pubSub/nopePubSubSystem.ts:71](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopePubSubSystem.ts#L71)
-
 ## Methods
 
 ### dispose
 
-▸ **dispose**(): `void`
+**dispose**(): `void`
 
 Unregisters all Emitters and removes all subscriptions of the
 "onIncrementalDataChange", "publishers" and "subscriptions"
@@ -315,15 +249,11 @@ PubSubSystemBase
 
 [PubSubSystem](../wiki/pubSub.PubSubSystem).[dispose](../wiki/pubSub.PubSubSystem#dispose)
 
-#### Defined in
-
-[lib/pubSub/nopePubSubSystem.ts:573](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopePubSubSystem.ts#L573)
-
 ___
 
 ### emit
 
-▸ **emit**(`eventName`, `data`, `options?`): `void`
+**emit**(`eventName`, `data`, `options?`): `void`
 
 Emits an Events and all subscribes, where the pattern matches
 will be informed
@@ -356,15 +286,11 @@ IPubSubSystem
 
 [PubSubSystem](../wiki/pubSub.PubSubSystem).[emit](../wiki/pubSub.PubSubSystem#emit)
 
-#### Defined in
-
-[lib/pubSub/nopePubSubSystem.ts:562](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopePubSubSystem.ts#L562)
-
 ___
 
 ### patternBasedPush
 
-▸ **patternBasedPush**<`T`\>(`pattern`, `data`, `options?`, `fast?`): `void`
+**patternBasedPush**<`T`\>(`pattern`, `data`, `options?`, `fast?`): `void`
 
 Option to push data to the system using a pattern see [patternBasedPush](../wiki/types.nope.IDataPubSubSystem#patternbasedpush) @ [IDataPubSubSystem](../wiki/types.nope.IDataPubSubSystem)
 
@@ -393,15 +319,11 @@ Nothing
 
 [IDataPubSubSystem](../wiki/types.nope.IDataPubSubSystem).[patternBasedPush](../wiki/types.nope.IDataPubSubSystem#patternbasedpush)
 
-#### Defined in
-
-[lib/pubSub/nopeDataPubSubSystem.ts:113](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopeDataPubSubSystem.ts#L113)
-
 ___
 
 ### patternbasedPullData
 
-▸ **patternbasedPullData**<`T`, `D`\>(`pattern`, `_default?`): { `data`: `T` ; `path`: `string`  }[]
+**patternbasedPullData**<`T`, `D`\>(`pattern`, `_default?`): { `data`: `T` ; `path`: `string`  }[]
 
 Option to pull data from the system with a pattern see [patternbasedPullData](../wiki/types.nope.IDataPubSubSystem#patternbasedpulldata) @ [IDataPubSubSystem](../wiki/types.nope.IDataPubSubSystem)
 
@@ -427,15 +349,11 @@ Option to pull data from the system with a pattern see [patternbasedPullData](..
 
 [IDataPubSubSystem](../wiki/types.nope.IDataPubSubSystem).[patternbasedPullData](../wiki/types.nope.IDataPubSubSystem#patternbasedpulldata)
 
-#### Defined in
-
-[lib/pubSub/nopeDataPubSubSystem.ts:98](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopeDataPubSubSystem.ts#L98)
-
 ___
 
 ### pullData
 
-▸ **pullData**<`T`, `D`\>(`topic`, `_default?`): `T`
+**pullData**<`T`, `D`\>(`topic`, `_default?`): `T`
 
 Option to pull data from the system see [pullData](../wiki/types.nope.IDataPubSubSystem#pulldata) @ [IDataPubSubSystem](../wiki/types.nope.IDataPubSubSystem)
 
@@ -463,15 +381,11 @@ The data. Defined as T
 
 [IDataPubSubSystem](../wiki/types.nope.IDataPubSubSystem).[pullData](../wiki/types.nope.IDataPubSubSystem#pulldata)
 
-#### Defined in
-
-[lib/pubSub/nopeDataPubSubSystem.ts:88](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopeDataPubSubSystem.ts#L88)
-
 ___
 
 ### pushData
 
-▸ **pushData**<`T`\>(`path`, `content`, `options?`): `void`
+**pushData**<`T`\>(`path`, `content`, `options?`): `void`
 
 Option to push data into the system see [pushData](../wiki/types.nope.IDataPubSubSystem#pushdata) @ [IDataPubSubSystem](../wiki/types.nope.IDataPubSubSystem)
 
@@ -499,15 +413,11 @@ nothing.
 
 [IDataPubSubSystem](../wiki/types.nope.IDataPubSubSystem).[pushData](../wiki/types.nope.IDataPubSubSystem#pushdata)
 
-#### Defined in
-
-[lib/pubSub/nopeDataPubSubSystem.ts:74](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopeDataPubSubSystem.ts#L74)
-
 ___
 
 ### register
 
-▸ **register**(`emitter`, `options`): [`INopeTopicWithDirectAccess`](../wiki/types.nope#inopetopicwithdirectaccess)<`any`, `any`, `any`\>
+**register**(`emitter`, `options`): [`INopeTopicWithDirectAccess`](../wiki/types.nope#inopetopicwithdirectaccess)<`any`, `any`, `any`\>
 
 Function to register an Observable. Please define the Options, to decide
 whether the data of the observable should be published or subscribed.
@@ -541,15 +451,11 @@ IPubSubSystem
 
 [PubSubSystem](../wiki/pubSub.PubSubSystem).[register](../wiki/pubSub.PubSubSystem#register)
 
-#### Defined in
-
-[lib/pubSub/nopePubSubSystem.ts:178](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopePubSubSystem.ts#L178)
-
 ___
 
 ### registerSubscription
 
-▸ **registerSubscription**<`T`\>(`topic`, `subscription`): [`INopeObserver`](../wiki/eventEmitter.INopeObserver)
+**registerSubscription**<`T`\>(`topic`, `subscription`): [`INopeObserver`](../wiki/eventEmitter.INopeObserver)
 
 A Helper, that allows the user to subscribe to changes. Therfore he must transmit
 
@@ -588,15 +494,11 @@ IPubSubSystem
 
 [PubSubSystem](../wiki/pubSub.PubSubSystem).[registerSubscription](../wiki/pubSub.PubSubSystem#registersubscription)
 
-#### Defined in
-
-[lib/pubSub/nopePubSubSystem.ts:350](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopePubSubSystem.ts#L350)
-
 ___
 
 ### toDescription
 
-▸ **toDescription**(): `Object`
+**toDescription**(): `Object`
 
 Describes the Data.
 
@@ -618,15 +520,11 @@ Describes the Data.
 
 [PubSubSystem](../wiki/pubSub.PubSubSystem).[toDescription](../wiki/pubSub.PubSubSystem#todescription)
 
-#### Defined in
-
-[lib/pubSub/nopeDataPubSubSystem.ts:155](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopeDataPubSubSystem.ts#L155)
-
 ___
 
 ### unregister
 
-▸ **unregister**(`emitter`): `boolean`
+**unregister**(`emitter`): `boolean`
 
 Removes an observable of the Pub-Sub-System.
 
@@ -658,15 +556,11 @@ IPubSubSystem
 
 [PubSubSystem](../wiki/pubSub.PubSubSystem).[unregister](../wiki/pubSub.PubSubSystem#unregister)
 
-#### Defined in
-
-[lib/pubSub/nopePubSubSystem.ts:333](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopePubSubSystem.ts#L333)
-
 ___
 
 ### updateMatching
 
-▸ **updateMatching**(): `void`
+**updateMatching**(): `void`
 
 Internal Match-Making Algorithm. This allowes to Create a predefined
 List between Publishers and Subscribers. Thereby the Process is speed
@@ -692,15 +586,11 @@ PubSubSystemBase
 
 [PubSubSystem](../wiki/pubSub.PubSubSystem).[updateMatching](../wiki/pubSub.PubSubSystem#updatematching)
 
-#### Defined in
-
-[lib/pubSub/nopePubSubSystem.ts:409](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopePubSubSystem.ts#L409)
-
 ___
 
 ### updateOptions
 
-▸ **updateOptions**(`emitter`, `options`): `void`
+**updateOptions**(`emitter`, `options`): `void`
 
 Function to update the options and there by the topics of an observable.
 
@@ -730,7 +620,3 @@ IPubSubSystem
 #### Inherited from
 
 [PubSubSystem](../wiki/pubSub.PubSubSystem).[updateOptions](../wiki/pubSub.PubSubSystem#updateoptions)
-
-#### Defined in
-
-[lib/pubSub/nopePubSubSystem.ts:298](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/pubSub/nopePubSubSystem.ts#L298)

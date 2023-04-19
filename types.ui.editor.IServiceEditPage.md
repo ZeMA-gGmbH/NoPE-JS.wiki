@@ -20,30 +20,15 @@ Result, that must be provided by the Render Function.
 
   ↳ **`IServiceEditPage`**
 
-## Table of contents
-
-### Properties
-
-- [getDescriptionText](../wiki/types.ui.editor.IServiceEditPage#getdescriptiontext)
-- [onDestroy](../wiki/types.ui.editor.IServiceEditPage#ondestroy)
-- [onHide](../wiki/types.ui.editor.IServiceEditPage#onhide)
-- [onShow](../wiki/types.ui.editor.IServiceEditPage#onshow)
-- [type](../wiki/types.ui.editor.IServiceEditPage#type)
-
-### Methods
-
-- [getData](../wiki/types.ui.editor.IServiceEditPage#getdata)
-- [isValid](../wiki/types.ui.editor.IServiceEditPage#isvalid)
-
 ## Properties
 
 ### getDescriptionText
 
-• `Optional` **getDescriptionText**: () => `Promise`<`string`\>
+ `Optional` **getDescriptionText**: () => `Promise`<`string`\>
 
 #### Type declaration
 
-▸ (): `Promise`<`string`\>
+(): `Promise`<`string`\>
 
 Function used to Descripe the configured Settings in a short sentence.
 
@@ -51,19 +36,15 @@ Function used to Descripe the configured Settings in a short sentence.
 
 `Promise`<`string`\>
 
-#### Defined in
-
-[lib/types/ui/editor/IServiceEditPage.ts:58](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/editor/IServiceEditPage.ts#L58)
-
 ___
 
 ### onDestroy
 
-• `Optional` **onDestroy**: () => `Promise`<`boolean`\>
+ `Optional` **onDestroy**: () => `Promise`<`boolean`\>
 
 #### Type declaration
 
-▸ (): `Promise`<`boolean`\>
+(): `Promise`<`boolean`\>
 
 Callback, which is called on destroyed
 
@@ -75,19 +56,15 @@ Callback, which is called on destroyed
 
 TRenderFunctionResult.onDestroy
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:943](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L943)
-
 ___
 
 ### onHide
 
-• `Optional` **onHide**: () => `Promise`<`boolean`\>
+ `Optional` **onHide**: () => `Promise`<`boolean`\>
 
 #### Type declaration
 
-▸ (): `Promise`<`boolean`\>
+(): `Promise`<`boolean`\>
 
 Callback, which is called, if the panel is hide
 
@@ -99,19 +76,15 @@ Callback, which is called, if the panel is hide
 
 TRenderFunctionResult.onHide
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:947](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L947)
-
 ___
 
 ### onShow
 
-• `Optional` **onShow**: () => `Promise`<`void`\>
+ `Optional` **onShow**: () => `Promise`<`void`\>
 
 #### Type declaration
 
-▸ (): `Promise`<`void`\>
+(): `Promise`<`void`\>
 
 Callback, which is calle, if the Element is rendered.
 
@@ -123,27 +96,19 @@ Callback, which is calle, if the Element is rendered.
 
 TRenderFunctionResult.onShow
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:951](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L951)
-
 ___
 
 ### type
 
-• **type**: ``"node"`` \| ``"edge"``
+ **type**: ``"node"`` \| ``"edge"``
 
 Element showing the type of the edit panel.
-
-#### Defined in
-
-[lib/types/ui/editor/IServiceEditPage.ts:63](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/editor/IServiceEditPage.ts#L63)
 
 ## Methods
 
 ### getData
 
-▸ **getData**(): `Promise`<`T`\>
+**getData**(): `Promise`<`T`\>
 
 Function, which must return the current service-data.
 
@@ -159,15 +124,11 @@ IEditPage
 
 `Promise`<`T`\>
 
-#### Defined in
-
-[lib/types/ui/editor/IServiceEditPage.ts:43](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/editor/IServiceEditPage.ts#L43)
-
 ___
 
 ### isValid
 
-▸ **isValid**(): `Promise`<`boolean`\>
+**isValid**(): `Promise`<`boolean`\>
 
 Function which must return true, if the Entered-
 Data is valid. Otherwise the Update will be refused
@@ -183,7 +144,3 @@ IEditPage
 #### Returns
 
 `Promise`<`boolean`\>
-
-#### Defined in
-
-[lib/types/ui/editor/IServiceEditPage.ts:53](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/editor/IServiceEditPage.ts#L53)

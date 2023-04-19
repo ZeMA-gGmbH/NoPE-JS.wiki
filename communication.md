@@ -20,29 +20,19 @@ date 2022-01-10 16:01:15
 
 [description]
 
-## Table of contents
-
-### Namespaces
+## Namespaces
 
 - [layers](../wiki/communication.layers)
 
-### Classes
+## Classes
 
 - [Bridge](../wiki/communication.Bridge)
-
-### Variables
-
-- [validLayers](../wiki/communication#validlayers)
-
-### Functions
-
-- [getLayer](../wiki/communication#getlayer)
 
 ## Variables
 
 ### validLayers
 
-• `Const` **validLayers**: `Object`
+ `Const` **validLayers**: `Object`
 
 #### Type declaration
 
@@ -53,15 +43,11 @@ date 2022-01-10 16:01:15
 | `io-server` | typeof [`ioSocketServerLayer`](../wiki/communication.layers.ioSocketServerLayer) |
 | `mqtt` | typeof [`MQTTLayer`](../wiki/communication.layers.MQTTLayer) |
 
-#### Defined in
-
-[lib/communication/getLayer.nodejs.ts:23](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/getLayer.nodejs.ts#L23)
-
 ## Functions
 
 ### getLayer
 
-▸ **getLayer**(`layer`, `parameter?`, `logger?`): [`ICommunicationBridge`](../wiki/types.nope.ICommunicationBridge)
+**getLayer**(`layer`, `parameter?`, `logger?`): [`ICommunicationBridge`](../wiki/types.nope.ICommunicationBridge)
 
 Function, that will create a Bridge, based on the provided function.
 Based on the parameter "layer", a corresponding layer or mirror will
@@ -84,7 +70,3 @@ Additionally you are able to assign a log-level to the bridge.
 [`ICommunicationBridge`](../wiki/types.nope.ICommunicationBridge)
 
 {ICommunicationBridge}
-
-#### Defined in
-
-[lib/communication/getLayer.nodejs.ts:50](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/getLayer.nodejs.ts#L50)

@@ -2,29 +2,11 @@
 
 [helpers](../wiki/helpers).arrays
 
-## Table of contents
-
-### Functions
-
-- [arraysEqual](../wiki/helpers.arrays#arraysequal)
-- [avgOfArray](../wiki/helpers.arrays#avgofarray)
-- [countElements](../wiki/helpers.arrays#countelements)
-- [dynamicSort](../wiki/helpers.arrays#dynamicsort)
-- [elementInArray](../wiki/helpers.arrays#elementinarray)
-- [extractListElement](../wiki/helpers.arrays#extractlistelement)
-- [flattenDeep](../wiki/helpers.arrays#flattendeep)
-- [getElement](../wiki/helpers.arrays#getelement)
-- [limitedPush](../wiki/helpers.arrays#limitedpush)
-- [maxOfArray](../wiki/helpers.arrays#maxofarray)
-- [minOfArray](../wiki/helpers.arrays#minofarray)
-- [toSet](../wiki/helpers.arrays#toset)
-- [zipArrays](../wiki/helpers.arrays#ziparrays)
-
 ## Functions
 
 ### arraysEqual
 
-▸ **arraysEqual**(`a`, `b`, `considerOrder?`): `boolean`
+**arraysEqual**(`a`, `b`, `considerOrder?`): `boolean`
 
 Function that will compare two arrays, if they are equal.
 
@@ -49,15 +31,11 @@ arraysEqual(a, [1,2,3,5,4], false) // => true;
 
 `boolean`
 
-#### Defined in
-
-[lib/helpers/arrayMethods.ts:135](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/arrayMethods.ts#L135)
-
 ___
 
 ### avgOfArray
 
-▸ **avgOfArray**(`arr`, `path`, `defaultValue?`): `number`
+**avgOfArray**(`arr`, `path`, `defaultValue?`): `number`
 
 Helper to determine the average of an array
 
@@ -101,15 +79,11 @@ M.Karkowski
 
 {number}
 
-#### Defined in
-
-[lib/helpers/arrayMethods.ts:324](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/arrayMethods.ts#L324)
-
 ___
 
 ### countElements
 
-▸ **countElements**<`T`\>(`array`): `Map`<`T`, `number`\>
+**countElements**<`T`\>(`array`): `Map`<`T`, `number`\>
 
 Function to count the Number of Element in an Array. A Dict with the Elements
 as string will be returned.
@@ -137,15 +111,11 @@ countElements(a) // => Map<{1:1, 2:1,3:1,4:1,5:3}>;
 
 `Map`<`T`, `number`\>
 
-#### Defined in
-
-[lib/helpers/arrayMethods.ts:207](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/arrayMethods.ts#L207)
-
 ___
 
 ### dynamicSort
 
-▸ **dynamicSort**(`_property`, `reverse?`): `any`
+**dynamicSort**(`_property`, `reverse?`): `any`
 
 Sorts a List based on the given property
 Usage :
@@ -168,15 +138,11 @@ Usage :
 
 `any`
 
-#### Defined in
-
-[lib/helpers/arrayMethods.ts:20](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/arrayMethods.ts#L20)
-
 ___
 
 ### elementInArray
 
-▸ **elementInArray**<`T`\>(`objToTest`, `array`, `path`): `number`
+**elementInArray**<`T`\>(`objToTest`, `array`, `path`): `number`
 
 Function, to Test whether the Element is present in the Array
 
@@ -217,15 +183,11 @@ elementInArray("b", list, "data/1") // => false <- Path wrong, no elements there
 
 `number`
 
-#### Defined in
-
-[lib/helpers/arrayMethods.ts:259](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/arrayMethods.ts#L259)
-
 ___
 
 ### extractListElement
 
-▸ **extractListElement**(`list`, `path`): `any`[]
+**extractListElement**(`list`, `path`): `any`[]
 
 Extracts the Data of the given List
 
@@ -251,15 +213,11 @@ const res = extractListElement(list, "data") // => ["a","b"]
 
 List only containing the Elements.
 
-#### Defined in
-
-[lib/helpers/arrayMethods.ts:56](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/arrayMethods.ts#L56)
-
 ___
 
 ### flattenDeep
 
-▸ **flattenDeep**<`T`\>(`arrayToFlatten`): `T`[]
+**flattenDeep**<`T`\>(`arrayToFlatten`): `T`[]
 
 Function, which will Flatten the Array.
 
@@ -286,15 +244,11 @@ flattenDeep(a) // => [1,2,3,4,5]
 
 `T`[]
 
-#### Defined in
-
-[lib/helpers/arrayMethods.ts:228](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/arrayMethods.ts#L228)
-
 ___
 
 ### getElement
 
-▸ **getElement**<`T`\>(`list`, `operand`, `path?`): `T` \| ``null``
+**getElement**<`T`\>(`list`, `operand`, `path?`): `T` \| ``null``
 
 Extracts the first Element if Possible, which includes the Operand
 
@@ -325,15 +279,11 @@ const res = getElement(a, 'hallo2', 'path') // => {path:'hallo2'}
 
 `T` \| ``null``
 
-#### Defined in
-
-[lib/helpers/arrayMethods.ts:104](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/arrayMethods.ts#L104)
-
 ___
 
 ### limitedPush
 
-▸ **limitedPush**<`T`\>(`array`, `element`, `maxElements`): `void`
+**limitedPush**<`T`\>(`array`, `element`, `maxElements`): `void`
 
 Function which will limit the Amount of Element stored in the Array during
 pushing a new Element. If the Maximum is exited the Elementes will be removed
@@ -374,15 +324,11 @@ limitedPush(a, 6, 10) // => [1,2,3,4,5,6];
 
 `void`
 
-#### Defined in
-
-[lib/helpers/arrayMethods.ts:183](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/arrayMethods.ts#L183)
-
 ___
 
 ### maxOfArray
 
-▸ **maxOfArray**(`arr`, `path`, `defaultValue?`): `Object`
+**maxOfArray**(`arr`, `path`, `defaultValue?`): `Object`
 
 Helper to determine the maximum of an array
 
@@ -423,15 +369,11 @@ maxOfArray(a,"a",1) // => 1
 | `index` | `number` |
 | `max` | `number` |
 
-#### Defined in
-
-[lib/helpers/arrayMethods.ts:417](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/arrayMethods.ts#L417)
-
 ___
 
 ### minOfArray
 
-▸ **minOfArray**<`T`\>(`arr`, `path`, `defaultValue?`): `Object`
+**minOfArray**<`T`\>(`arr`, `path`, `defaultValue?`): `Object`
 
 Helper to determine the minimum of an array
 
@@ -478,15 +420,11 @@ minOfArray(a,"a",1) // => 1
 | `index` | `number` |
 | `min` | `number` |
 
-#### Defined in
-
-[lib/helpers/arrayMethods.ts:365](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/arrayMethods.ts#L365)
-
 ___
 
 ### toSet
 
-▸ **toSet**<`T`\>(`list`): `Set`<`T`\>
+**toSet**<`T`\>(`list`): `Set`<`T`\>
 
 Converts a List to Set.
 
@@ -510,15 +448,11 @@ Converts a List to Set.
 
 The Set
 
-#### Defined in
-
-[lib/helpers/arrayMethods.ts:77](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/arrayMethods.ts#L77)
-
 ___
 
 ### zipArrays
 
-▸ **zipArrays**<`T`, `K`\>(`arr1`, `arr2`): [`T`, `K`][]
+**zipArrays**<`T`, `K`\>(`arr1`, `arr2`): [`T`, `K`][]
 
 Function to ZIP to Arrays.
 
@@ -547,7 +481,3 @@ zipArrays(a,b) // => [(1,"a"), (2, "b"), ...]
 #### Returns
 
 [`T`, `K`][]
-
-#### Defined in
-
-[lib/helpers/arrayMethods.ts:283](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/arrayMethods.ts#L283)

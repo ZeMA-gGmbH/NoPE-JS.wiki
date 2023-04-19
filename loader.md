@@ -1,31 +1,19 @@
 # Namespace: loader
 
-## Table of contents
-
-### Classes
+## Classes
 
 - [NopePackageLoader](../wiki/loader.NopePackageLoader)
 
-### Interfaces
+## Interfaces
 
 - [IConfigFile](../wiki/loader.IConfigFile)
 - [IPackageConfig](../wiki/loader.IPackageConfig)
-
-### Functions
-
-- [generateNopeBasicPackage](../wiki/loader#generatenopebasicpackage)
-- [getPackageLoader](../wiki/loader#getpackageloader)
-- [listFunctions](../wiki/loader#listfunctions)
-- [listPackages](../wiki/loader#listpackages)
-- [loadFunctions](../wiki/loader#loadfunctions)
-- [loadPackages](../wiki/loader#loadpackages)
-- [writeDefaultConfig](../wiki/loader#writedefaultconfig)
 
 ## Functions
 
 ### generateNopeBasicPackage
 
-▸ **generateNopeBasicPackage**(`options`, `singleton?`): [`IPackageDescription`](../wiki/types.nope.IPackageDescription)<{ `communicationLayer`: `symbol` = COMMUNICATION\_LAYER; `dispatcher`: `symbol` = DISPATCHER\_INSTANCE; `dispatcherOptions`: `symbol` = DISPATCHER\_OPTIONS; `emitter`: `symbol` = EMITTER\_INSTANCE; `emitterFactory`: `symbol` = EMITTER\_FACTORY; `observable`: `symbol` = OBSERVABLE\_INSTANCE; `observableFactory`: `symbol` = OBSERVABLE\_FACTORY }\>
+**generateNopeBasicPackage**(`options`, `singleton?`): [`IPackageDescription`](../wiki/types.nope.IPackageDescription)<{ `communicationLayer`: `symbol` = COMMUNICATION\_LAYER; `dispatcher`: `symbol` = DISPATCHER\_INSTANCE; `dispatcherOptions`: `symbol` = DISPATCHER\_OPTIONS; `emitter`: `symbol` = EMITTER\_INSTANCE; `emitterFactory`: `symbol` = EMITTER\_FACTORY; `observable`: `symbol` = OBSERVABLE\_INSTANCE; `observableFactory`: `symbol` = OBSERVABLE\_FACTORY }\>
 
 Generates the Default Package, containing all relevant elements of the
 nope-package. This package is used by the [NopePackageLoader](../wiki/loader.NopePackageLoader) to
@@ -45,15 +33,11 @@ nope-elements into other elements. (To make use of injection, checkout https://i
 
 [`IPackageDescription`](../wiki/types.nope.IPackageDescription)<{ `communicationLayer`: `symbol` = COMMUNICATION\_LAYER; `dispatcher`: `symbol` = DISPATCHER\_INSTANCE; `dispatcherOptions`: `symbol` = DISPATCHER\_OPTIONS; `emitter`: `symbol` = EMITTER\_INSTANCE; `emitterFactory`: `symbol` = EMITTER\_FACTORY; `observable`: `symbol` = OBSERVABLE\_INSTANCE; `observableFactory`: `symbol` = OBSERVABLE\_FACTORY }\>
 
-#### Defined in
-
-[lib/loader/generateNopeBasicPackage.ts:41](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/generateNopeBasicPackage.ts#L41)
-
 ___
 
 ### getPackageLoader
 
-▸ **getPackageLoader**(`dispatcherOptions`, `options?`): [`INopePackageLoader`](../wiki/types.nope.INopePackageLoader)
+**getPackageLoader**(`dispatcherOptions`, `options?`): [`INopePackageLoader`](../wiki/types.nope.INopePackageLoader)
 
 Function to extract the Package-Loader. This one here includes file access.
 
@@ -74,15 +58,11 @@ Function to extract the Package-Loader. This one here includes file access.
 
 The Package loader.
 
-#### Defined in
-
-[lib/loader/getPackageLoader.nodejs.ts:21](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/getPackageLoader.nodejs.ts#L21)
-
 ___
 
 ### listFunctions
 
-▸ **listFunctions**(`dir?`): `Promise`<{ `content`: `any` ; `path`: `string`  }[]\>
+**listFunctions**(`dir?`): `Promise`<{ `content`: `any` ; `path`: `string`  }[]\>
 
 #### Parameters
 
@@ -94,15 +74,11 @@ ___
 
 `Promise`<{ `content`: `any` ; `path`: `string`  }[]\>
 
-#### Defined in
-
-[lib/loader/loadPackages.ts:72](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/loadPackages.ts#L72)
-
 ___
 
 ### listPackages
 
-▸ **listPackages**(`dir?`): `Promise`<{ `package`: [`IPackageDescription`](../wiki/types.nope.IPackageDescription)<`any`\> ; `path`: `string`  }[]\>
+**listPackages**(`dir?`): `Promise`<{ `package`: [`IPackageDescription`](../wiki/types.nope.IPackageDescription)<`any`\> ; `path`: `string`  }[]\>
 
 List the available Packages
 
@@ -118,15 +94,11 @@ List the available Packages
 
 `Promise`<{ `package`: [`IPackageDescription`](../wiki/types.nope.IPackageDescription)<`any`\> ; `path`: `string`  }[]\>
 
-#### Defined in
-
-[lib/loader/loadPackages.ts:44](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/loadPackages.ts#L44)
-
 ___
 
 ### loadFunctions
 
-▸ **loadFunctions**(`loader`, `filename?`, `delay?`): `Promise`<`any`[]\>
+**loadFunctions**(`loader`, `filename?`, `delay?`): `Promise`<`any`[]\>
 
 Helper to read function provided in the defined configuration.
 
@@ -148,15 +120,11 @@ M.Karkowski
 
 `Promise`<`any`[]\>
 
-#### Defined in
-
-[lib/loader/loadPackages.ts:235](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/loadPackages.ts#L235)
-
 ___
 
 ### loadPackages
 
-▸ **loadPackages**(`loader`, `filename?`, `delay?`): `Promise`<`void`\>
+**loadPackages**(`loader`, `filename?`, `delay?`): `Promise`<`void`\>
 
 Function to load the Packages.
 
@@ -174,15 +142,11 @@ Function to load the Packages.
 
 `Promise`<`void`\>
 
-#### Defined in
-
-[lib/loader/loadPackages.ts:146](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/loadPackages.ts#L146)
-
 ___
 
 ### writeDefaultConfig
 
-▸ **writeDefaultConfig**(`dir?`, `filename?`): `Promise`<`void`\>
+**writeDefaultConfig**(`dir?`, `filename?`): `Promise`<`void`\>
 
 Helper Function to write a default configuration.
 
@@ -198,7 +162,3 @@ Helper Function to write a default configuration.
 #### Returns
 
 `Promise`<`void`\>
-
-#### Defined in
-
-[lib/loader/loadPackages.ts:106](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/loader/loadPackages.ts#L106)

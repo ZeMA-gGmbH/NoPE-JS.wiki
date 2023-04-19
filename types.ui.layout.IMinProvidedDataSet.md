@@ -14,29 +14,14 @@ m.karkowski@zema.de
 
 [description]
 
-## Table of contents
-
-### Properties
-
-- [event](../wiki/types.ui.layout.IMinProvidedDataSet#event)
-- [panels](../wiki/types.ui.layout.IMinProvidedDataSet#panels)
-
 ## Properties
 
 ### event
 
-• **event**: `any`
-
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:16](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L16)
+ **event**: `any`
 
 ___
 
 ### panels
 
-• **panels**: [`IPossiblePanels`](../wiki/types.ui.layout#ipossiblepanels)
-
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:17](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L17)
+ **panels**: [`IPossiblePanels`](../wiki/types.ui.layout#ipossiblepanels)

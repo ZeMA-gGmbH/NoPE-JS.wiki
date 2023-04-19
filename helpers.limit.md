@@ -2,22 +2,11 @@
 
 [helpers](../wiki/helpers).limit
 
-## Table of contents
-
-### Type Aliases
-
-- [TLimitedOptions](../wiki/helpers.limit#tlimitedoptions)
-
-### Functions
-
-- [getLimitedOptions](../wiki/helpers.limit#getlimitedoptions)
-- [limitedCalls](../wiki/helpers.limit#limitedcalls)
-
 ## Type Aliases
 
 ### TLimitedOptions
 
-Ƭ **TLimitedOptions**: `Object`
+ **TLimitedOptions**: `Object`
 
 The options for call
 
@@ -39,15 +28,11 @@ The options for call
 | `minDelay` | `number` | - |
 | `queue` | [`string`, `string`, `any`[]][] | An queue that should be used. If not provided, a queue is used. |
 
-#### Defined in
-
-[lib/helpers/limit.ts:14](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/limit.ts#L14)
-
 ## Functions
 
 ### getLimitedOptions
 
-▸ **getLimitedOptions**(`options`): `Partial`<[`TLimitedOptions`](../wiki/helpers.limit#tlimitedoptions)\>
+**getLimitedOptions**(`options`): `Partial`<[`TLimitedOptions`](../wiki/helpers.limit#tlimitedoptions)\>
 
 Helper to get the default options in a shared context
 
@@ -63,15 +48,11 @@ Helper to get the default options in a shared context
 
 The options.
 
-#### Defined in
-
-[lib/helpers/limit.ts:86](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/limit.ts#L86)
-
 ___
 
 ### limitedCalls
 
-▸ **limitedCalls**<`T`\>(`func`, `options`): (...`args`: `any`[]) => `Promise`<`T`\>
+**limitedCalls**<`T`\>(`func`, `options`): (...`args`: `any`[]) => `Promise`<`T`\>
 
 Function to limit the calls based on the settings.
 
@@ -92,7 +73,7 @@ Function to limit the calls based on the settings.
 
 `fn`
 
-▸ (`...args`): `Promise`<`T`\>
+(`...args`): `Promise`<`T`\>
 
 ##### Parameters
 
@@ -103,7 +84,3 @@ Function to limit the calls based on the settings.
 ##### Returns
 
 `Promise`<`T`\>
-
-#### Defined in
-
-[lib/helpers/limit.ts:108](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/limit.ts#L108)

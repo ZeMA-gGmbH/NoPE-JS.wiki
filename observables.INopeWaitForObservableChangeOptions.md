@@ -11,20 +11,11 @@ an [INopeEventEmitter](../wiki/eventEmitter.INopeEventEmitter) or an nope.types.
 
   ↳ **`INopeWaitForObservableChangeOptions`**
 
-## Table of contents
-
-### Properties
-
-- [subscriptionMode](../wiki/observables.INopeWaitForObservableChangeOptions#subscriptionmode)
-- [testCurrent](../wiki/observables.INopeWaitForObservableChangeOptions#testcurrent)
-- [timeout](../wiki/observables.INopeWaitForObservableChangeOptions#timeout)
-- [triggerMode](../wiki/observables.INopeWaitForObservableChangeOptions#triggermode)
-
 ## Properties
 
 ### subscriptionMode
 
-• `Optional` **subscriptionMode**: ``"immediate"`` \| ``"sync"``
+ `Optional` **subscriptionMode**: ``"immediate"`` \| ``"sync"``
 
 The Style, how the callback should be called. 
 use `"immediate"` to prevent cycles. 
@@ -35,29 +26,21 @@ Normaly this options is selected by the system.
 
 [INopeWaitForEventOptions](../wiki/eventEmitter.INopeWaitForEventOptions).[subscriptionMode](../wiki/eventEmitter.INopeWaitForEventOptions#subscriptionmode)
 
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:35](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L35)
-
 ___
 
 ### testCurrent
 
-• `Optional` **testCurrent**: `boolean`
+ `Optional` **testCurrent**: `boolean`
 
 Directly test the current value.
 Otherwise waits for an updated
 value.
 
-#### Defined in
-
-[lib/types/nope/nopeObservable.interface.ts:30](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeObservable.interface.ts#L30)
-
 ___
 
 ### timeout
 
-• `Optional` **timeout**: `number`
+ `Optional` **timeout**: `number`
 
 Timeout in *ms* after the waifFor fails with an `Timeout` Error.
 
@@ -65,15 +48,11 @@ Timeout in *ms* after the waifFor fails with an `Timeout` Error.
 
 [INopeWaitForEventOptions](../wiki/eventEmitter.INopeWaitForEventOptions).[timeout](../wiki/eventEmitter.INopeWaitForEventOptions#timeout)
 
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:49](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L49)
-
 ___
 
 ### triggerMode
 
-• `Optional` **triggerMode**: (``"sub"`` \| ``"super"`` \| ``"direct"``)[]
+ `Optional` **triggerMode**: (``"sub"`` \| ``"super"`` \| ``"direct"``)[]
 
 If the Emitter is connected to the pubsubsystem (see nope.pubSub) 
 message can be shared in different ways: 
@@ -86,7 +65,3 @@ Defaultly on all type of changes the wait method will be react.
 #### Inherited from
 
 [INopeWaitForEventOptions](../wiki/eventEmitter.INopeWaitForEventOptions).[triggerMode](../wiki/eventEmitter.INopeWaitForEventOptions#triggermode)
-
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:45](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L45)

@@ -16,46 +16,27 @@ Helper for the provided data:
 
   ↳ **`IDynamicUiRenderData`**
 
-## Table of contents
-
-### Properties
-
-- [currentUi](../wiki/types.ui.IDynamicUiRenderData#currentui)
-- [dispatcher](../wiki/types.ui.IDynamicUiRenderData#dispatcher)
-- [helpers](../wiki/types.ui.IDynamicUiRenderData#helpers)
-- [libraries](../wiki/types.ui.IDynamicUiRenderData#libraries)
-- [logger](../wiki/types.ui.IDynamicUiRenderData#logger)
-- [session](../wiki/types.ui.IDynamicUiRenderData#session)
-
 ## Properties
 
 ### currentUi
 
-• **currentUi**: [`IBasicLayoutComponent`](../wiki/types.ui.layout.IBasicLayoutComponent)<[`IMinProvidedDataSet`](../wiki/types.ui.layout.IMinProvidedDataSet) & [`IDynamicUiRenderData`](../wiki/types.ui.IDynamicUiRenderData)<`D`\>\>
-
-#### Defined in
-
-[lib/types/ui/helpers.interface.ts:530](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/helpers.interface.ts#L530)
+ **currentUi**: [`IBasicLayoutComponent`](../wiki/types.ui.layout.IBasicLayoutComponent)<[`IMinProvidedDataSet`](../wiki/types.ui.layout.IMinProvidedDataSet) & [`IDynamicUiRenderData`](../wiki/types.ui.IDynamicUiRenderData)<`D`\>\>
 
 ___
 
 ### dispatcher
 
-• **dispatcher**: [`INopeDispatcher`](../wiki/dispatcher.INopeDispatcher)
+ **dispatcher**: [`INopeDispatcher`](../wiki/dispatcher.INopeDispatcher)
 
 #### Inherited from
 
 [IRenderData](../wiki/types.ui.IRenderData).[dispatcher](../wiki/types.ui.IRenderData#dispatcher)
 
-#### Defined in
-
-[lib/types/ui/helpers.interface.ts:523](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/helpers.interface.ts#L523)
-
 ___
 
 ### helpers
 
-• **helpers**: `Object`
+ **helpers**: `Object`
 
 #### Type declaration
 
@@ -100,50 +81,34 @@ ___
 
 [IRenderData](../wiki/types.ui.IRenderData).[helpers](../wiki/types.ui.IRenderData#helpers)
 
-#### Defined in
-
-[lib/types/ui/helpers.interface.ts:229](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/helpers.interface.ts#L229)
-
 ___
 
 ### libraries
 
-• **libraries**: [`TLibraries`](../wiki/types.ui#tlibraries)
+ **libraries**: [`TLibraries`](../wiki/types.ui#tlibraries)
 
 #### Inherited from
 
 [IRenderData](../wiki/types.ui.IRenderData).[libraries](../wiki/types.ui.IRenderData#libraries)
 
-#### Defined in
-
-[lib/types/ui/helpers.interface.ts:524](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/helpers.interface.ts#L524)
-
 ___
 
 ### logger
 
-• **logger**: [`ILogger`](../wiki/logger.ILogger)
+ **logger**: [`ILogger`](../wiki/logger.ILogger)
 
 #### Inherited from
 
 [IRenderData](../wiki/types.ui.IRenderData).[logger](../wiki/types.ui.IRenderData#logger)
 
-#### Defined in
-
-[lib/types/ui/helpers.interface.ts:522](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/helpers.interface.ts#L522)
-
 ___
 
 ### session
 
-• **session**: [`IUiDefinition`](../wiki/types.ui.IUiDefinition)
+ **session**: [`IUiDefinition`](../wiki/types.ui.IUiDefinition)
 
 Contains the information about the session.
 
 #### Inherited from
 
 [IRenderData](../wiki/types.ui.IRenderData).[session](../wiki/types.ui.IRenderData#session)
-
-#### Defined in
-
-[lib/types/ui/helpers.interface.ts:521](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/helpers.interface.ts#L521)

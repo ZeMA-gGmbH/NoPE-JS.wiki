@@ -2,107 +2,53 @@
 
 [logger](../wiki/logger).ILogger
 
-## Table of contents
-
-### Properties
-
-- [DEBUG](../wiki/logger.ILogger#debug)
-- [ERROR](../wiki/logger.ILogger#error)
-- [INFO](../wiki/logger.ILogger#info)
-- [OFF](../wiki/logger.ILogger#off)
-- [TIME](../wiki/logger.ILogger#time)
-- [TRACE](../wiki/logger.ILogger#trace)
-- [WARN](../wiki/logger.ILogger#warn)
-
-### Methods
-
-- [debug](../wiki/logger.ILogger#debug-1)
-- [enabledFor](../wiki/logger.ILogger#enabledfor)
-- [error](../wiki/logger.ILogger#error-1)
-- [getLevel](../wiki/logger.ILogger#getlevel)
-- [info](../wiki/logger.ILogger#info-1)
-- [log](../wiki/logger.ILogger#log)
-- [setLevel](../wiki/logger.ILogger#setlevel)
-- [time](../wiki/logger.ILogger#time-1)
-- [timeEnd](../wiki/logger.ILogger#timeend)
-- [trace](../wiki/logger.ILogger#trace-1)
-- [warn](../wiki/logger.ILogger#warn-1)
-
 ## Properties
 
 ### DEBUG
 
-• **DEBUG**: `ILogLevel`
-
-#### Defined in
-
-node_modules/js-logger/src/logger.d.ts:3
+ **DEBUG**: `ILogLevel`
 
 ___
 
 ### ERROR
 
-• **ERROR**: `ILogLevel`
-
-#### Defined in
-
-node_modules/js-logger/src/logger.d.ts:7
+ **ERROR**: `ILogLevel`
 
 ___
 
 ### INFO
 
-• **INFO**: `ILogLevel`
-
-#### Defined in
-
-node_modules/js-logger/src/logger.d.ts:4
+ **INFO**: `ILogLevel`
 
 ___
 
 ### OFF
 
-• **OFF**: `ILogLevel`
-
-#### Defined in
-
-node_modules/js-logger/src/logger.d.ts:8
+ **OFF**: `ILogLevel`
 
 ___
 
 ### TIME
 
-• **TIME**: `ILogLevel`
-
-#### Defined in
-
-node_modules/js-logger/src/logger.d.ts:5
+ **TIME**: `ILogLevel`
 
 ___
 
 ### TRACE
 
-• **TRACE**: `ILogLevel`
-
-#### Defined in
-
-node_modules/js-logger/src/logger.d.ts:2
+ **TRACE**: `ILogLevel`
 
 ___
 
 ### WARN
 
-• **WARN**: `ILogLevel`
-
-#### Defined in
-
-node_modules/js-logger/src/logger.d.ts:6
+ **WARN**: `ILogLevel`
 
 ## Methods
 
 ### debug
 
-▸ **debug**(`...x`): `void`
+**debug**(`...x`): `void`
 
 #### Parameters
 
@@ -114,15 +60,11 @@ node_modules/js-logger/src/logger.d.ts:6
 
 `void`
 
-#### Defined in
-
-node_modules/js-logger/src/logger.d.ts:11
-
 ___
 
 ### enabledFor
 
-▸ **enabledFor**(`level`): `boolean`
+**enabledFor**(`level`): `boolean`
 
 #### Parameters
 
@@ -134,15 +76,11 @@ ___
 
 `boolean`
 
-#### Defined in
-
-node_modules/js-logger/src/logger.d.ts:35
-
 ___
 
 ### error
 
-▸ **error**(`...x`): `void`
+**error**(`...x`): `void`
 
 #### Parameters
 
@@ -154,15 +92,11 @@ ___
 
 `void`
 
-#### Defined in
-
-node_modules/js-logger/src/logger.d.ts:15
-
 ___
 
 ### getLevel
 
-▸ **getLevel**(): `ILogLevel`
+**getLevel**(): `ILogLevel`
 
 Gets the global logging filter level
 
@@ -172,15 +106,11 @@ Gets the global logging filter level
 
 the current logging level
 
-#### Defined in
-
-node_modules/js-logger/src/logger.d.ts:33
-
 ___
 
 ### info
 
-▸ **info**(`...x`): `void`
+**info**(`...x`): `void`
 
 #### Parameters
 
@@ -191,16 +121,12 @@ ___
 #### Returns
 
 `void`
-
-#### Defined in
-
-node_modules/js-logger/src/logger.d.ts:12
 
 ___
 
 ### log
 
-▸ **log**(`...x`): `void`
+**log**(`...x`): `void`
 
 #### Parameters
 
@@ -212,15 +138,11 @@ ___
 
 `void`
 
-#### Defined in
-
-node_modules/js-logger/src/logger.d.ts:13
-
 ___
 
 ### setLevel
 
-▸ **setLevel**(`level`): `void`
+**setLevel**(`level`): `void`
 
 Sets the global logging filter level which applies to *all* previously
 registered, and future Logger instances. (note that named loggers (retrieved
@@ -236,15 +158,11 @@ via `Logger.get`) can be configured independently if required).
 
 `void`
 
-#### Defined in
-
-node_modules/js-logger/src/logger.d.ts:26
-
 ___
 
 ### time
 
-▸ **time**(`label`): `void`
+**time**(`label`): `void`
 
 #### Parameters
 
@@ -255,16 +173,12 @@ ___
 #### Returns
 
 `void`
-
-#### Defined in
-
-node_modules/js-logger/src/logger.d.ts:16
 
 ___
 
 ### timeEnd
 
-▸ **timeEnd**(`label`): `void`
+**timeEnd**(`label`): `void`
 
 #### Parameters
 
@@ -276,15 +190,11 @@ ___
 
 `void`
 
-#### Defined in
-
-node_modules/js-logger/src/logger.d.ts:17
-
 ___
 
 ### trace
 
-▸ **trace**(`...x`): `void`
+**trace**(`...x`): `void`
 
 #### Parameters
 
@@ -295,16 +205,12 @@ ___
 #### Returns
 
 `void`
-
-#### Defined in
-
-node_modules/js-logger/src/logger.d.ts:10
 
 ___
 
 ### warn
 
-▸ **warn**(`...x`): `void`
+**warn**(`...x`): `void`
 
 #### Parameters
 
@@ -315,7 +221,3 @@ ___
 #### Returns
 
 `void`
-
-#### Defined in
-
-node_modules/js-logger/src/logger.d.ts:14

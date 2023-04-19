@@ -118,51 +118,19 @@ INopeInstanceManager
 
 - [`NopeInstanceManager`](../wiki/dispatcher.instanceManager.NopeInstanceManager)
 
-## Table of contents
-
-### Properties
-
-- [constructorServices](../wiki/types.nope.INopeInstanceManager#constructorservices)
-- [constructors](../wiki/types.nope.INopeInstanceManager#constructors)
-- [instances](../wiki/types.nope.INopeInstanceManager#instances)
-- [internalInstances](../wiki/types.nope.INopeInstanceManager#internalinstances)
-- [ready](../wiki/types.nope.INopeInstanceManager#ready)
-
-### Methods
-
-- [constructorExists](../wiki/types.nope.INopeInstanceManager#constructorexists)
-- [createInstance](../wiki/types.nope.INopeInstanceManager#createinstance)
-- [deleteInstance](../wiki/types.nope.INopeInstanceManager#deleteinstance)
-- [dispose](../wiki/types.nope.INopeInstanceManager#dispose)
-- [getInstanceDescription](../wiki/types.nope.INopeInstanceManager#getinstancedescription)
-- [getInstancesOfType](../wiki/types.nope.INopeInstanceManager#getinstancesoftype)
-- [getManagerOfInstance](../wiki/types.nope.INopeInstanceManager#getmanagerofinstance)
-- [instanceExists](../wiki/types.nope.INopeInstanceManager#instanceexists)
-- [registerConstructor](../wiki/types.nope.INopeInstanceManager#registerconstructor)
-- [registerInstance](../wiki/types.nope.INopeInstanceManager#registerinstance)
-- [registerInternalWrapperGenerator](../wiki/types.nope.INopeInstanceManager#registerinternalwrappergenerator)
-- [reset](../wiki/types.nope.INopeInstanceManager#reset)
-- [toDescription](../wiki/types.nope.INopeInstanceManager#todescription)
-- [unregisterConstructor](../wiki/types.nope.INopeInstanceManager#unregisterconstructor)
-- [unregisterInternalWrapperGenerator](../wiki/types.nope.INopeInstanceManager#unregisterinternalwrappergenerator)
-
 ## Properties
 
 ### constructorServices
 
-• `Readonly` **constructorServices**: [`INopeObservable`](../wiki/observables.INopeObservable)<`string`[], `string`[], `string`[], [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
+ `Readonly` **constructorServices**: [`INopeObservable`](../wiki/observables.INopeObservable)<`string`[], `string`[], `string`[], [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
 
 Contains the rpcs used to create instances.
-
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:189](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L189)
 
 ___
 
 ### constructors
 
-• `Readonly` **constructors**: [`IMapBasedMergeData`](../wiki/types.nope.IMapBasedMergeData)<`string`, `string`[], `string`, `string`\>
+ `Readonly` **constructors**: [`IMapBasedMergeData`](../wiki/types.nope.IMapBasedMergeData)<`string`, `string`[], `string`, `string`\>
 
 Overview of the available Constructors in the
 network.
@@ -175,15 +143,11 @@ M.Karkowski
 
 INopeInstanceManager
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:179](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L179)
-
 ___
 
 ### instances
 
-• `Readonly` **instances**: [`IMapBasedMergeData`](../wiki/types.nope.IMapBasedMergeData)<`string`, [`IAvailableInstancesMsg`](../wiki/types.nope#iavailableinstancesmsg), `string`, [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription)\>
+ `Readonly` **instances**: [`IMapBasedMergeData`](../wiki/types.nope.IMapBasedMergeData)<`string`, [`IAvailableInstancesMsg`](../wiki/types.nope#iavailableinstancesmsg), `string`, [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription)\>
 
 Overview of the available instances in the network.
 
@@ -200,15 +164,11 @@ M.Karkowski
 
 INopeInstanceManager
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:205](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L205)
-
 ___
 
 ### internalInstances
 
-• `Readonly` **internalInstances**: [`INopeObservable`](../wiki/observables.INopeObservable)<`string`[], `string`[], `string`[], [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
+ `Readonly` **internalInstances**: [`INopeObservable`](../wiki/observables.INopeObservable)<`string`[], `string`[], `string`[], [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
 
 Contains the identifiers of the instances, which are hosted in the provided dispatcher.
 
@@ -220,15 +180,11 @@ M.Karkowski
 
 INopeInstanceManager
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:219](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L219)
-
 ___
 
 ### ready
 
-• `Readonly` **ready**: [`INopeObservable`](../wiki/observables.INopeObservable)<`boolean`, `boolean`, `boolean`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
+ `Readonly` **ready**: [`INopeObservable`](../wiki/observables.INopeObservable)<`boolean`, `boolean`, `boolean`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
 
 Flag to indicate, that the system is ready.
 
@@ -240,15 +196,11 @@ M.Karkowski
 
 INopeInstanceManager
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:165](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L165)
-
 ## Methods
 
 ### constructorExists
 
-▸ **constructorExists**(`typeIdentifier`): `boolean`
+**constructorExists**(`typeIdentifier`): `boolean`
 
 Helper to test if a constructor linkt to the provided "typeIdentifier" exists or not.
 
@@ -272,15 +224,11 @@ INopeInstanceManager
 
 Result
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:384](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L384)
-
 ___
 
 ### createInstance
 
-▸ **createInstance**<`I`\>(`description`, `options?`): `Promise`<`I` & [`IGenericNopeModule`](../wiki/modules.IGenericNopeModule)\>
+**createInstance**<`I`\>(`description`, `options?`): `Promise`<`I` & [`IGenericNopeModule`](../wiki/modules.IGenericNopeModule)\>
 
 Allows to create an instance. This might be the case on remote dispatchers or
 on the same element. Only a wrapper is returned, which communicates with a
@@ -339,15 +287,11 @@ INopeInstanceManager
 
 `Promise`<`I` & [`IGenericNopeModule`](../wiki/modules.IGenericNopeModule)\>
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:300](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L300)
-
 ___
 
 ### deleteInstance
 
-▸ **deleteInstance**<`I`\>(`instance`): `Promise`<`boolean`\>
+**deleteInstance**<`I`\>(`instance`): `Promise`<`boolean`\>
 
 Disposes an instance and removes it. Thereby the Instance wont be available for other
 InstanceManagers in the system.
@@ -376,15 +320,11 @@ INopeInstanceManager
 
 `Promise`<`boolean`\>
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:433](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L433)
-
 ___
 
 ### dispose
 
-▸ **dispose**(): `Promise`<`void`\>
+**dispose**(): `Promise`<`void`\>
 
 Disposes all instances and the Manager.
 
@@ -402,15 +342,11 @@ INopeInstanceManager
 
 {Promise<void>}
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:452](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L452)
-
 ___
 
 ### getInstanceDescription
 
-▸ **getInstanceDescription**(`instanceIdentifier`): ``false`` \| [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription)
+**getInstanceDescription**(`instanceIdentifier`): ``false`` \| [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription)
 
 Returns the instance Description for a specific instance. It is just a simplified wrapper
 for the "instances"-property.
@@ -433,15 +369,11 @@ INopeInstanceManager
 
 ``false`` \| [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription)
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:405](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L405)
-
 ___
 
 ### getInstancesOfType
 
-▸ **getInstancesOfType**<`I`\>(`type`): `Promise`<`I` & [`IGenericNopeModule`](../wiki/modules.IGenericNopeModule)[]\>
+**getInstancesOfType**<`I`\>(`type`): `Promise`<`I` & [`IGenericNopeModule`](../wiki/modules.IGenericNopeModule)[]\>
 
 Creates Wrappers for the Type of the given element.
 
@@ -461,15 +393,11 @@ Creates Wrappers for the Type of the given element.
 
 `Promise`<`I` & [`IGenericNopeModule`](../wiki/modules.IGenericNopeModule)[]\>
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:339](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L339)
-
 ___
 
 ### getManagerOfInstance
 
-▸ **getManagerOfInstance**(`instanceIdentifier`): ``false`` \| [`INopeStatusInfo`](../wiki/types.nope.INopeStatusInfo)
+**getManagerOfInstance**(`instanceIdentifier`): ``false`` \| [`INopeStatusInfo`](../wiki/types.nope.INopeStatusInfo)
 
 Returns the hosting dispatcher for the given instance.
 
@@ -493,15 +421,11 @@ INopeInstanceManager
 
 The Status or false if not present.
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:394](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L394)
-
 ___
 
 ### instanceExists
 
-▸ **instanceExists**(`instanceIdentifier`): `boolean`
+**instanceExists**(`instanceIdentifier`): `boolean`
 
 Helper, to test if an instance with the given identifier exists or not.
 
@@ -525,15 +449,11 @@ INopeInstanceManager
 
 Result
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:374](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L374)
-
 ___
 
 ### registerConstructor
 
-▸ **registerConstructor**<`I`\>(`typeIdentifier`, `cb`): `Promise`<`void`\>
+**registerConstructor**<`I`\>(`typeIdentifier`, `cb`): `Promise`<`void`\>
 
 Registers a Constructor, that enables other NopeInstanceManagers to create an instance of the
 given type. Therefore a callback "cb" is registered with the given "typeIdentifier".
@@ -581,15 +501,11 @@ INopeInstanceManager
 
 `Promise`<`void`\>
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:249](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L249)
-
 ___
 
 ### registerInstance
 
-▸ **registerInstance**<`I`\>(`instance`): `Promise`<`I`\>
+**registerInstance**<`I`\>(`instance`): `Promise`<`I`\>
 
 Option, to statically register an instance, without using an specific generator etc.
 This instance is just present in the network.
@@ -618,15 +534,11 @@ INopeInstanceManager
 
 `Promise`<`I`\>
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:419](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L419)
-
 ___
 
 ### registerInternalWrapperGenerator
 
-▸ **registerInternalWrapperGenerator**(`typeIdentifier`, `cb`): `void`
+**registerInternalWrapperGenerator**(`typeIdentifier`, `cb`): `void`
 
 Defaultly a generic wrapper will be returned, when an instance is created. you
 can specifiy specific wrapper type for different "typeIdentifier" with this method.
@@ -650,15 +562,11 @@ INopeInstanceManager
 
 `void`
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:352](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L352)
-
 ___
 
 ### reset
 
-▸ **reset**(): `void`
+**reset**(): `void`
 
 Resets the Instance Manager.
 
@@ -674,15 +582,11 @@ INopeInstanceManager
 
 `void`
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:443](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L443)
-
 ___
 
 ### toDescription
 
-▸ **toDescription**(): `Object`
+**toDescription**(): `Object`
 
 Description of an Instance-Manager
 
@@ -699,15 +603,11 @@ Description of an Instance-Manager
 | `instances.all` | [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription)[] |
 | `instances.internal` | `string`[] |
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:457](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L457)
-
 ___
 
 ### unregisterConstructor
 
-▸ **unregisterConstructor**(`typeIdentifier`): `Promise`<`void`\>
+**unregisterConstructor**(`typeIdentifier`): `Promise`<`void`\>
 
 Unregisters a present Constructor. After this, created instances are still valid, the user isnt
 able to create new ones.
@@ -730,15 +630,11 @@ INopeInstanceManager
 
 `Promise`<`void`\>
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:263](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L263)
-
 ___
 
 ### unregisterInternalWrapperGenerator
 
-▸ **unregisterInternalWrapperGenerator**(`typeIdentifier`): `void`
+**unregisterInternalWrapperGenerator**(`typeIdentifier`): `void`
 
 Removes a specific generator for for a wrapper.
 
@@ -759,7 +655,3 @@ INopeInstanceManager
 #### Returns
 
 `void`
-
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:364](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L364)

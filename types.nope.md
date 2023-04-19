@@ -2,52 +2,11 @@
 
 [types](../wiki/types).nope
 
-## Table of contents
-
-### References
-
-- [IAuthor](../wiki/types.nope#iauthor)
-- [IDispatcherConstructor](../wiki/types.nope#idispatcherconstructor)
-- [IEventAdditionalData](../wiki/types.nope#ieventadditionaldata)
-- [IEventCallback](../wiki/types.nope#ieventcallback)
-- [IEventOptions](../wiki/types.nope#ieventoptions)
-- [IGenerateInstanceCallback](../wiki/types.nope#igenerateinstancecallback)
-- [IGenerateRemoteInstanceCallback](../wiki/types.nope#igenerateremoteinstancecallback)
-- [IGenerateRemoteInstanceForOtherDispatcherCallback](../wiki/types.nope#igenerateremoteinstanceforotherdispatchercallback)
-- [IGenericNopeModule](../wiki/types.nope#igenericnopemodule)
-- [IHostOverview](../wiki/types.nope#ihostoverview)
-- [INopeConnectivityManager](../wiki/types.nope#inopeconnectivitymanager)
-- [INopeDispatcher](../wiki/types.nope#inopedispatcher)
-- [INopeDispatcherOptions](../wiki/types.nope#inopedispatcheroptions)
-- [INopeEventEmitter](../wiki/types.nope#inopeeventemitter)
-- [INopeINopeConnectivityOptions](../wiki/types.nope#inopeinopeconnectivityoptions)
-- [INopeINopeConnectivityTimeOptions](../wiki/types.nope#inopeinopeconnectivitytimeoptions)
-- [INopeModule](../wiki/types.nope#inopemodule)
-- [INopeModuleDescription](../wiki/types.nope#inopemoduledescription)
-- [INopeObservable](../wiki/types.nope#inopeobservable)
-- [INopeObserver](../wiki/types.nope#inopeobserver)
-- [INopePartialObserver](../wiki/types.nope#inopepartialobserver)
-- [INopePromise](../wiki/types.nope#inopepromise)
-- [INopeRpcManager](../wiki/types.nope#inoperpcmanager)
-- [INopeSubscriptionOptions](../wiki/types.nope#inopesubscriptionoptions)
-- [INopeWaitForEventOptions](../wiki/types.nope#inopewaitforeventoptions)
-- [INopeWaitForObservableChangeOptions](../wiki/types.nope#inopewaitforobservablechangeoptions)
-- [IObservableType](../wiki/types.nope#iobservabletype)
-- [IParsableDescription](../wiki/types.nope#iparsabledescription)
-- [IPartialObserver](../wiki/types.nope#ipartialobserver)
-- [IPipe](../wiki/types.nope#ipipe)
-- [IServiceOptions](../wiki/types.nope#iserviceoptions)
-- [IValidPromise](../wiki/types.nope#ivalidpromise)
-- [IVersion](../wiki/types.nope#iversion)
-- [IWaitForCallback](../wiki/types.nope#iwaitforcallback)
-- [ValidDefaultSelectors](../wiki/types.nope#validdefaultselectors)
-- [ValidSelectorFunction](../wiki/types.nope#validselectorfunction)
-
-### Enumerations
+## Enumerations
 
 - [ENopeDispatcherStatus](../wiki/types.nope.ENopeDispatcherStatus)
 
-### Interfaces
+## Interfaces
 
 - [IAurevoirMsg](../wiki/types.nope.IAurevoirMsg)
 - [IAvailableServicesMsg](../wiki/types.nope.IAvailableServicesMsg)
@@ -88,26 +47,6 @@
 - [IRpcResponseMsg](../wiki/types.nope.IRpcResponseMsg)
 - [IRpcUnregisterMsg](../wiki/types.nope.IRpcUnregisterMsg)
 - [ITopicSetContentOptions](../wiki/types.nope.ITopicSetContentOptions)
-
-### Type Aliases
-
-- [Eventname](../wiki/types.nope#eventname)
-- [EventnameToEventType](../wiki/types.nope#eventnametoeventtype)
-- [IAvailableInstancesMsg](../wiki/types.nope#iavailableinstancesmsg)
-- [INopeActivationHanlder](../wiki/types.nope#inopeactivationhanlder)
-- [INopeDescriptorSchemaBaseTypes](../wiki/types.nope#inopedescriptorschemabasetypes)
-- [INopeDescriptorSchemaTypes](../wiki/types.nope#inopedescriptorschematypes)
-- [INopeTopic](../wiki/types.nope#inopetopic)
-- [INopeTopicWithDirectAccess](../wiki/types.nope#inopetopicwithdirectaccess)
-- [ITaskCancelationMsg](../wiki/types.nope#itaskcancelationmsg)
-- [TConstructorCallback](../wiki/types.nope#tconstructorcallback)
-- [TGenerateWrapperCallback](../wiki/types.nope#tgeneratewrappercallback)
-- [TValidAsssignmentChecker](../wiki/types.nope#tvalidasssignmentchecker)
-- [ValidCallOptions](../wiki/types.nope#validcalloptions)
-
-### Variables
-
-- [Eventnames](../wiki/types.nope#eventnames)
 
 ## References
 
@@ -329,19 +268,15 @@ Re-exports [ValidSelectorFunction](../wiki/dispatcher.rpcManager#validselectorfu
 
 ### Eventname
 
-Ƭ **Eventname**: keyof [`EventnameToEventType`](../wiki/types.nope#eventnametoeventtype)
+ **Eventname**: keyof [`EventnameToEventType`](../wiki/types.nope#eventnametoeventtype)
 
 Valid names of the events.
-
-#### Defined in
-
-[lib/types/nope/nopeCommunication.interface.ts:234](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCommunication.interface.ts#L234)
 
 ___
 
 ### EventnameToEventType
 
-Ƭ **EventnameToEventType**: `Object`
+ **EventnameToEventType**: `Object`
 
 A Mapping, mapping the event name to the Type and Message.
 
@@ -362,15 +297,11 @@ A Mapping, mapping the event name to the Type and Message.
 | `taskCancelation` | [`ITaskCancelationMsg`](../wiki/types.nope#itaskcancelationmsg) |
 | `tasks` | `any` |
 
-#### Defined in
-
-[lib/types/nope/nopeCommunication.interface.ts:216](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCommunication.interface.ts#L216)
-
 ___
 
 ### IAvailableInstancesMsg
 
-Ƭ **IAvailableInstancesMsg**: `Object`
+ **IAvailableInstancesMsg**: `Object`
 
 #### Type declaration
 
@@ -379,19 +310,15 @@ ___
 | `dispatcher` | `string` | The Id of the Dispatcher |
 | `instances` | [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription)[] | The List of available Instance Creators. |
 
-#### Defined in
-
-[lib/types/nope/nopeCommunication.interface.ts:268](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCommunication.interface.ts#L268)
-
 ___
 
 ### INopeActivationHanlder
 
-Ƭ **INopeActivationHanlder**: (`_context`: `interfaces.Context`, `_instance`: `any`) => `any`
+ **INopeActivationHanlder**: (`_context`: `interfaces.Context`, `_instance`: `any`) => `any`
 
 #### Type declaration
 
-▸ (`_context`, `_instance`): `any`
+(`_context`, `_instance`): `any`
 
 ##### Parameters
 
@@ -404,42 +331,30 @@ ___
 
 `any`
 
-#### Defined in
-
-[lib/types/nope/nopePackage.interface.ts:218](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopePackage.interface.ts#L218)
-
 ___
 
 ### INopeDescriptorSchemaBaseTypes
 
-Ƭ **INopeDescriptorSchemaBaseTypes**: ``"string"`` \| ``"number"`` \| ``"integer"`` \| ``"object"`` \| ``"array"`` \| ``"boolean"`` \| ``"null"`` \| ``"function"``
+ **INopeDescriptorSchemaBaseTypes**: ``"string"`` \| ``"number"`` \| ``"integer"`` \| ``"object"`` \| ``"array"`` \| ``"boolean"`` \| ``"null"`` \| ``"function"``
 
 Valid Descriptor types
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:12](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L12)
 
 ___
 
 ### INopeDescriptorSchemaTypes
 
-Ƭ **INopeDescriptorSchemaTypes**: [`INopeDescriptorSchemaBaseTypes`](../wiki/types.nope#inopedescriptorschemabasetypes) \| [`INopeDescriptorSchemaBaseTypes`](../wiki/types.nope#inopedescriptorschemabasetypes)[] \| { `$ref`: `string`  }
+ **INopeDescriptorSchemaTypes**: [`INopeDescriptorSchemaBaseTypes`](../wiki/types.nope#inopedescriptorschemabasetypes) \| [`INopeDescriptorSchemaBaseTypes`](../wiki/types.nope#inopedescriptorschemabasetypes)[] \| { `$ref`: `string`  }
 
 A (JSON-Schema and) Nope-Descriptor allows to use multiple types.
 Therefore this type uses some additonal types. Alternativly, a reference
 **`$ref`** can be used to describe some data. Therefore the schema
 must be availalbe on the reference.
 
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:28](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L28)
-
 ___
 
 ### INopeTopic
 
-Ƭ **INopeTopic**<`T`, `S`, `G`\>: [`INopeEventEmitter`](../wiki/eventEmitter.INopeEventEmitter)<`T`, `S`, `G`, [`ITopicSetContentOptions`](../wiki/types.nope.ITopicSetContentOptions)\>
+ **INopeTopic**<`T`, `S`, `G`\>: [`INopeEventEmitter`](../wiki/eventEmitter.INopeEventEmitter)<`T`, `S`, `G`, [`ITopicSetContentOptions`](../wiki/types.nope.ITopicSetContentOptions)\>
 
 The Topic Type.
 
@@ -451,15 +366,11 @@ The Topic Type.
 | `S` | `T` |
 | `G` | `T` |
 
-#### Defined in
-
-[lib/types/nope/nopePubSub.interface.ts:26](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopePubSub.interface.ts#L26)
-
 ___
 
 ### INopeTopicWithDirectAccess
 
-Ƭ **INopeTopicWithDirectAccess**<`T`, `S`, `G`\>: [`INopeObservable`](../wiki/observables.INopeObservable)<`T`, `S`, `G`, [`ITopicSetContentOptions`](../wiki/types.nope.ITopicSetContentOptions)\>
+ **INopeTopicWithDirectAccess**<`T`, `S`, `G`\>: [`INopeObservable`](../wiki/observables.INopeObservable)<`T`, `S`, `G`, [`ITopicSetContentOptions`](../wiki/types.nope.ITopicSetContentOptions)\>
 
 #### Type parameters
 
@@ -469,15 +380,11 @@ ___
 | `S` | `T` |
 | `G` | `T` |
 
-#### Defined in
-
-[lib/types/nope/nopePubSub.interface.ts:33](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopePubSub.interface.ts#L33)
-
 ___
 
 ### ITaskCancelationMsg
 
-Ƭ **ITaskCancelationMsg**: `Object`
+ **ITaskCancelationMsg**: `Object`
 
 #### Type declaration
 
@@ -488,15 +395,11 @@ ___
 | `reason` | `any` | Reason, why the Task has been canceled. |
 | `taskId` | `string` | ID of the canceled Task |
 
-#### Defined in
-
-[lib/types/nope/nopeCommunication.interface.ts:301](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCommunication.interface.ts#L301)
-
 ___
 
 ### TConstructorCallback
 
-Ƭ **TConstructorCallback**<`I`\>: (`core`: [`INopeCore`](../wiki/types.nope.INopeCore), `identifier`: `string`, ...`args`: `any`) => `Promise`<`I`\>
+ **TConstructorCallback**<`I`\>: (`core`: [`INopeCore`](../wiki/types.nope.INopeCore), `identifier`: `string`, ...`args`: `any`) => `Promise`<`I`\>
 
 #### Type parameters
 
@@ -506,7 +409,7 @@ ___
 
 #### Type declaration
 
-▸ (`core`, `identifier`, `...args`): `Promise`<`I`\>
+(`core`, `identifier`, `...args`): `Promise`<`I`\>
 
 ##### Parameters
 
@@ -520,15 +423,11 @@ ___
 
 `Promise`<`I`\>
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:24](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L24)
-
 ___
 
 ### TGenerateWrapperCallback
 
-Ƭ **TGenerateWrapperCallback**<`I`\>: (`core`: [`INopeCore`](../wiki/types.nope.INopeCore), `description`: [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription), `options`: { `linkEvents`: `boolean` ; `linkProperties`: `boolean`  }, ...`args`: `any`) => `Promise`<`I`\>
+ **TGenerateWrapperCallback**<`I`\>: (`core`: [`INopeCore`](../wiki/types.nope.INopeCore), `description`: [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription), `options`: { `linkEvents`: `boolean` ; `linkProperties`: `boolean`  }, ...`args`: `any`) => `Promise`<`I`\>
 
 #### Type parameters
 
@@ -538,7 +437,7 @@ ___
 
 #### Type declaration
 
-▸ (`core`, `description`, `options`, `...args`): `Promise`<`I`\>
+(`core`, `description`, `options`, `...args`): `Promise`<`I`\>
 
 ##### Parameters
 
@@ -555,19 +454,15 @@ ___
 
 `Promise`<`I`\>
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:31](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L31)
-
 ___
 
 ### TValidAsssignmentChecker
 
-Ƭ **TValidAsssignmentChecker**: (`module`: [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription), `usedDispatcher`: [`INopeStatusInfo`](../wiki/types.nope.INopeStatusInfo)) => `Promise`<`boolean`\>
+ **TValidAsssignmentChecker**: (`module`: [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription), `usedDispatcher`: [`INopeStatusInfo`](../wiki/types.nope.INopeStatusInfo)) => `Promise`<`boolean`\>
 
 #### Type declaration
 
-▸ (`module`, `usedDispatcher`): `Promise`<`boolean`\>
+(`module`, `usedDispatcher`): `Promise`<`boolean`\>
 
 ##### Parameters
 
@@ -580,28 +475,16 @@ ___
 
 `Promise`<`boolean`\>
 
-#### Defined in
-
-[lib/types/nope/nopeInstanceManager.interface.ts:42](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeInstanceManager.interface.ts#L42)
-
 ___
 
 ### ValidCallOptions
 
-Ƭ **ValidCallOptions**: `Partial`<[`ICallOptions`](../wiki/types.nope.ICallOptions)\> & { `selector?`: [`ValidSelectorFunction`](../wiki/dispatcher.rpcManager#validselectorfunction)  } & [`IExtraData`](../wiki/types.nope.IExtraData)
-
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:47](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L47)
+ **ValidCallOptions**: `Partial`<[`ICallOptions`](../wiki/types.nope.ICallOptions)\> & { `selector?`: [`ValidSelectorFunction`](../wiki/dispatcher.rpcManager#validselectorfunction)  } & [`IExtraData`](../wiki/types.nope.IExtraData)
 
 ## Variables
 
 ### Eventnames
 
-• `Const` **Eventnames**: [`Eventname`](../wiki/types.nope#eventname)[]
+ `Const` **Eventnames**: [`Eventname`](../wiki/types.nope#eventname)[]
 
 List containing all valid Eventnames.
-
-#### Defined in
-
-[lib/types/nope/nopeCommunication.interface.ts:239](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCommunication.interface.ts#L239)

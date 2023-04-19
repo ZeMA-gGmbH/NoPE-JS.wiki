@@ -26,36 +26,11 @@ INopeDispatcher
 
   ↳ **`INopeDispatcher`**
 
-## Table of contents
-
-### Properties
-
-- [communicator](../wiki/dispatcher.INopeDispatcher#communicator)
-- [connectivityManager](../wiki/dispatcher.INopeDispatcher#connectivitymanager)
-- [dataDistributor](../wiki/dispatcher.INopeDispatcher#datadistributor)
-- [disposing](../wiki/dispatcher.INopeDispatcher#disposing)
-- [eventDistributor](../wiki/dispatcher.INopeDispatcher#eventdistributor)
-- [id](../wiki/dispatcher.INopeDispatcher#id)
-- [instanceManager](../wiki/dispatcher.INopeDispatcher#instancemanager)
-- [options](../wiki/dispatcher.INopeDispatcher#options)
-- [ready](../wiki/dispatcher.INopeDispatcher#ready)
-- [rpcManager](../wiki/dispatcher.INopeDispatcher#rpcmanager)
-
-### Methods
-
-- [dispose](../wiki/dispatcher.INopeDispatcher#dispose)
-- [emitEvent](../wiki/dispatcher.INopeDispatcher#emitevent)
-- [pullData](../wiki/dispatcher.INopeDispatcher#pulldata)
-- [pushData](../wiki/dispatcher.INopeDispatcher#pushdata)
-- [query](../wiki/dispatcher.INopeDispatcher#query)
-- [subscribeToEvent](../wiki/dispatcher.INopeDispatcher#subscribetoevent)
-- [toDescription](../wiki/dispatcher.INopeDispatcher#todescription)
-
 ## Properties
 
 ### communicator
 
-• `Readonly` **communicator**: [`ICommunicationBridge`](../wiki/types.nope.ICommunicationBridge)
+ `Readonly` **communicator**: [`ICommunicationBridge`](../wiki/types.nope.ICommunicationBridge)
 
 The Communicator which is used
 
@@ -71,15 +46,11 @@ INopeCore
 
 [INopeCore](../wiki/types.nope.INopeCore).[communicator](../wiki/types.nope.INopeCore#communicator)
 
-#### Defined in
-
-[lib/types/nope/nopeCore.interface.ts:51](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCore.interface.ts#L51)
-
 ___
 
 ### connectivityManager
 
-• `Readonly` **connectivityManager**: [`INopeConnectivityManager`](../wiki/dispatcher.connectivityManager.INopeConnectivityManager)
+ `Readonly` **connectivityManager**: [`INopeConnectivityManager`](../wiki/dispatcher.connectivityManager.INopeConnectivityManager)
 
 System to manage the connectitivy of other dispatchers.
 
@@ -95,15 +66,11 @@ INopeCore
 
 [INopeCore](../wiki/types.nope.INopeCore).[connectivityManager](../wiki/types.nope.INopeCore#connectivitymanager)
 
-#### Defined in
-
-[lib/types/nope/nopeCore.interface.ts:81](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCore.interface.ts#L81)
-
 ___
 
 ### dataDistributor
 
-• `Readonly` **dataDistributor**: [`IDataPubSubSystem`](../wiki/types.nope.IDataPubSubSystem)<[`ITopicSetContentOptions`](../wiki/types.nope.ITopicSetContentOptions), [`INopeObservable`](../wiki/observables.INopeObservable)<`unknown`, `unknown`, `unknown`, [`ITopicSetContentOptions`](../wiki/types.nope.ITopicSetContentOptions)\>, [`INopeTopicWithDirectAccess`](../wiki/types.nope#inopetopicwithdirectaccess)<`any`, `any`, `any`\>\>
+ `Readonly` **dataDistributor**: [`IDataPubSubSystem`](../wiki/types.nope.IDataPubSubSystem)<[`ITopicSetContentOptions`](../wiki/types.nope.ITopicSetContentOptions), [`INopeObservable`](../wiki/observables.INopeObservable)<`unknown`, `unknown`, `unknown`, [`ITopicSetContentOptions`](../wiki/types.nope.ITopicSetContentOptions)\>, [`INopeTopicWithDirectAccess`](../wiki/types.nope#inopetopicwithdirectaccess)<`any`, `any`, `any`\>\>
 
 Pub-Sub-System to share the properties and their sub
 properties acorss the entire network.
@@ -120,15 +87,11 @@ INopeCore
 
 [INopeCore](../wiki/types.nope.INopeCore).[dataDistributor](../wiki/types.nope.INopeCore#datadistributor)
 
-#### Defined in
-
-[lib/types/nope/nopeCore.interface.ts:72](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCore.interface.ts#L72)
-
 ___
 
 ### disposing
 
-• **disposing**: `boolean`
+ **disposing**: `boolean`
 
 A Flag, that indicates, that the core is disposing.
 
@@ -144,15 +107,11 @@ INopeCore
 
 [INopeCore](../wiki/types.nope.INopeCore).[disposing](../wiki/types.nope.INopeCore#disposing)
 
-#### Defined in
-
-[lib/types/nope/nopeCore.interface.ts:108](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCore.interface.ts#L108)
-
 ___
 
 ### eventDistributor
 
-• `Readonly` **eventDistributor**: [`IPubSubSystem`](../wiki/types.nope.IPubSubSystem)<[`ITopicSetContentOptions`](../wiki/types.nope.ITopicSetContentOptions), [`INopeEventEmitter`](../wiki/eventEmitter.INopeEventEmitter)<`unknown`, `unknown`, `unknown`, [`ITopicSetContentOptions`](../wiki/types.nope.ITopicSetContentOptions)\>, [`INopeTopic`](../wiki/types.nope#inopetopic)<`any`, `any`, `any`\>\>
+ `Readonly` **eventDistributor**: [`IPubSubSystem`](../wiki/types.nope.IPubSubSystem)<[`ITopicSetContentOptions`](../wiki/types.nope.ITopicSetContentOptions), [`INopeEventEmitter`](../wiki/eventEmitter.INopeEventEmitter)<`unknown`, `unknown`, `unknown`, [`ITopicSetContentOptions`](../wiki/types.nope.ITopicSetContentOptions)\>, [`INopeTopic`](../wiki/types.nope#inopetopic)<`any`, `any`, `any`\>\>
 
 Pub-Sub-System to share the events across the system.
 Events wont retain after they have been fired. You can
@@ -170,15 +129,11 @@ INopeCore
 
 [INopeCore](../wiki/types.nope.INopeCore).[eventDistributor](../wiki/types.nope.INopeCore#eventdistributor)
 
-#### Defined in
-
-[lib/types/nope/nopeCore.interface.ts:62](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCore.interface.ts#L62)
-
 ___
 
 ### id
 
-• `Readonly` **id**: `string`
+ `Readonly` **id**: `string`
 
 ID of the Dispatcher
 
@@ -190,15 +145,11 @@ INopeCore
 
 [INopeCore](../wiki/types.nope.INopeCore).[id](../wiki/types.nope.INopeCore#id)
 
-#### Defined in
-
-[lib/types/nope/nopeCore.interface.ts:42](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCore.interface.ts#L42)
-
 ___
 
 ### instanceManager
 
-• `Readonly` **instanceManager**: [`INopeInstanceManager`](../wiki/types.nope.INopeInstanceManager)
+ `Readonly` **instanceManager**: [`INopeInstanceManager`](../wiki/types.nope.INopeInstanceManager)
 
 A Manager, which is capable of creating instance on different Managers in the Network.
 
@@ -214,25 +165,17 @@ INopeCore
 
 [INopeCore](../wiki/types.nope.INopeCore).[instanceManager](../wiki/types.nope.INopeCore#instancemanager)
 
-#### Defined in
-
-[lib/types/nope/nopeCore.interface.ts:99](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCore.interface.ts#L99)
-
 ___
 
 ### options
 
-• `Readonly` **options**: [`INopeDispatcherOptions`](../wiki/dispatcher#inopedispatcheroptions)
-
-#### Defined in
-
-[lib/types/nope/nopeDispatcher.interface.ts:119](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDispatcher.interface.ts#L119)
+ `Readonly` **options**: [`INopeDispatcherOptions`](../wiki/dispatcher#inopedispatcheroptions)
 
 ___
 
 ### ready
 
-• `Readonly` **ready**: [`INopeObservable`](../wiki/observables.INopeObservable)<`boolean`, `boolean`, `boolean`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
+ `Readonly` **ready**: [`INopeObservable`](../wiki/observables.INopeObservable)<`boolean`, `boolean`, `boolean`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
 
 Flag showing, that the system is ready.
 
@@ -248,15 +191,11 @@ INopeCore
 
 [INopeCore](../wiki/types.nope.INopeCore).[ready](../wiki/types.nope.INopeCore#ready)
 
-#### Defined in
-
-[lib/types/nope/nopeCore.interface.ts:34](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCore.interface.ts#L34)
-
 ___
 
 ### rpcManager
 
-• `Readonly` **rpcManager**: [`INopeRpcManager`](../wiki/dispatcher.rpcManager.INopeRpcManager)<[`IServiceOptions`](../wiki/modules.IServiceOptions)<`any`\>\>
+ `Readonly` **rpcManager**: [`INopeRpcManager`](../wiki/dispatcher.rpcManager.INopeRpcManager)<[`IServiceOptions`](../wiki/modules.IServiceOptions)<`any`\>\>
 
 Manager to execute and perform different
 
@@ -272,15 +211,11 @@ INopeCore
 
 [INopeCore](../wiki/types.nope.INopeCore).[rpcManager](../wiki/types.nope.INopeCore#rpcmanager)
 
-#### Defined in
-
-[lib/types/nope/nopeCore.interface.ts:90](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCore.interface.ts#L90)
-
 ## Methods
 
 ### dispose
 
-▸ **dispose**(): `Promise`<`void`\>
+**dispose**(): `Promise`<`void`\>
 
 Function used to dispose the Dispatcher. This will
 dispose all instances an remove the them. They wont
@@ -300,15 +235,11 @@ INopeDispatcher
 
 {Promise<void>}
 
-#### Defined in
-
-[lib/types/nope/nopeDispatcher.interface.ts:184](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDispatcher.interface.ts#L184)
-
 ___
 
 ### emitEvent
 
-▸ **emitEvent**(`eventName`, `data`): `any`
+**emitEvent**(`eventName`, `data`): `any`
 
 Emits an event with the given name. All
 event-subscriber, where the topic matches
@@ -325,15 +256,11 @@ will receive this notification.
 
 `any`
 
-#### Defined in
-
-[lib/types/nope/nopeDispatcher.interface.ts:157](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDispatcher.interface.ts#L157)
-
 ___
 
 ### pullData
 
-▸ **pullData**<`T`, `D`\>(`path`, `_default?`): `T`
+**pullData**<`T`, `D`\>(`path`, `_default?`): `T`
 
 Helper to pull some data from the system.
 
@@ -355,15 +282,11 @@ Helper to pull some data from the system.
 
 `T`
 
-#### Defined in
-
-[lib/types/nope/nopeDispatcher.interface.ts:138](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDispatcher.interface.ts#L138)
-
 ___
 
 ### pushData
 
-▸ **pushData**<`T`\>(`path`, `content`, `options`): `void`
+**pushData**<`T`\>(`path`, `content`, `options`): `void`
 
 Pushs the desired data into the system.
 
@@ -385,15 +308,11 @@ Pushs the desired data into the system.
 
 `void`
 
-#### Defined in
-
-[lib/types/nope/nopeDispatcher.interface.ts:127](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDispatcher.interface.ts#L127)
-
 ___
 
 ### query
 
-▸ **query**(`pattern`, `type`): `string`[]
+**query**(`pattern`, `type`): `string`[]
 
 Receive the "instances" | "services" | "properties" | "events"
 which matches with the given pattern. Therefore the user provides
@@ -420,15 +339,11 @@ INopeDispatcher
 
 List of the matching items.
 
-#### Defined in
-
-[lib/types/nope/nopeDispatcher.interface.ts:170](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDispatcher.interface.ts#L170)
-
 ___
 
 ### subscribeToEvent
 
-▸ **subscribeToEvent**<`T`\>(`event`, `subscription`): [`INopeObserver`](../wiki/eventEmitter.INopeObserver)
+**subscribeToEvent**<`T`\>(`event`, `subscription`): [`INopeObserver`](../wiki/eventEmitter.INopeObserver)
 
 Helper to subscribe to specific events.
 
@@ -449,15 +364,11 @@ Helper to subscribe to specific events.
 
 [`INopeObserver`](../wiki/eventEmitter.INopeObserver)
 
-#### Defined in
-
-[lib/types/nope/nopeDispatcher.interface.ts:145](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDispatcher.interface.ts#L145)
-
 ___
 
 ### toDescription
 
-▸ **toDescription**(): { `bridge`: { `connected`: `boolean` ; `layers`: { `considerConnection`: `boolean` ; `forwardData`: `boolean` ; `id`: `string` ; `receivesOwnMessages`: `boolean`  }[]  } ; `connectivityManager`: { `dispatchers`: `string`[]  } ; `dataDistributor`: { `data`: `any` ; `publishers`: { `name`: `string` ; `schema`: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)  }[] ; `subscribers`: { `name`: `string` ; `schema`: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)  }[]  } ; `eventDistributor`: { `publishers`: { `name`: `string` ; `schema`: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)  }[] ; `subscribers`: { `name`: `string` ; `schema`: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)  }[]  } ; `instanceManager`: { `constructors`: { `all`: `string`[] ; `internal`: `string`[]  } ; `instances`: { `all`: [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription)[] ; `internal`: `string`[]  }  } ; `ready`: `boolean` ; `rpcManager`: { `services`: { `all`: [`IServiceOptions`](../wiki/modules.IServiceOptions)<`any`\>[] ; `internal`: { `func`: (...`args`: `any`[]) => `Promise`<`any`\> ; `options`: [`IServiceOptions`](../wiki/modules.IServiceOptions)<`any`\>  }[]  } ; `task`: { `executing`: `string`[] ; `requested`: { `id`: `string` ; `service`: `string` ; `target`: `string` ; `timeout`: `any`  }[]  }  }  } & [`INopeStatusInfo`](../wiki/types.nope.INopeStatusInfo)
+**toDescription**(): { `bridge`: { `connected`: `boolean` ; `layers`: { `considerConnection`: `boolean` ; `forwardData`: `boolean` ; `id`: `string` ; `receivesOwnMessages`: `boolean`  }[]  } ; `connectivityManager`: { `dispatchers`: `string`[]  } ; `dataDistributor`: { `data`: `any` ; `publishers`: { `name`: `string` ; `schema`: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)  }[] ; `subscribers`: { `name`: `string` ; `schema`: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)  }[]  } ; `eventDistributor`: { `publishers`: { `name`: `string` ; `schema`: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)  }[] ; `subscribers`: { `name`: `string` ; `schema`: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)  }[]  } ; `instanceManager`: { `constructors`: { `all`: `string`[] ; `internal`: `string`[]  } ; `instances`: { `all`: [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription)[] ; `internal`: `string`[]  }  } ; `ready`: `boolean` ; `rpcManager`: { `services`: { `all`: [`IServiceOptions`](../wiki/modules.IServiceOptions)<`any`\>[] ; `internal`: { `func`: (...`args`: `any`[]) => `Promise`<`any`\> ; `options`: [`IServiceOptions`](../wiki/modules.IServiceOptions)<`any`\>  }[]  } ; `task`: { `executing`: `string`[] ; `requested`: { `id`: `string` ; `service`: `string` ; `target`: `string` ; `timeout`: `any`  }[]  }  }  } & [`INopeStatusInfo`](../wiki/types.nope.INopeStatusInfo)
 
 #### Returns
 
@@ -466,7 +377,3 @@ ___
 #### Inherited from
 
 [INopeCore](../wiki/types.nope.INopeCore).[toDescription](../wiki/types.nope.INopeCore#todescription)
-
-#### Defined in
-
-[lib/types/nope/nopeCore.interface.ts:110](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCore.interface.ts#L110)

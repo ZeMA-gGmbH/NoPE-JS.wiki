@@ -2,19 +2,11 @@
 
 [helpers](../wiki/helpers).async
 
-## Table of contents
-
-### Functions
-
-- [isAsyncFunction](../wiki/helpers.async#isasyncfunction)
-- [sleep](../wiki/helpers.async#sleep)
-- [waitFor](../wiki/helpers.async#waitfor)
-
 ## Functions
 
 ### isAsyncFunction
 
-▸ **isAsyncFunction**(`func`): `boolean`
+**isAsyncFunction**(`func`): `boolean`
 
 Tests if a Function is async or not.
 
@@ -30,15 +22,11 @@ Tests if a Function is async or not.
 
 The test result.
 
-#### Defined in
-
-[lib/helpers/async.ts:22](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/async.ts#L22)
-
 ___
 
 ### sleep
 
-▸ **sleep**(`delay`): `Promise`<`void`\>
+**sleep**(`delay`): `Promise`<`void`\>
 
 Delays some execution. Sleeps the amount of time in **ms**
 
@@ -54,15 +42,11 @@ Delays some execution. Sleeps the amount of time in **ms**
 
 void
 
-#### Defined in
-
-[lib/helpers/async.ts:11](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/async.ts#L11)
-
 ___
 
 ### waitFor
 
-▸ **waitFor**(`testCallback`, `options?`): `Promise`<`void`\>
+**waitFor**(`testCallback`, `options?`): `Promise`<`void`\>
 
 Function which will halt the Process until the Testcallback deliveres "true"
 
@@ -84,7 +68,3 @@ Function which will halt the Process until the Testcallback deliveres "true"
 #### Returns
 
 `Promise`<`void`\>
-
-#### Defined in
-
-[lib/helpers/async.ts:34](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/async.ts#L34)

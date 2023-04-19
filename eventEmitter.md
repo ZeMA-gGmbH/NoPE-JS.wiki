@@ -1,13 +1,11 @@
 # Namespace: eventEmitter
 
-## Table of contents
-
-### Classes
+## Classes
 
 - [InjectableNopeEventEmitter](../wiki/eventEmitter.InjectableNopeEventEmitter)
 - [NopeEventEmitter](../wiki/eventEmitter.NopeEventEmitter)
 
-### Interfaces
+## Interfaces
 
 - [IEventAdditionalData](../wiki/eventEmitter.IEventAdditionalData)
 - [INopeEventEmitter](../wiki/eventEmitter.INopeEventEmitter)
@@ -15,16 +13,11 @@
 - [INopeSubscriptionOptions](../wiki/eventEmitter.INopeSubscriptionOptions)
 - [INopeWaitForEventOptions](../wiki/eventEmitter.INopeWaitForEventOptions)
 
-### Type Aliases
-
-- [IEventCallback](../wiki/eventEmitter#ieventcallback)
-- [IWaitForCallback](../wiki/eventEmitter#iwaitforcallback)
-
 ## Type Aliases
 
 ### IEventCallback
 
-Ƭ **IEventCallback**<`T`, `AD`\>: (`content`: `T` \| ``null``, `options`: `Partial`<`AD`\>) => `void`
+ **IEventCallback**<`T`, `AD`\>: (`content`: `T` \| ``null``, `options`: `Partial`<`AD`\>) => `void`
 
 #### Type parameters
 
@@ -35,7 +28,7 @@
 
 #### Type declaration
 
-▸ (`content`, `options`): `void`
+(`content`, `options`): `void`
 
 ##### Parameters
 
@@ -48,15 +41,11 @@
 
 `void`
 
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:95](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L95)
-
 ___
 
 ### IWaitForCallback
 
-Ƭ **IWaitForCallback**<`T`, `AD`\>: (`content`: `T` \| ``null``, `options`: `Partial`<`AD`\>) => `boolean` \| `Promise`<`boolean`\>
+ **IWaitForCallback**<`T`, `AD`\>: (`content`: `T` \| ``null``, `options`: `Partial`<`AD`\>) => `boolean` \| `Promise`<`boolean`\>
 
 #### Type parameters
 
@@ -67,7 +56,7 @@ ___
 
 #### Type declaration
 
-▸ (`content`, `options`): `boolean` \| `Promise`<`boolean`\>
+(`content`, `options`): `boolean` \| `Promise`<`boolean`\>
 
 The Definition of a callback which can be used in the `waitFor` (see [waitFor](../wiki/eventEmitter.INopeEventEmitter#waitfor)) method of 
 an [INopeEventEmitter](../wiki/eventEmitter.INopeEventEmitter) or an nope.types.INopeObservable
@@ -84,7 +73,3 @@ an [INopeEventEmitter](../wiki/eventEmitter.INopeEventEmitter) or an nope.types.
 ##### Returns
 
 `boolean` \| `Promise`<`boolean`\>
-
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:19](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L19)

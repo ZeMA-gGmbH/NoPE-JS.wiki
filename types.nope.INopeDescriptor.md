@@ -64,137 +64,64 @@ A valid example - *describing a function* - is given below (in the form of `JSON
 
 INopeDescriptor
 
-## Table of contents
-
-### Properties
-
-- [$id](../wiki/types.nope.INopeDescriptor#$id)
-- [$ref](../wiki/types.nope.INopeDescriptor#$ref)
-- [$schema](../wiki/types.nope.INopeDescriptor#$schema)
-- [additionalItems](../wiki/types.nope.INopeDescriptor#additionalitems)
-- [additionalProperties](../wiki/types.nope.INopeDescriptor#additionalproperties)
-- [allOf](../wiki/types.nope.INopeDescriptor#allof)
-- [anyOf](../wiki/types.nope.INopeDescriptor#anyof)
-- [default](../wiki/types.nope.INopeDescriptor#default)
-- [definitions](../wiki/types.nope.INopeDescriptor#definitions)
-- [dependencies](../wiki/types.nope.INopeDescriptor#dependencies)
-- [description](../wiki/types.nope.INopeDescriptor#description)
-- [enum](../wiki/types.nope.INopeDescriptor#enum)
-- [examples](../wiki/types.nope.INopeDescriptor#examples)
-- [exclusiveMaximum](../wiki/types.nope.INopeDescriptor#exclusivemaximum)
-- [exclusiveMinimum](../wiki/types.nope.INopeDescriptor#exclusiveminimum)
-- [inputs](../wiki/types.nope.INopeDescriptor#inputs)
-- [items](../wiki/types.nope.INopeDescriptor#items)
-- [maxItems](../wiki/types.nope.INopeDescriptor#maxitems)
-- [maxLength](../wiki/types.nope.INopeDescriptor#maxlength)
-- [maxProperties](../wiki/types.nope.INopeDescriptor#maxproperties)
-- [maximum](../wiki/types.nope.INopeDescriptor#maximum)
-- [minItems](../wiki/types.nope.INopeDescriptor#minitems)
-- [minLength](../wiki/types.nope.INopeDescriptor#minlength)
-- [minProperties](../wiki/types.nope.INopeDescriptor#minproperties)
-- [minimum](../wiki/types.nope.INopeDescriptor#minimum)
-- [multipleOf](../wiki/types.nope.INopeDescriptor#multipleof)
-- [not](../wiki/types.nope.INopeDescriptor#not)
-- [oneOf](../wiki/types.nope.INopeDescriptor#oneof)
-- [outputs](../wiki/types.nope.INopeDescriptor#outputs)
-- [pattern](../wiki/types.nope.INopeDescriptor#pattern)
-- [patternProperties](../wiki/types.nope.INopeDescriptor#patternproperties)
-- [properties](../wiki/types.nope.INopeDescriptor#properties)
-- [required](../wiki/types.nope.INopeDescriptor#required)
-- [title](../wiki/types.nope.INopeDescriptor#title)
-- [type](../wiki/types.nope.INopeDescriptor#type)
-- [uniqueItems](../wiki/types.nope.INopeDescriptor#uniqueitems)
-
 ## Properties
 
 ### $id
 
-• `Optional` **$id**: `string`
+ `Optional` **$id**: `string`
 
 This is important because it tells refs where
 the root of the document is located
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:108](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L108)
 
 ___
 
 ### $ref
 
-• `Optional` **$ref**: `string`
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:97](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L97)
+ `Optional` **$ref**: `string`
 
 ___
 
 ### $schema
 
-• `Optional` **$schema**: `string`
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:98](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L98)
+ `Optional` **$schema**: `string`
 
 ___
 
 ### additionalItems
 
-• `Optional` **additionalItems**: `boolean` \| [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:178](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L178)
+ `Optional` **additionalItems**: `boolean` \| [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)
 
 ___
 
 ### additionalProperties
 
-• `Optional` **additionalProperties**: `boolean` \| [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:207](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L207)
+ `Optional` **additionalProperties**: `boolean` \| [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)
 
 ___
 
 ### allOf
 
-• `Optional` **allOf**: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)[]
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:262](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L262)
+ `Optional` **allOf**: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)[]
 
 ___
 
 ### anyOf
 
-• `Optional` **anyOf**: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)[]
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:263](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L263)
+ `Optional` **anyOf**: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)[]
 
 ___
 
 ### default
 
-• `Optional` **default**: `any`
+ `Optional` **default**: `any`
 
 Default json for the object represented by
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:131](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L131)
 
 ___
 
 ### definitions
 
-• `Optional` **definitions**: `Object`
+ `Optional` **definitions**: `Object`
 
 Holds simple JSON Schema definitions for
 referencing from elsewhere.
@@ -203,15 +130,11 @@ referencing from elsewhere.
 
 ▪ [key: `string`]: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)
 
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:213](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L213)
-
 ___
 
 ### dependencies
 
-• `Optional` **dependencies**: `Object`
+ `Optional` **dependencies**: `Object`
 
 If the key is present as a property then the
 string of properties must also be present.
@@ -223,27 +146,19 @@ present.
 
 ▪ [key: `string`]: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor) \| `string`[]
 
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:234](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L234)
-
 ___
 
 ### description
 
-• `Optional` **description**: `string`
+ `Optional` **description**: `string`
 
 Schema description
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:124](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L124)
 
 ___
 
 ### enum
 
-• `Optional` **enum**: `any`[]
+ `Optional` **enum**: `any`[]
 
 Enumerates the values that this schema can be
 e.g.
@@ -253,219 +168,143 @@ e.g.
  "enum": ["red", "green", "blue"]
 }
 
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:249](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L249)
-
 ___
 
 ### examples
 
-• `Optional` **examples**: `any`
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:126](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L126)
+ `Optional` **examples**: `any`
 
 ___
 
 ### exclusiveMaximum
 
-• `Optional` **exclusiveMaximum**: `boolean`
+ `Optional` **exclusiveMaximum**: `boolean`
 
 If true maximum must be > value, >= otherwise
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:147](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L147)
 
 ___
 
 ### exclusiveMinimum
 
-• `Optional` **exclusiveMinimum**: `boolean`
+ `Optional` **exclusiveMinimum**: `boolean`
 
 If true minimum must be < value, <= otherwise
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:153](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L153)
 
 ___
 
 ### inputs
 
-• `Optional` **inputs**: [`INopeDescriptorFunctionParameter`](../wiki/types.nope.INopeDescriptorFunctionParameter)[]
+ `Optional` **inputs**: [`INopeDescriptorFunctionParameter`](../wiki/types.nope.INopeDescriptorFunctionParameter)[]
 
 Data-Field, which must be filled out, if we are describing a function. This will describe the entire data of the inputs.
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:274](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L274)
 
 ___
 
 ### items
 
-• `Optional` **items**: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor) \| [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)[]
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:179](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L179)
+ `Optional` **items**: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor) \| [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)[]
 
 ___
 
 ### maxItems
 
-• `Optional` **maxItems**: `number`
+ `Optional` **maxItems**: `number`
 
 max. amount of items, the array is allwoed to contain.
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:184](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L184)
 
 ___
 
 ### maxLength
 
-• `Optional` **maxLength**: `number`
+ `Optional` **maxLength**: `number`
 
 Max length of the string.
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:162](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L162)
 
 ___
 
 ### maxProperties
 
-• `Optional` **maxProperties**: `number`
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:200](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L200)
+ `Optional` **maxProperties**: `number`
 
 ___
 
 ### maximum
 
-• `Optional` **maximum**: `number`
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:142](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L142)
+ `Optional` **maximum**: `number`
 
 ___
 
 ### minItems
 
-• `Optional` **minItems**: `number`
+ `Optional` **minItems**: `number`
 
 min. amount of items, the array must contain.
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:189](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L189)
 
 ___
 
 ### minLength
 
-• `Optional` **minLength**: `number`
+ `Optional` **minLength**: `number`
 
 Min length of the string.
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:167](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L167)
 
 ___
 
 ### minProperties
 
-• `Optional` **minProperties**: `number`
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:201](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L201)
+ `Optional` **minProperties**: `number`
 
 ___
 
 ### minimum
 
-• `Optional` **minimum**: `number`
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:148](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L148)
+ `Optional` **minimum**: `number`
 
 ___
 
 ### multipleOf
 
-• `Optional` **multipleOf**: `number`
+ `Optional` **multipleOf**: `number`
 
 The value must be a multiple of the number
 (e.g. 10 is a multiple of 5)
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:141](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L141)
 
 ___
 
 ### not
 
-• `Optional` **not**: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)
+ `Optional` **not**: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)
 
 The entity being validated must not match this schema
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:269](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L269)
 
 ___
 
 ### oneOf
 
-• `Optional` **oneOf**: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)[]
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:264](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L264)
+ `Optional` **oneOf**: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)[]
 
 ___
 
 ### outputs
 
-• `Optional` **outputs**: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor) \| [`INopeDescriptorFunctionParameter`](../wiki/types.nope.INopeDescriptorFunctionParameter)[]
+ `Optional` **outputs**: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor) \| [`INopeDescriptorFunctionParameter`](../wiki/types.nope.INopeDescriptorFunctionParameter)[]
 
 The Return (output) of a function. This must be provided if the type is set to ***function*** [type](../wiki/types.nope.INopeDescriptor#type)
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:279](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L279)
 
 ___
 
 ### pattern
 
-• `Optional` **pattern**: `string`
+ `Optional` **pattern**: `string`
 
 This is a regex string that the value must
 conform to
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:173](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L173)
 
 ___
 
 ### patternProperties
 
-• `Optional` **patternProperties**: `Object`
+ `Optional` **patternProperties**: `Object`
 
 The key of this object is a regex for which
 properties the schema applies to
@@ -474,15 +313,11 @@ properties the schema applies to
 
 ▪ [pattern: `string`]: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)
 
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:225](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L225)
-
 ___
 
 ### properties
 
-• `Optional` **properties**: `Object`
+ `Optional` **properties**: `Object`
 
 The keys that can exist on the object with the
 json schema that should validate their value
@@ -491,56 +326,36 @@ json schema that should validate their value
 
 ▪ [property: `string`]: [`INopeDescriptor`](../wiki/types.nope.INopeDescriptor)
 
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:219](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L219)
-
 ___
 
 ### required
 
-• `Optional` **required**: `string`[]
+ `Optional` **required**: `string`[]
 
 Props that must be integrated
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:206](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L206)
 
 ___
 
 ### title
 
-• `Optional` **title**: `string`
+ `Optional` **title**: `string`
 
 Title of the schema
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:119](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L119)
 
 ___
 
 ### type
 
-• `Optional` **type**: [`INopeDescriptorSchemaTypes`](../wiki/types.nope#inopedescriptorschematypes)
+ `Optional` **type**: [`INopeDescriptorSchemaTypes`](../wiki/types.nope#inopedescriptorschematypes)
 
 The basic type of this schema, can be one of
 ['string' | 'number' | 'object' | 'array' | 'boolean' | 'null']
 or an array of the acceptable types
 
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:256](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L256)
-
 ___
 
 ### uniqueItems
 
-• `Optional` **uniqueItems**: `boolean`
+ `Optional` **uniqueItems**: `boolean`
 
 Flag, to define, that every item in the array must be unique.
-
-#### Defined in
-
-[lib/types/nope/nopeDescriptor.interface.ts:194](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeDescriptor.interface.ts#L194)

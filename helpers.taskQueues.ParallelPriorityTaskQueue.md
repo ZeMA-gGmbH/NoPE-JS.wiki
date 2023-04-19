@@ -31,70 +31,39 @@ const promises = [
 
 **`Export`**
 
-## Table of contents
-
-### Constructors
-
-- [constructor](../wiki/helpers.taskQueues.ParallelPriorityTaskQueue#constructor)
-
-### Properties
-
-- [maxParallel](../wiki/helpers.taskQueues.ParallelPriorityTaskQueue#maxparallel)
-- [usePriority](../wiki/helpers.taskQueues.ParallelPriorityTaskQueue#usepriority)
-
-### Accessors
-
-- [length](../wiki/helpers.taskQueues.ParallelPriorityTaskQueue#length)
-
-### Methods
-
-- [execute](../wiki/helpers.taskQueues.ParallelPriorityTaskQueue#execute)
-
 ## Constructors
 
 ### constructor
 
-• **new ParallelPriorityTaskQueue**()
+**new ParallelPriorityTaskQueue**()
 
 ## Properties
 
 ### maxParallel
 
-• **maxParallel**: `number` = `1`
-
-#### Defined in
-
-[lib/helpers/taskQueue.ts:47](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/taskQueue.ts#L47)
+ **maxParallel**: `number` = `1`
 
 ___
 
 ### usePriority
 
-• **usePriority**: `boolean` = `true`
-
-#### Defined in
-
-[lib/helpers/taskQueue.ts:48](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/taskQueue.ts#L48)
+ **usePriority**: `boolean` = `true`
 
 ## Accessors
 
 ### length
 
-• `get` **length**(): `number`
+`get` **length**(): `number`
 
 #### Returns
 
 `number`
 
-#### Defined in
-
-[lib/helpers/taskQueue.ts:162](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/taskQueue.ts#L162)
-
 ## Methods
 
 ### execute
 
-▸ **execute**<`T`\>(`func`, `args`, `priority?`, `cancel?`): [`NopePromise`](../wiki/promises.NopePromise)<`T`, `any`\>
+**execute**<`T`\>(`func`, `args`, `priority?`, `cancel?`): [`NopePromise`](../wiki/promises.NopePromise)<`T`, `any`\>
 
 Executes the given Task. If now Task is running it is executed immediatelly,
 otherwise it is pushed in the queue and call if the other tasks are call.
@@ -121,7 +90,3 @@ TaskQeue
 #### Returns
 
 [`NopePromise`](../wiki/promises.NopePromise)<`T`, `any`\>
-
-#### Defined in
-
-[lib/helpers/taskQueue.ts:59](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/taskQueue.ts#L59)

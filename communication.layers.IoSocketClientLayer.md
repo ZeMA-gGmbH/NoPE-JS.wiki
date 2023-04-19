@@ -12,31 +12,11 @@ Mirror Layer using IO-Sockets.
 
   ↳ **`IoSocketClientLayer`**
 
-## Table of contents
-
-### Constructors
-
-- [constructor](../wiki/communication.layers.IoSocketClientLayer#constructor)
-
-### Properties
-
-- [connected](../wiki/communication.layers.IoSocketClientLayer#connected)
-- [id](../wiki/communication.layers.IoSocketClientLayer#id)
-- [receivesOwnMessages](../wiki/communication.layers.IoSocketClientLayer#receivesownmessages)
-- [uri](../wiki/communication.layers.IoSocketClientLayer#uri)
-
-### Methods
-
-- [detailListeners](../wiki/communication.layers.IoSocketClientLayer#detaillisteners)
-- [dispose](../wiki/communication.layers.IoSocketClientLayer#dispose)
-- [emit](../wiki/communication.layers.IoSocketClientLayer#emit)
-- [on](../wiki/communication.layers.IoSocketClientLayer#on)
-
 ## Constructors
 
 ### constructor
 
-• **new IoSocketClientLayer**(`uri`, `logger?`)
+**new IoSocketClientLayer**(`uri`, `logger?`)
 
 Creates an instance of IoSocketMirrorClient.
 
@@ -59,15 +39,11 @@ IoSocketMirrorClient
 
 [EventCommunicationInterface](../wiki/communication.layers.EventCommunicationInterface).[constructor](../wiki/communication.layers.EventCommunicationInterface#constructor)
 
-#### Defined in
-
-[lib/communication/layers/IoSocketClientLayer.ts:27](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/layers/IoSocketClientLayer.ts#L27)
-
 ## Properties
 
 ### connected
 
-• **connected**: [`INopeObservable`](../wiki/observables.INopeObservable)<`boolean`, `boolean`, `boolean`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
+ **connected**: [`INopeObservable`](../wiki/observables.INopeObservable)<`boolean`, `boolean`, `boolean`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
 
 Flag, showing whether the Mirror is connected or not.
 
@@ -79,15 +55,11 @@ EventMirror
 
 [EventCommunicationInterface](../wiki/communication.layers.EventCommunicationInterface).[connected](../wiki/communication.layers.EventCommunicationInterface#connected)
 
-#### Defined in
-
-[lib/communication/layers/EventCommunicationInterface.ts:70](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/layers/EventCommunicationInterface.ts#L70)
-
 ___
 
 ### id
 
-• **id**: `string`
+ **id**: `string`
 
 ID of the Layer.
 
@@ -103,15 +75,11 @@ ICommunicationInterface
 
 [EventCommunicationInterface](../wiki/communication.layers.EventCommunicationInterface).[id](../wiki/communication.layers.EventCommunicationInterface#id)
 
-#### Defined in
-
-[lib/communication/layers/EventCommunicationInterface.ts:100](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/layers/EventCommunicationInterface.ts#L100)
-
 ___
 
 ### receivesOwnMessages
 
-• `Readonly` **receivesOwnMessages**: `boolean` = `true`
+ `Readonly` **receivesOwnMessages**: `boolean` = `true`
 
 Used to show, whether the the layer receives its own messages
 
@@ -123,25 +91,17 @@ ICommunicationInterface
 
 [EventCommunicationInterface](../wiki/communication.layers.EventCommunicationInterface).[receivesOwnMessages](../wiki/communication.layers.EventCommunicationInterface#receivesownmessages)
 
-#### Defined in
-
-[lib/communication/layers/EventCommunicationInterface.ts:86](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/layers/EventCommunicationInterface.ts#L86)
-
 ___
 
 ### uri
 
-• **uri**: `string`
-
-#### Defined in
-
-[lib/communication/layers/IoSocketClientLayer.ts:27](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/layers/IoSocketClientLayer.ts#L27)
+ **uri**: `string`
 
 ## Methods
 
 ### detailListeners
 
-▸ **detailListeners**(`type`, `listeners`): `void`
+**detailListeners**(`type`, `listeners`): `void`
 
 Helper to detail the listeners of the "event", "rpc", "data" or "responses"
 
@@ -160,15 +120,11 @@ Helper to detail the listeners of the "event", "rpc", "data" or "responses"
 
 [EventCommunicationInterface](../wiki/communication.layers.EventCommunicationInterface).[detailListeners](../wiki/communication.layers.EventCommunicationInterface#detaillisteners)
 
-#### Defined in
-
-[lib/communication/layers/EventCommunicationInterface.ts:93](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/layers/EventCommunicationInterface.ts#L93)
-
 ___
 
 ### dispose
 
-▸ **dispose**(): `Promise`<`void`\>
+**dispose**(): `Promise`<`void`\>
 
 Disconnect the Layer.
 
@@ -186,15 +142,11 @@ ICommunicationInterface
 
 [EventCommunicationInterface](../wiki/communication.layers.EventCommunicationInterface).[dispose](../wiki/communication.layers.EventCommunicationInterface#dispose)
 
-#### Defined in
-
-[lib/communication/layers/IoSocketClientLayer.ts:61](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/layers/IoSocketClientLayer.ts#L61)
-
 ___
 
 ### emit
 
-▸ **emit**<`T`\>(`eventname`, `data`): `Promise`<`void`\>
+**emit**<`T`\>(`eventname`, `data`): `Promise`<`void`\>
 
 Function, which will be used to emit data
 
@@ -223,15 +175,11 @@ EventMirror
 
 [EventCommunicationInterface](../wiki/communication.layers.EventCommunicationInterface).[emit](../wiki/communication.layers.EventCommunicationInterface#emit)
 
-#### Defined in
-
-[lib/communication/layers/EventCommunicationInterface.ts:57](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/layers/EventCommunicationInterface.ts#L57)
-
 ___
 
 ### on
 
-▸ **on**<`T`\>(`eventname`, `cb`): `Promise`<`void`\>
+**on**<`T`\>(`eventname`, `cb`): `Promise`<`void`\>
 
 Function which will be used to subscribe Data
 
@@ -259,7 +207,3 @@ EventMirror
 #### Inherited from
 
 [EventCommunicationInterface](../wiki/communication.layers.EventCommunicationInterface).[on](../wiki/communication.layers.EventCommunicationInterface#on)
-
-#### Defined in
-
-[lib/communication/layers/EventCommunicationInterface.ts:38](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/layers/EventCommunicationInterface.ts#L38)

@@ -2,26 +2,11 @@
 
 [logger](../wiki/logger).LoggerAsEventEmitter
 
-## Table of contents
-
-### Constructors
-
-- [constructor](../wiki/logger.LoggerAsEventEmitter#constructor)
-
-### Methods
-
-- [emit](../wiki/logger.LoggerAsEventEmitter#emit)
-- [onDebug](../wiki/logger.LoggerAsEventEmitter#ondebug)
-- [onError](../wiki/logger.LoggerAsEventEmitter#onerror)
-- [onInfo](../wiki/logger.LoggerAsEventEmitter#oninfo)
-- [onLog](../wiki/logger.LoggerAsEventEmitter#onlog)
-- [onWarn](../wiki/logger.LoggerAsEventEmitter#onwarn)
-
 ## Constructors
 
 ### constructor
 
-• **new LoggerAsEventEmitter**(`_emitter?`)
+**new LoggerAsEventEmitter**(`_emitter?`)
 
 #### Parameters
 
@@ -29,15 +14,11 @@
 | :------ | :------ |
 | `_emitter` | `EventEmitter` |
 
-#### Defined in
-
-[lib/logger/eventLogging.ts:22](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/eventLogging.ts#L22)
-
 ## Methods
 
 ### emit
 
-▸ **emit**(`level`, `name`, `msg`): `void`
+**emit**(`level`, `name`, `msg`): `void`
 
 Emits a logging message.
 
@@ -61,15 +42,11 @@ LoggerAsEventEmitter
 
 `void`
 
-#### Defined in
-
-[lib/logger/eventLogging.ts:90](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/eventLogging.ts#L90)
-
 ___
 
 ### onDebug
 
-▸ **onDebug**(`callback`): `void`
+**onDebug**(`callback`): `void`
 
 Register a Callback for debug messages
 
@@ -91,15 +68,11 @@ LoggerAsEventEmitter
 
 `void`
 
-#### Defined in
-
-[lib/logger/eventLogging.ts:44](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/eventLogging.ts#L44)
-
 ___
 
 ### onError
 
-▸ **onError**(`callback`): `void`
+**onError**(`callback`): `void`
 
 Register a Callback for error messages
 
@@ -121,15 +94,11 @@ LoggerAsEventEmitter
 
 `void`
 
-#### Defined in
-
-[lib/logger/eventLogging.ts:77](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/eventLogging.ts#L77)
-
 ___
 
 ### onInfo
 
-▸ **onInfo**(`callback`): `void`
+**onInfo**(`callback`): `void`
 
 Register a Callback for info messages
 
@@ -151,15 +120,11 @@ LoggerAsEventEmitter
 
 `void`
 
-#### Defined in
-
-[lib/logger/eventLogging.ts:55](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/eventLogging.ts#L55)
-
 ___
 
 ### onLog
 
-▸ **onLog**(`callback`): `void`
+**onLog**(`callback`): `void`
 
 Register a Callback for All Log Messages
 
@@ -181,15 +146,11 @@ LoggerAsEventEmitter
 
 `void`
 
-#### Defined in
-
-[lib/logger/eventLogging.ts:33](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/eventLogging.ts#L33)
-
 ___
 
 ### onWarn
 
-▸ **onWarn**(`callback`): `void`
+**onWarn**(`callback`): `void`
 
 Register a Callback for warn messages
 
@@ -210,7 +171,3 @@ LoggerAsEventEmitter
 #### Returns
 
 `void`
-
-#### Defined in
-
-[lib/logger/eventLogging.ts:66](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/eventLogging.ts#L66)

@@ -19,49 +19,27 @@
 
 - [`NopePromise`](../wiki/promises.NopePromise)
 
-## Table of contents
-
-### Properties
-
-- [[toStringTag]](../wiki/promises.INopePromise#%5Btostringtag%5D)
-- [taskId](../wiki/promises.INopePromise#taskid)
-
-### Methods
-
-- [cancel](../wiki/promises.INopePromise#cancel)
-- [catch](../wiki/promises.INopePromise#catch)
-- [finally](../wiki/promises.INopePromise#finally)
-- [then](../wiki/promises.INopePromise#then)
-
 ## Properties
 
 ### [toStringTag]
 
-• `Readonly` **[toStringTag]**: `string`
+ `Readonly` **[toStringTag]**: `string`
 
 #### Inherited from
 
 Promise.[toStringTag]
 
-#### Defined in
-
-node_modules/typescript/lib/lib.es2015.symbol.wellknown.d.ts:174
-
 ___
 
 ### taskId
 
-• **taskId**: `string`
-
-#### Defined in
-
-[lib/types/nope/nopePromise.interface.ts:3](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopePromise.interface.ts#L3)
+ **taskId**: `string`
 
 ## Methods
 
 ### cancel
 
-▸ **cancel**(`reason`): `void`
+**cancel**(`reason`): `void`
 
 #### Parameters
 
@@ -73,15 +51,11 @@ ___
 
 `void`
 
-#### Defined in
-
-[lib/types/nope/nopePromise.interface.ts:2](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopePromise.interface.ts#L2)
-
 ___
 
 ### catch
 
-▸ **catch**<`TResult`\>(`onrejected?`): `Promise`<`T` \| `TResult`\>
+**catch**<`TResult`\>(`onrejected?`): `Promise`<`T` \| `TResult`\>
 
 Attaches a callback for only the rejection of the Promise.
 
@@ -107,15 +81,11 @@ A Promise for the completion of the callback.
 
 Promise.catch
 
-#### Defined in
-
-node_modules/typescript/lib/lib.es5.d.ts:1540
-
 ___
 
 ### finally
 
-▸ **finally**(`onfinally?`): `Promise`<`T`\>
+**finally**(`onfinally?`): `Promise`<`T`\>
 
 Attaches a callback that is invoked when the Promise is settled (fulfilled or rejected). The
 resolved value cannot be modified from the callback.
@@ -136,15 +106,11 @@ A Promise for the completion of the callback.
 
 Promise.finally
 
-#### Defined in
-
-node_modules/typescript/lib/lib.es2018.promise.d.ts:31
-
 ___
 
 ### then
 
-▸ **then**<`TResult1`, `TResult2`\>(`onfulfilled?`, `onrejected?`): `Promise`<`TResult1` \| `TResult2`\>
+**then**<`TResult1`, `TResult2`\>(`onfulfilled?`, `onrejected?`): `Promise`<`TResult1` \| `TResult2`\>
 
 Attaches callbacks for the resolution and/or rejection of the Promise.
 
@@ -171,7 +137,3 @@ A Promise for the completion of which ever callback is executed.
 #### Inherited from
 
 Promise.then
-
-#### Defined in
-
-node_modules/typescript/lib/lib.es5.d.ts:1533

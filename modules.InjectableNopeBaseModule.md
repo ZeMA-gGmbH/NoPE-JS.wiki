@@ -17,49 +17,11 @@ the Basic behavior to fullfill a given traget.
 
   ↳ **`InjectableNopeBaseModule`**
 
-## Table of contents
-
-### Constructors
-
-- [constructor](../wiki/modules.InjectableNopeBaseModule#constructor)
-
-### Properties
-
-- [\_markedElements](../wiki/modules.InjectableNopeBaseModule#_markedelements)
-- [author](../wiki/modules.InjectableNopeBaseModule#author)
-- [description](../wiki/modules.InjectableNopeBaseModule#description)
-- [identifier](../wiki/modules.InjectableNopeBaseModule#identifier)
-- [uiLinks](../wiki/modules.InjectableNopeBaseModule#uilinks)
-- [version](../wiki/modules.InjectableNopeBaseModule#version)
-
-### Accessors
-
-- [events](../wiki/modules.InjectableNopeBaseModule#events)
-- [methods](../wiki/modules.InjectableNopeBaseModule#methods)
-- [properties](../wiki/modules.InjectableNopeBaseModule#properties)
-- [type](../wiki/modules.InjectableNopeBaseModule#type)
-
-### Methods
-
-- [dispose](../wiki/modules.InjectableNopeBaseModule#dispose)
-- [getIdentifierOf](../wiki/modules.InjectableNopeBaseModule#getidentifierof)
-- [init](../wiki/modules.InjectableNopeBaseModule#init)
-- [listEvents](../wiki/modules.InjectableNopeBaseModule#listevents)
-- [listMethods](../wiki/modules.InjectableNopeBaseModule#listmethods)
-- [listProperties](../wiki/modules.InjectableNopeBaseModule#listproperties)
-- [registerEvent](../wiki/modules.InjectableNopeBaseModule#registerevent)
-- [registerMethod](../wiki/modules.InjectableNopeBaseModule#registermethod)
-- [registerProperty](../wiki/modules.InjectableNopeBaseModule#registerproperty)
-- [toDescription](../wiki/modules.InjectableNopeBaseModule#todescription)
-- [unregisterEvent](../wiki/modules.InjectableNopeBaseModule#unregisterevent)
-- [unregisterFunction](../wiki/modules.InjectableNopeBaseModule#unregisterfunction)
-- [unregisterProperty](../wiki/modules.InjectableNopeBaseModule#unregisterproperty)
-
 ## Constructors
 
 ### constructor
 
-• **new InjectableNopeBaseModule**(`_core`)
+**new InjectableNopeBaseModule**(`_core`)
 
 Creates an instance of BaseModule.
 
@@ -77,15 +39,11 @@ InjectableNopeBaseModule
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[constructor](../wiki/modules.NopeBaseModule#constructor)
 
-#### Defined in
-
-[lib/module/BaseModule.injectable.ts:27](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.injectable.ts#L27)
-
 ## Properties
 
 ### \_markedElements
 
-• **\_markedElements**: { `accessor`: `string` ; `options`: [`IEventOptions`](../wiki/modules.IEventOptions) \| [`IServiceOptions`](../wiki/modules.IServiceOptions)<`any`\> ; `type`: ``"event"`` \| ``"method"`` \| ``"prop"``  }[]
+ **\_markedElements**: { `accessor`: `string` ; `options`: [`IEventOptions`](../wiki/modules.IEventOptions) \| [`IServiceOptions`](../wiki/modules.IServiceOptions)<`any`\> ; `type`: ``"event"`` \| ``"method"`` \| ``"prop"``  }[]
 
 Internal Element, which is used to store elements, that should be added
 automaticallay.
@@ -98,15 +56,11 @@ INopeModule
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[_markedElements](../wiki/modules.NopeBaseModule#_markedelements)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:152](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L152)
-
 ___
 
 ### author
 
-• **author**: [`IAuthor`](../wiki/modules.IAuthor)
+ **author**: [`IAuthor`](../wiki/modules.IAuthor)
 
 A Description of the Author. Use to Mail etc.
 
@@ -118,15 +72,11 @@ BaseModule
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[author](../wiki/modules.NopeBaseModule#author)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:62](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L62)
-
 ___
 
 ### description
 
-• **description**: `string`
+ **description**: `string`
 
 A Description of the Module. This is used to Describe roughly
 what the module is capable of
@@ -140,15 +90,11 @@ BaseModule
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[description](../wiki/modules.NopeBaseModule#description)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:54](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L54)
-
 ___
 
 ### identifier
 
-• **identifier**: `string`
+ **identifier**: `string`
 
 The Identifier of the Module.
 
@@ -160,29 +106,21 @@ BaseModule
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[identifier](../wiki/modules.NopeBaseModule#identifier)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:150](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L150)
-
 ___
 
 ### uiLinks
 
-• **uiLinks**: { `description`: `string` ; `link`: `string` ; `name`: `string`  }[]
+ **uiLinks**: { `description`: `string` ; `link`: `string` ; `name`: `string`  }[]
 
 #### Inherited from
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[uiLinks](../wiki/modules.NopeBaseModule#uilinks)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:176](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L176)
-
 ___
 
 ### version
 
-• **version**: [`IVersion`](../wiki/modules.IVersion)
+ **version**: [`IVersion`](../wiki/modules.IVersion)
 
 Description of the provided Version of the Module.
 
@@ -194,15 +132,11 @@ BaseModule
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[version](../wiki/modules.NopeBaseModule#version)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:70](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L70)
-
 ## Accessors
 
 ### events
 
-• `get` **events**(): `Object`
+`get` **events**(): `Object`
 
 Public get to receive a Description of the Properties
 
@@ -218,15 +152,11 @@ BaseModule
 
 NopeBaseModule.events
 
-#### Defined in
-
-[lib/module/BaseModule.ts:134](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L134)
-
 ___
 
 ### methods
 
-• `get` **methods**(): `Object`
+`get` **methods**(): `Object`
 
 Public getter for the functions
 
@@ -242,15 +172,11 @@ BaseModule
 
 NopeBaseModule.methods
 
-#### Defined in
-
-[lib/module/BaseModule.ts:102](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L102)
-
 ___
 
 ### properties
 
-• `get` **properties**(): `Object`
+`get` **properties**(): `Object`
 
 Public get to receive a Description of the Properties
 
@@ -266,15 +192,11 @@ BaseModule
 
 NopeBaseModule.properties
 
-#### Defined in
-
-[lib/module/BaseModule.ts:118](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L118)
-
 ___
 
 ### type
 
-• `get` **type**(): `string`
+`get` **type**(): `string`
 
 Return the Class Identifier.
 
@@ -286,15 +208,11 @@ Return the Class Identifier.
 
 NopeBaseModule.type
 
-#### Defined in
-
-[lib/module/BaseModule.ts:42](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L42)
-
 ## Methods
 
 ### dispose
 
-▸ **dispose**(): `Promise`<`void`\>
+**dispose**(): `Promise`<`void`\>
 
 Function, which is used to unregister the element.
 
@@ -310,15 +228,11 @@ NopeBaseModule
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[dispose](../wiki/modules.NopeBaseModule#dispose)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:495](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L495)
-
 ___
 
 ### getIdentifierOf
 
-▸ **getIdentifierOf**(`prop_event_or_func`, `type?`): `string`
+**getIdentifierOf**(`prop_event_or_func`, `type?`): `string`
 
 Helper Function to extract the used identifiert of Property
 
@@ -343,15 +257,11 @@ NopeBaseModule
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[getIdentifierOf](../wiki/modules.NopeBaseModule#getidentifierof)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:528](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L528)
-
 ___
 
 ### init
 
-▸ **init**(`...args`): `Promise`<`void`\>
+**init**(`...args`): `Promise`<`void`\>
 
 An init Function. Used to initialize the Element.
 
@@ -375,15 +285,11 @@ NopeBaseModule
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[init](../wiki/modules.NopeBaseModule#init)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:426](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L426)
-
 ___
 
 ### listEvents
 
-▸ **listEvents**(): `Promise`<{ `emitter`: [`INopeEventEmitter`](../wiki/eventEmitter.INopeEventEmitter)<`any`, `any`, `any`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\> ; `options`: [`IEventOptions`](../wiki/modules.IEventOptions)  }[]\>
+**listEvents**(): `Promise`<{ `emitter`: [`INopeEventEmitter`](../wiki/eventEmitter.INopeEventEmitter)<`any`, `any`, `any`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\> ; `options`: [`IEventOptions`](../wiki/modules.IEventOptions)  }[]\>
 
 Function used to list all available Properties.
 
@@ -401,15 +307,11 @@ NopeBaseModule
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[listEvents](../wiki/modules.NopeBaseModule#listevents)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:414](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L414)
-
 ___
 
 ### listMethods
 
-▸ **listMethods**(): `Promise`<{ `method`: (...`args`: `any`[]) => `Promise`<`any`\> ; `options`: [`IServiceOptions`](../wiki/modules.IServiceOptions)<`any`\>  }[]\>
+**listMethods**(): `Promise`<{ `method`: (...`args`: `any`[]) => `Promise`<`any`\> ; `options`: [`IServiceOptions`](../wiki/modules.IServiceOptions)<`any`\>  }[]\>
 
 Function to return all available Methods.
 
@@ -427,15 +329,11 @@ NopeBaseModule
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[listMethods](../wiki/modules.NopeBaseModule#listmethods)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:392](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L392)
-
 ___
 
 ### listProperties
 
-▸ **listProperties**(): `Promise`<{ `observable`: [`INopeObservable`](../wiki/observables.INopeObservable)<`any`, `any`, `any`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\> ; `options`: [`IEventOptions`](../wiki/modules.IEventOptions)  }[]\>
+**listProperties**(): `Promise`<{ `observable`: [`INopeObservable`](../wiki/observables.INopeObservable)<`any`, `any`, `any`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\> ; `options`: [`IEventOptions`](../wiki/modules.IEventOptions)  }[]\>
 
 Function used to list all available Properties.
 
@@ -453,15 +351,11 @@ NopeBaseModule
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[listProperties](../wiki/modules.NopeBaseModule#listproperties)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:402](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L402)
-
 ___
 
 ### registerEvent
 
-▸ **registerEvent**<`T`, `S`, `G`\>(`name`, `emitter`, `options`): `Promise`<`void`\>
+**registerEvent**<`T`, `S`, `G`\>(`name`, `emitter`, `options`): `Promise`<`void`\>
 
 Helper Function to register an Event(Emitter) (a Property.)
 
@@ -495,15 +389,11 @@ NopeBaseModule
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[registerEvent](../wiki/modules.NopeBaseModule#registerevent)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:251](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L251)
-
 ___
 
 ### registerMethod
 
-▸ **registerMethod**(`name`, `method`, `options`): `Promise`<`void`\>
+**registerMethod**(`name`, `method`, `options`): `Promise`<`void`\>
 
 Function used to register a Method. This Method will be available in the shared network.
 
@@ -529,15 +419,11 @@ NopeBaseModule
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[registerMethod](../wiki/modules.NopeBaseModule#registermethod)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:306](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L306)
-
 ___
 
 ### registerProperty
 
-▸ **registerProperty**<`T`, `S`, `G`\>(`name`, `observable`, `options`): `Promise`<`void`\>
+**registerProperty**<`T`, `S`, `G`\>(`name`, `observable`, `options`): `Promise`<`void`\>
 
 Helper Function to register an Observable (a Property.)
 
@@ -571,15 +457,11 @@ NopeBaseModule
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[registerProperty](../wiki/modules.NopeBaseModule#registerproperty)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:190](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L190)
-
 ___
 
 ### toDescription
 
-▸ **toDescription**(): [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription)
+**toDescription**(): [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription)
 
 Helper function to extract an description of the Module.
 
@@ -597,15 +479,11 @@ a parsed description
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[toDescription](../wiki/modules.NopeBaseModule#todescription)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:620](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L620)
-
 ___
 
 ### unregisterEvent
 
-▸ **unregisterEvent**(`name`): `Promise`<`void`\>
+**unregisterEvent**(`name`): `Promise`<`void`\>
 
 Helper Function to unregister an Eventbased Property
 
@@ -629,15 +507,11 @@ NopeBaseModule
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[unregisterEvent](../wiki/modules.NopeBaseModule#unregisterevent)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:359](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L359)
-
 ___
 
 ### unregisterFunction
 
-▸ **unregisterFunction**(`name`): `Promise`<`void`\>
+**unregisterFunction**(`name`): `Promise`<`void`\>
 
 Unregister a Function
 
@@ -661,15 +535,11 @@ NopeBaseModule
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[unregisterFunction](../wiki/modules.NopeBaseModule#unregisterfunction)
 
-#### Defined in
-
-[lib/module/BaseModule.ts:342](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L342)
-
 ___
 
 ### unregisterProperty
 
-▸ **unregisterProperty**(`name`): `Promise`<`void`\>
+**unregisterProperty**(`name`): `Promise`<`void`\>
 
 Helper Function to unregister an Observable (a Property.)
 
@@ -692,7 +562,3 @@ NopeBaseModule
 #### Inherited from
 
 [NopeBaseModule](../wiki/modules.NopeBaseModule).[unregisterProperty](../wiki/modules.NopeBaseModule#unregisterproperty)
-
-#### Defined in
-
-[lib/module/BaseModule.ts:376](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/module/BaseModule.ts#L376)

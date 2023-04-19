@@ -23,38 +23,11 @@ ICommunicationBridge
 
 - [`ICommunicationBridge`](../wiki/types.nope.ICommunicationBridge)
 
-## Table of contents
-
-### Constructors
-
-- [constructor](../wiki/communication.Bridge#constructor)
-
-### Properties
-
-- [connected](../wiki/communication.Bridge#connected)
-- [considerConnection](../wiki/communication.Bridge#considerconnection)
-- [id](../wiki/communication.Bridge#id)
-- [ownDispatcherId](../wiki/communication.Bridge#owndispatcherid)
-
-### Accessors
-
-- [receivesOwnMessages](../wiki/communication.Bridge#receivesownmessages)
-
-### Methods
-
-- [addCommunicationLayer](../wiki/communication.Bridge#addcommunicationlayer)
-- [detailListeners](../wiki/communication.Bridge#detaillisteners)
-- [dispose](../wiki/communication.Bridge#dispose)
-- [emit](../wiki/communication.Bridge#emit)
-- [on](../wiki/communication.Bridge#on)
-- [removeCommunicationLayer](../wiki/communication.Bridge#removecommunicationlayer)
-- [toDescription](../wiki/communication.Bridge#todescription)
-
 ## Constructors
 
 ### constructor
 
-• **new Bridge**(`id?`, `logger?`)
+**new Bridge**(`id?`, `logger?`)
 
 Creates an instance of Bridge.
 
@@ -69,15 +42,11 @@ Bridge
 | `id?` | `string` | `undefined` | The ID. (this can be adapted later and is only used to simplify debugging) |
 | `logger` | [`ValidLoggerDefinition`](../wiki/logger#validloggerdefinition) | `false` | - |
 
-#### Defined in
-
-[lib/communication/bridge.ts:51](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/bridge.ts#L51)
-
 ## Properties
 
 ### connected
 
-• **connected**: [`INopeObservable`](../wiki/observables.INopeObservable)<`boolean`, `boolean`, `boolean`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
+ **connected**: [`INopeObservable`](../wiki/observables.INopeObservable)<`boolean`, `boolean`, `boolean`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
 
 Flag, indication, whether the Layer is connected or not.
 
@@ -85,25 +54,17 @@ Flag, indication, whether the Layer is connected or not.
 
 [ICommunicationBridge](../wiki/types.nope.ICommunicationBridge).[connected](../wiki/types.nope.ICommunicationBridge#connected)
 
-#### Defined in
-
-[lib/communication/bridge.ts:25](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/bridge.ts#L25)
-
 ___
 
 ### considerConnection
 
-• **considerConnection**: `boolean` = `true`
-
-#### Defined in
-
-[lib/communication/bridge.ts:26](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/bridge.ts#L26)
+ **considerConnection**: `boolean` = `true`
 
 ___
 
 ### id
 
-• **id**: `string`
+ **id**: `string`
 
 ID of the Layer.
 
@@ -119,25 +80,17 @@ ICommunicationInterface
 
 [ICommunicationBridge](../wiki/types.nope.ICommunicationBridge).[id](../wiki/types.nope.ICommunicationBridge#id)
 
-#### Defined in
-
-[lib/communication/bridge.ts:28](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/bridge.ts#L28)
-
 ___
 
 ### ownDispatcherId
 
-• **ownDispatcherId**: `string`
-
-#### Defined in
-
-[lib/communication/bridge.ts:27](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/bridge.ts#L27)
+ **ownDispatcherId**: `string`
 
 ## Accessors
 
 ### receivesOwnMessages
 
-• `get` **receivesOwnMessages**(): `boolean`
+`get` **receivesOwnMessages**(): `boolean`
 
 Used to show, whether the the layer receives its own messages
 
@@ -153,15 +106,11 @@ ICommunicationInterface
 
 [ICommunicationBridge](../wiki/types.nope.ICommunicationBridge).[receivesOwnMessages](../wiki/types.nope.ICommunicationBridge#receivesownmessages)
 
-#### Defined in
-
-[lib/communication/bridge.ts:98](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/bridge.ts#L98)
-
 ## Methods
 
 ### addCommunicationLayer
 
-▸ **addCommunicationLayer**(`layer`, `forwardData?`, `considerConnection?`): `Promise`<`void`\>
+**addCommunicationLayer**(`layer`, `forwardData?`, `considerConnection?`): `Promise`<`void`\>
 
 Function, to add an Layer to the Bridge
 
@@ -185,15 +134,11 @@ ICommunicationBridge
 
 [ICommunicationBridge](../wiki/types.nope.ICommunicationBridge).[addCommunicationLayer](../wiki/types.nope.ICommunicationBridge#addcommunicationlayer)
 
-#### Defined in
-
-[lib/communication/bridge.ts:224](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/bridge.ts#L224)
-
 ___
 
 ### detailListeners
 
-▸ **detailListeners**(`type`, `listeners`): `void`
+**detailListeners**(`type`, `listeners`): `void`
 
 Helper to detail the listeners of the "event", "rpc", "data" or "responses"
 
@@ -212,15 +157,11 @@ Helper to detail the listeners of the "event", "rpc", "data" or "responses"
 
 [ICommunicationBridge](../wiki/types.nope.ICommunicationBridge).[detailListeners](../wiki/types.nope.ICommunicationBridge#detaillisteners)
 
-#### Defined in
-
-[lib/communication/bridge.ts:93](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/bridge.ts#L93)
-
 ___
 
 ### dispose
 
-▸ **dispose**(): `Promise`<`void`\>
+**dispose**(): `Promise`<`void`\>
 
 Disconnect the Layer.
 
@@ -238,15 +179,11 @@ ICommunicationInterface
 
 [ICommunicationBridge](../wiki/types.nope.ICommunicationBridge).[dispose](../wiki/types.nope.ICommunicationBridge#dispose)
 
-#### Defined in
-
-[lib/communication/bridge.ts:108](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/bridge.ts#L108)
-
 ___
 
 ### emit
 
-▸ **emit**<`T`\>(`eventname`, `data`): `Promise`<`void`\>
+**emit**<`T`\>(`eventname`, `data`): `Promise`<`void`\>
 
 used to emit some data on the bride. It will distribute the event accors
 
@@ -281,15 +218,11 @@ ICommunicationInterface
 
 [ICommunicationBridge](../wiki/types.nope.ICommunicationBridge).[emit](../wiki/types.nope.ICommunicationBridge#emit)
 
-#### Defined in
-
-[lib/communication/bridge.ts:86](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/bridge.ts#L86)
-
 ___
 
 ### on
 
-▸ **on**<`T`\>(`eventname`, `cb`): `Promise`<`void`\>
+**on**<`T`\>(`eventname`, `cb`): `Promise`<`void`\>
 
 used to emit some data.
 
@@ -322,15 +255,11 @@ ICommunicationInterface
 
 [ICommunicationBridge](../wiki/types.nope.ICommunicationBridge).[on](../wiki/types.nope.ICommunicationBridge#on)
 
-#### Defined in
-
-[lib/communication/bridge.ts:79](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/bridge.ts#L79)
-
 ___
 
 ### removeCommunicationLayer
 
-▸ **removeCommunicationLayer**(`layer`): `Promise`<`void`\>
+**removeCommunicationLayer**(`layer`): `Promise`<`void`\>
 
 Function, to remove the Layer again.
 Data wont be forwarded any more.
@@ -353,15 +282,11 @@ ICommunicationBridge
 
 [ICommunicationBridge](../wiki/types.nope.ICommunicationBridge).[removeCommunicationLayer](../wiki/types.nope.ICommunicationBridge#removecommunicationlayer)
 
-#### Defined in
-
-[lib/communication/bridge.ts:259](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/bridge.ts#L259)
-
 ___
 
 ### toDescription
 
-▸ **toDescription**(): `Object`
+**toDescription**(): `Object`
 
 Readable status of the Connection.
 
@@ -383,7 +308,3 @@ The Statsus
 #### Implementation of
 
 [ICommunicationBridge](../wiki/types.nope.ICommunicationBridge).[toDescription](../wiki/types.nope.ICommunicationBridge#todescription)
-
-#### Defined in
-
-[lib/communication/bridge.ts:269](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/communication/bridge.ts#L269)

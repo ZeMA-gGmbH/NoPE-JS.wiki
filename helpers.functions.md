@@ -2,20 +2,11 @@
 
 [helpers](../wiki/helpers).functions
 
-## Table of contents
-
-### Functions
-
-- [\_extractArgumentsPartFromFunction](../wiki/helpers.functions#_extractargumentspartfromfunction)
-- [countAllArguments](../wiki/helpers.functions#countallarguments)
-- [countArguments](../wiki/helpers.functions#countarguments)
-- [fillOptionalArguments](../wiki/helpers.functions#filloptionalarguments)
-
 ## Functions
 
 ### \_extractArgumentsPartFromFunction
 
-▸ **_extractArgumentsPartFromFunction**(`func`): `string`
+**_extractArgumentsPartFromFunction**(`func`): `string`
 
 Helper to extrat the code of the function:
 
@@ -40,15 +31,11 @@ const r = extractArgumentsPartFromFunction(func);
 
 `string`
 
-#### Defined in
-
-[lib/helpers/functionMethods.ts:19](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/functionMethods.ts#L19)
-
 ___
 
 ### countAllArguments
 
-▸ **countAllArguments**(`func`): `number`
+**countAllArguments**(`func`): `number`
 
 Helper to count all arguments of an function (including the optional ones.)
 
@@ -62,15 +49,11 @@ Helper to count all arguments of an function (including the optional ones.)
 
 `number`
 
-#### Defined in
-
-[lib/helpers/functionMethods.ts:45](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/functionMethods.ts#L45)
-
 ___
 
 ### countArguments
 
-▸ **countArguments**(`func`): `Object`
+**countArguments**(`func`): `Object`
 
 Helper to count the arguments.
 
@@ -90,15 +73,11 @@ Helper to count the arguments.
 | `static` | `number` |
 | `total` | `number` |
 
-#### Defined in
-
-[lib/helpers/functionMethods.ts:74](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/functionMethods.ts#L74)
-
 ___
 
 ### fillOptionalArguments
 
-▸ **fillOptionalArguments**(`func`, `providedArg`, `argsToFill`, `fromEnd?`): `any`[]
+**fillOptionalArguments**(`func`, `providedArg`, `argsToFill`, `fromEnd?`): `any`[]
 
 Helper to fill provided arguments for the function.
 
@@ -114,7 +93,3 @@ Helper to fill provided arguments for the function.
 #### Returns
 
 `any`[]
-
-#### Defined in
-
-[lib/helpers/functionMethods.ts:94](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/functionMethods.ts#L94)

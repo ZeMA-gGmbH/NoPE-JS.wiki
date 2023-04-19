@@ -2,25 +2,11 @@
 
 [helpers](../wiki/helpers).strings
 
-## Table of contents
-
-### Functions
-
-- [camelize](../wiki/helpers.strings#camelize)
-- [capitalizeFirstLetter](../wiki/helpers.strings#capitalizefirstletter)
-- [insert](../wiki/helpers.strings#insert)
-- [insertNewLines](../wiki/helpers.strings#insertnewlines)
-- [limitString](../wiki/helpers.strings#limitstring)
-- [padString](../wiki/helpers.strings#padstring)
-- [replaceAll](../wiki/helpers.strings#replaceall)
-- [underscore](../wiki/helpers.strings#underscore)
-- [varifyString](../wiki/helpers.strings#varifystring)
-
 ## Functions
 
 ### camelize
 
-▸ **camelize**(`str`, `char?`): `string`
+**camelize**(`str`, `char?`): `string`
 
 Function to Camelize a String
 
@@ -35,15 +21,11 @@ Function to Camelize a String
 
 `string`
 
-#### Defined in
-
-[lib/helpers/stringMethods.ts:115](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/stringMethods.ts#L115)
-
 ___
 
 ### capitalizeFirstLetter
 
-▸ **capitalizeFirstLetter**(`str`): `string`
+**capitalizeFirstLetter**(`str`): `string`
 
 Helper to capitalize the First letter of a string;
 
@@ -57,15 +39,11 @@ Helper to capitalize the First letter of a string;
 
 `string`
 
-#### Defined in
-
-[lib/helpers/stringMethods.ts:106](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/stringMethods.ts#L106)
-
 ___
 
 ### insert
 
-▸ **insert**(`str`, `index`, `content`): `string`
+**insert**(`str`, `index`, `content`): `string`
 
 Inserts a String in the String
 
@@ -81,15 +59,11 @@ Inserts a String in the String
 
 `string`
 
-#### Defined in
-
-[lib/helpers/stringMethods.ts:93](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/stringMethods.ts#L93)
-
 ___
 
 ### insertNewLines
 
-▸ **insertNewLines**(`str`, `maxLength?`): `string`[]
+**insertNewLines**(`str`, `maxLength?`): `string`[]
 
 Helper to insert new lines after a given amount of time.
 
@@ -104,15 +78,11 @@ Helper to insert new lines after a given amount of time.
 
 `string`[]
 
-#### Defined in
-
-[lib/helpers/stringMethods.ts:184](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/stringMethods.ts#L184)
-
 ___
 
 ### limitString
 
-▸ **limitString**(`str`, `length`, `limitChars?`): `Object`
+**limitString**(`str`, `length`, `limitChars?`): `Object`
 
 Helper to limit the string to a specific length. the rest is reduced by the limitChars
 
@@ -146,15 +116,11 @@ M.Karkowski
 | `limited` | `string` |
 | `original` | `string` |
 
-#### Defined in
-
-[lib/helpers/stringMethods.ts:154](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/stringMethods.ts#L154)
-
 ___
 
 ### padString
 
-▸ **padString**(`num`, `size`, `maxLength?`): `string`
+**padString**(`num`, `size`, `maxLength?`): `string`
 
 Function to Pad a String.
 
@@ -170,15 +136,11 @@ Function to Pad a String.
 
 `string`
 
-#### Defined in
-
-[lib/helpers/stringMethods.ts:70](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/stringMethods.ts#L70)
-
 ___
 
 ### replaceAll
 
-▸ **replaceAll**(`str`, `value`, `replacement?`): `string`
+**replaceAll**(`str`, `value`, `replacement?`): `string`
 
 Replaces all Chars in a String
 
@@ -194,15 +156,11 @@ Replaces all Chars in a String
 
 `string`
 
-#### Defined in
-
-[lib/helpers/stringMethods.ts:36](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/stringMethods.ts#L36)
-
 ___
 
 ### underscore
 
-▸ **underscore**(`str`, `leadingToSmall?`): `string`
+**underscore**(`str`, `leadingToSmall?`): `string`
 
 Function to convert a text to underscore writing (snake-case)
 
@@ -217,15 +175,11 @@ Function to convert a text to underscore writing (snake-case)
 
 `string`
 
-#### Defined in
-
-[lib/helpers/stringMethods.ts:129](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/stringMethods.ts#L129)
-
 ___
 
 ### varifyString
 
-▸ **varifyString**(`str`): `string`
+**varifyString**(`str`): `string`
 
 Helper Function to varify the given string.
 Removes every char which doesn't match a variable name.
@@ -245,7 +199,3 @@ an underscore is added.
 `string`
 
 the adapted name
-
-#### Defined in
-
-[lib/helpers/stringMethods.ts:17](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/stringMethods.ts#L17)

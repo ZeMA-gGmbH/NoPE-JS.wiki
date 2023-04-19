@@ -10,42 +10,11 @@ Base Component to render a Layout.
 | :------ | :------ |
 | `D` | extends [`IMinProvidedDataSet`](../wiki/types.ui.layout.IMinProvidedDataSet) = [`IMinProvidedDataSet`](../wiki/types.ui.layout.IMinProvidedDataSet) |
 
-## Table of contents
-
-### Properties
-
-- [currentMousePosition](../wiki/types.ui.layout.IBasicLayoutComponent#currentmouseposition)
-- [data](../wiki/types.ui.layout.IBasicLayoutComponent#data)
-- [helpers](../wiki/types.ui.layout.IBasicLayoutComponent#helpers)
-- [hotkeysEnabled](../wiki/types.ui.layout.IBasicLayoutComponent#hotkeysenabled)
-- [panelControlEnabled](../wiki/types.ui.layout.IBasicLayoutComponent#panelcontrolenabled)
-- [panelControlls](../wiki/types.ui.layout.IBasicLayoutComponent#panelcontrolls)
-- [panels](../wiki/types.ui.layout.IBasicLayoutComponent#panels)
-- [ready](../wiki/types.ui.layout.IBasicLayoutComponent#ready)
-- [resized](../wiki/types.ui.layout.IBasicLayoutComponent#resized)
-- [toolbar](../wiki/types.ui.layout.IBasicLayoutComponent#toolbar)
-- [w2uiLayout](../wiki/types.ui.layout.IBasicLayoutComponent#w2uilayout)
-
-### Methods
-
-- [closeDynamicW2UiPanel](../wiki/types.ui.layout.IBasicLayoutComponent#closedynamicw2uipanel)
-- [closeFullscreen](../wiki/types.ui.layout.IBasicLayoutComponent#closefullscreen)
-- [controllVisibilityOfPanel](../wiki/types.ui.layout.IBasicLayoutComponent#controllvisibilityofpanel)
-- [enablePanelControllButton](../wiki/types.ui.layout.IBasicLayoutComponent#enablepanelcontrollbutton)
-- [getElementOfPanel](../wiki/types.ui.layout.IBasicLayoutComponent#getelementofpanel)
-- [isPanelVisible](../wiki/types.ui.layout.IBasicLayoutComponent#ispanelvisible)
-- [openDynamicW2UiPanel](../wiki/types.ui.layout.IBasicLayoutComponent#opendynamicw2uipanel)
-- [openFullscreen](../wiki/types.ui.layout.IBasicLayoutComponent#openfullscreen)
-- [setContentOfPanel](../wiki/types.ui.layout.IBasicLayoutComponent#setcontentofpanel)
-- [setVisibilityOfPanel](../wiki/types.ui.layout.IBasicLayoutComponent#setvisibilityofpanel)
-- [toggleEdit](../wiki/types.ui.layout.IBasicLayoutComponent#toggleedit)
-- [toggleScreenMode](../wiki/types.ui.layout.IBasicLayoutComponent#togglescreenmode)
-
 ## Properties
 
 ### currentMousePosition
 
-• **currentMousePosition**: `MouseEvent`
+ **currentMousePosition**: `MouseEvent`
 
 Element to access the current Mouse-Position
 
@@ -53,27 +22,19 @@ Element to access the current Mouse-Position
 
 IBasicLayoutComponent
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1088](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1088)
-
 ___
 
 ### data
 
-• `Readonly` **data**: `D`
+ `Readonly` **data**: `D`
 
 Contains an actual set of the current data.
-
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1215](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1215)
 
 ___
 
 ### helpers
 
-• **helpers**: `Object`
+ **helpers**: `Object`
 
 Element containing specific helpers.
 
@@ -89,15 +50,11 @@ IBasicLayoutComponent
 
 ▪ [index: `string`]: (...`args`: `any`) => `any`
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1072](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1072)
-
 ___
 
 ### hotkeysEnabled
 
-• **hotkeysEnabled**: `boolean`
+ **hotkeysEnabled**: `boolean`
 
 You can disable the hot-keys defined in configuration
 
@@ -105,15 +62,11 @@ You can disable the hot-keys defined in configuration
 
 IBasicLayoutComponent
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1096](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1096)
-
 ___
 
 ### panelControlEnabled
 
-• **panelControlEnabled**: `boolean`
+ **panelControlEnabled**: `boolean`
 
 Flag, to toggle the Panel-Control. If set to false this control is not shown.
 
@@ -121,15 +74,11 @@ Flag, to toggle the Panel-Control. If set to false this control is not shown.
 
 IBasicLayoutComponent
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1080](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1080)
-
 ___
 
 ### panelControlls
 
-• **panelControlls**: [`IPanelControl`](../wiki/types.ui.layout.IPanelControl)[]
+ **panelControlls**: [`IPanelControl`](../wiki/types.ui.layout.IPanelControl)[]
 
 Controll elements for the Panels. Contains a toggle function,
 an icon, tooltip etc. This shows / hides the panels.
@@ -138,15 +87,11 @@ an icon, tooltip etc. This shows / hides the panels.
 
 IBasicLayoutComponent
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1009](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1009)
-
 ___
 
 ### panels
 
-• **panels**: [`IPossiblePanels`](../wiki/types.ui.layout#ipossiblepanels)
+ **panels**: [`IPossiblePanels`](../wiki/types.ui.layout#ipossiblepanels)
 
 The Elment, holding the currently created instances.
 
@@ -154,15 +99,11 @@ The Elment, holding the currently created instances.
 
 IBasicLayoutComponent
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1000](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1000)
-
 ___
 
 ### ready
 
-• **ready**: [`INopeObservable`](../wiki/observables.INopeObservable)<`boolean`, `boolean`, `boolean`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
+ **ready**: [`INopeObservable`](../wiki/observables.INopeObservable)<`boolean`, `boolean`, `boolean`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
 
 Flag, showing if the layout is ready or not.
 
@@ -170,15 +111,11 @@ Flag, showing if the layout is ready or not.
 
 IBasicLayoutComponent
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:984](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L984)
-
 ___
 
 ### resized
 
-• **resized**: [`INopeEventEmitter`](../wiki/eventEmitter.INopeEventEmitter)<[`IPossiblePanels`](../wiki/types.ui.layout#ipossiblepanels), [`IPossiblePanels`](../wiki/types.ui.layout#ipossiblepanels), [`IPossiblePanels`](../wiki/types.ui.layout#ipossiblepanels), [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
+ **resized**: [`INopeEventEmitter`](../wiki/eventEmitter.INopeEventEmitter)<[`IPossiblePanels`](../wiki/types.ui.layout#ipossiblepanels), [`IPossiblePanels`](../wiki/types.ui.layout#ipossiblepanels), [`IPossiblePanels`](../wiki/types.ui.layout#ipossiblepanels), [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
 
 An Eventemitter, to show that the system has been resized
 
@@ -186,15 +123,11 @@ An Eventemitter, to show that the system has been resized
 
 IBasicLayoutComponent
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:992](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L992)
-
 ___
 
 ### toolbar
 
-• **toolbar**: `Object`
+ **toolbar**: `Object`
 
 Items of the Toolbar.
 
@@ -214,15 +147,11 @@ IBasicLayoutComponent
 | `release` | (`tab?`: `string`) => `void` | Releases the tabs. |
 | `remove` | (`tabID`: `string`) => `void` | Removes the tab. |
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1017](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1017)
-
 ___
 
 ### w2uiLayout
 
-• **w2uiLayout**: `any`
+ **w2uiLayout**: `any`
 
 The original W2UI Layout. See [here](https://w2ui.com/web/docs/2.0/) for more details and navigate to `layout`.
 There you'll find all methods, events and properties to manipulate the layout. But you should use the wrappers,
@@ -232,15 +161,11 @@ provided by the abstraction in here.
 
 IBasicLayoutComponent
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1064](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1064)
-
 ## Methods
 
 ### closeDynamicW2UiPanel
 
-▸ **closeDynamicW2UiPanel**(`options`): `Promise`<`void`\>
+**closeDynamicW2UiPanel**(`options`): `Promise`<`void`\>
 
 Closes a dynamic window!
 
@@ -256,15 +181,11 @@ Closes a dynamic window!
 
 `Promise`<`void`\>
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1164](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1164)
-
 ___
 
 ### closeFullscreen
 
-▸ **closeFullscreen**(): `void`
+**closeFullscreen**(): `void`
 
 Helper to close the fullscreen of the Lay
 
@@ -272,15 +193,11 @@ Helper to close the fullscreen of the Lay
 
 `void`
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1210](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1210)
-
 ___
 
 ### controllVisibilityOfPanel
 
-▸ **controllVisibilityOfPanel**(`panel`, `visible`): `void`
+**controllVisibilityOfPanel**(`panel`, `visible`): `void`
 
 Function to toggle the visiblity of a given panel.
 
@@ -299,15 +216,11 @@ IBasicLayoutComponent
 
 `void`
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1114](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1114)
-
 ___
 
 ### enablePanelControllButton
 
-▸ **enablePanelControllButton**(`panel`, `enabled`): `void`
+**enablePanelControllButton**(`panel`, `enabled`): `void`
 
 Helper to enable/disable the Controll Button of a panel. Therefore the Controll-Button
 must be present.
@@ -327,15 +240,11 @@ IBasicLayoutComponent
 
 `void`
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1124](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1124)
-
 ___
 
 ### getElementOfPanel
 
-▸ **getElementOfPanel**(`panel`): `any`
+**getElementOfPanel**(`panel`): `any`
 
 Returns the div of the panel.
 
@@ -349,15 +258,11 @@ Returns the div of the panel.
 
 `any`
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1175](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1175)
-
 ___
 
 ### isPanelVisible
 
-▸ **isPanelVisible**(`panel`): `boolean`
+**isPanelVisible**(`panel`): `boolean`
 
 Helper, to check if the desired Panel is visible or not
 
@@ -375,15 +280,11 @@ IBasicLayoutComponent
 
 `boolean`
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1105](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1105)
-
 ___
 
 ### openDynamicW2UiPanel
 
-▸ **openDynamicW2UiPanel**<`I`, `O`\>(`options`): `Promise`<`O`\>
+**openDynamicW2UiPanel**<`I`, `O`\>(`options`): `Promise`<`O`\>
 
 Opens a dynamic w2ui panel
 
@@ -417,15 +318,11 @@ IBasicLayoutComponent
 
 `Promise`<`O`\>
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1144](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1144)
-
 ___
 
 ### openFullscreen
 
-▸ **openFullscreen**(): `void`
+**openFullscreen**(): `void`
 
 Helper to open the fullscreen of the Layout.
 
@@ -433,15 +330,11 @@ Helper to open the fullscreen of the Layout.
 
 `void`
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1205](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1205)
-
 ___
 
 ### setContentOfPanel
 
-▸ **setContentOfPanel**(`panel`, `content`): `void`
+**setContentOfPanel**(`panel`, `content`): `void`
 
 Updates the content of the Panel.
 
@@ -456,15 +349,11 @@ Updates the content of the Panel.
 
 `void`
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1182](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1182)
-
 ___
 
 ### setVisibilityOfPanel
 
-▸ **setVisibilityOfPanel**(`panel`, `show`): `void`
+**setVisibilityOfPanel**(`panel`, `show`): `void`
 
 Changes the visiblity of a panel
 
@@ -487,15 +376,11 @@ IBasicLayoutComponent
 
 `void`
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1192](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1192)
-
 ___
 
 ### toggleEdit
 
-▸ **toggleEdit**(`mode?`): `void`
+**toggleEdit**(`mode?`): `void`
 
 Toggles the Edit mode.
 
@@ -513,15 +398,11 @@ IBasicLayoutComponent
 
 `void`
 
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1132](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1132)
-
 ___
 
 ### toggleScreenMode
 
-▸ **toggleScreenMode**(): `void`
+**toggleScreenMode**(): `void`
 
 Helper to toggle the Screen mode (Fullscreen or normal)
 
@@ -536,7 +417,3 @@ IBasicLayoutComponent
 #### Returns
 
 `void`
-
-#### Defined in
-
-[lib/types/ui/layout.interface.ts:1200](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/layout.interface.ts#L1200)

@@ -1,250 +1,13 @@
 # Namespace: types
 
-## Table of contents
-
-### References
-
-- [EDGE\_TYPE\_INFO\_CONSUME\_DATA](../wiki/types#edge_type_info_consume_data)
-- [EDGE\_TYPE\_INFO\_CONSUME\_EVENT](../wiki/types#edge_type_info_consume_event)
-- [EDGE\_TYPE\_INFO\_CONSUME\_PATH](../wiki/types#edge_type_info_consume_path)
-- [EDGE\_TYPE\_INFO\_IS\_SUB\_INFO](../wiki/types#edge_type_info_is_sub_info)
-- [EDGE\_TYPE\_LOGIC\_AVOIDS](../wiki/types#edge_type_logic_avoids)
-- [EDGE\_TYPE\_LOGIC\_CONSUME\_TOKEN](../wiki/types#edge_type_logic_consume_token)
-- [EDGE\_TYPE\_LOGIC\_PRODUCE\_TOKEN](../wiki/types#edge_type_logic_produce_token)
-- [EDGE\_TYPE\_LOGIC\_RELEASES](../wiki/types#edge_type_logic_releases)
-- [EDGE\_TYPE\_LOGIC\_REMOVE\_RELEASES](../wiki/types#edge_type_logic_remove_releases)
-- [EDGE\_TYPE\_LOGIC\_REQUIRES](../wiki/types#edge_type_logic_requires)
-- [EDGE\_TYPE\_LOGIC\_TRIGGERS](../wiki/types#edge_type_logic_triggers)
-- [EDGE\_TYPE\_PLANNER\_AVOIDS](../wiki/types#edge_type_planner_avoids)
-- [EDGE\_TYPE\_PLANNER\_LEADS\_TO](../wiki/types#edge_type_planner_leads_to)
-- [EDGE\_TYPE\_PLANNER\_RELEASES](../wiki/types#edge_type_planner_releases)
-- [EDGE\_TYPE\_PLANNER\_REQUIRES](../wiki/types#edge_type_planner_requires)
-- [ENopeDispatcherStatus](../wiki/types#enopedispatcherstatus)
-- [Eventname](../wiki/types#eventname)
-- [EventnameToEventType](../wiki/types#eventnametoeventtype)
-- [Eventnames](../wiki/types#eventnames)
-- [IAdaptDataCallback](../wiki/types#iadaptdatacallback)
-- [IAdditionalSelectionContextMenuEntry](../wiki/types#iadditionalselectioncontextmenuentry)
-- [IAurevoirMsg](../wiki/types#iaurevoirmsg)
-- [IAuthor](../wiki/types#iauthor)
-- [IAvailableInstancesMsg](../wiki/types#iavailableinstancesmsg)
-- [IAvailableServicesMsg](../wiki/types#iavailableservicesmsg)
-- [IBaseEdge](../wiki/types#ibaseedge)
-- [IBaseElement](../wiki/types#ibaseelement)
-- [IBaseNode](../wiki/types#ibasenode)
-- [IBasicLayoutComponent](../wiki/types#ibasiclayoutcomponent)
-- [IBonjourMsg](../wiki/types#ibonjourmsg)
-- [IBreak](../wiki/types#ibreak)
-- [IButton](../wiki/types#ibutton)
-- [ICallOptions](../wiki/types#icalloptions)
-- [ICallback](../wiki/types#icallback)
-- [ICheckbox](../wiki/types#icheckbox)
-- [IClassDescription](../wiki/types#iclassdescription)
-- [IClassDescriptor](../wiki/types#iclassdescriptor)
-- [IColor](../wiki/types#icolor)
-- [ICommunicationBridge](../wiki/types#icommunicationbridge)
-- [ICommunicationInterface](../wiki/types#icommunicationinterface)
-- [ICustomDropDown](../wiki/types#icustomdropdown)
-- [ICustomHTML](../wiki/types#icustomhtml)
-- [ICustomRender](../wiki/types#icustomrender)
-- [IDataChangedMsg](../wiki/types#idatachangedmsg)
-- [IDataPubSubSystem](../wiki/types#idatapubsubsystem)
-- [IDispatcherConstructor](../wiki/types#idispatcherconstructor)
-- [IDisposeInstanceMsg](../wiki/types#idisposeinstancemsg)
-- [IDynamicUiRenderData](../wiki/types#idynamicuirenderdata)
-- [IEmitter](../wiki/types#iemitter)
-- [IEventAdditionalData](../wiki/types#ieventadditionaldata)
-- [IEventCallback](../wiki/types#ieventcallback)
-- [IEventOptions](../wiki/types#ieventoptions)
-- [IExecutingTaskMsg](../wiki/types#iexecutingtaskmsg)
-- [IExternalEventMsg](../wiki/types#iexternaleventmsg)
-- [IExtraData](../wiki/types#iextradata)
-- [IGenerateInstanceCallback](../wiki/types#igenerateinstancecallback)
-- [IGenerateRemoteInstanceCallback](../wiki/types#igenerateremoteinstancecallback)
-- [IGenerateRemoteInstanceForOtherDispatcherCallback](../wiki/types#igenerateremoteinstanceforotherdispatchercallback)
-- [IGenericNopeModule](../wiki/types#igenericnopemodule)
-- [IHost](../wiki/types#ihost)
-- [IHostOverview](../wiki/types#ihostoverview)
-- [IHotKeyAction](../wiki/types#ihotkeyaction)
-- [IIncrementalChange](../wiki/types#iincrementalchange)
-- [IInstanceCreationMsg](../wiki/types#iinstancecreationmsg)
-- [IInstanceDescriptionMsg](../wiki/types#iinstancedescriptionmsg)
-- [ILayout](../wiki/types#ilayout)
-- [ILayoutOptions](../wiki/types#ilayoutoptions)
-- [IMapBasedMergeData](../wiki/types#imapbasedmergedata)
-- [IMenu](../wiki/types#imenu)
-- [IMenuCheckbox](../wiki/types#imenucheckbox)
-- [IMenubar](../wiki/types#imenubar)
-- [IMergeData](../wiki/types#imergedata)
-- [IMinProvidedDataSet](../wiki/types#iminprovideddataset)
-- [INopeActivationHanlder](../wiki/types#inopeactivationhanlder)
-- [INopeConnectivityManager](../wiki/types#inopeconnectivitymanager)
-- [INopeCore](../wiki/types#inopecore)
-- [INopeDescriptor](../wiki/types#inopedescriptor)
-- [INopeDescriptorFunctionParameter](../wiki/types#inopedescriptorfunctionparameter)
-- [INopeDescriptorSchemaBaseTypes](../wiki/types#inopedescriptorschemabasetypes)
-- [INopeDescriptorSchemaTypes](../wiki/types#inopedescriptorschematypes)
-- [INopeDispatcher](../wiki/types#inopedispatcher)
-- [INopeDispatcherOptions](../wiki/types#inopedispatcheroptions)
-- [INopeEventEmitter](../wiki/types#inopeeventemitter)
-- [INopeINopeConnectivityOptions](../wiki/types#inopeinopeconnectivityoptions)
-- [INopeINopeConnectivityTimeOptions](../wiki/types#inopeinopeconnectivitytimeoptions)
-- [INopeInstanceManager](../wiki/types#inopeinstancemanager)
-- [INopeModule](../wiki/types#inopemodule)
-- [INopeModuleDescription](../wiki/types#inopemoduledescription)
-- [INopeObservable](../wiki/types#inopeobservable)
-- [INopeObserver](../wiki/types#inopeobserver)
-- [INopePackageLoader](../wiki/types#inopepackageloader)
-- [INopePackageLoaderConstructor](../wiki/types#inopepackageloaderconstructor)
-- [INopePartialObserver](../wiki/types#inopepartialobserver)
-- [INopePromise](../wiki/types#inopepromise)
-- [INopeRpcManager](../wiki/types#inoperpcmanager)
-- [INopeStatusInfo](../wiki/types#inopestatusinfo)
-- [INopeSubscriptionOptions](../wiki/types#inopesubscriptionoptions)
-- [INopeTopic](../wiki/types#inopetopic)
-- [INopeTopicWithDirectAccess](../wiki/types#inopetopicwithdirectaccess)
-- [INopeWaitForEventOptions](../wiki/types#inopewaitforeventoptions)
-- [INopeWaitForObservableChangeOptions](../wiki/types#inopewaitforobservablechangeoptions)
-- [IObservableType](../wiki/types#iobservabletype)
-- [IPackageDescription](../wiki/types#ipackagedescription)
-- [IPanel](../wiki/types#ipanel)
-- [IPanelControl](../wiki/types#ipanelcontrol)
-- [IPanelInstance](../wiki/types#ipanelinstance)
-- [IPanelOptions](../wiki/types#ipaneloptions)
-- [IPanels](../wiki/types#ipanels)
-- [IParsableDescription](../wiki/types#iparsabledescription)
-- [IPartialObserver](../wiki/types#ipartialobserver)
-- [IPipe](../wiki/types#ipipe)
-- [IPort](../wiki/types#iport)
-- [IPossiblePanels](../wiki/types#ipossiblepanels)
-- [IPubSubEmitterOptions](../wiki/types#ipubsubemitteroptions)
-- [IPubSubOptions](../wiki/types#ipubsuboptions)
-- [IPubSubSystem](../wiki/types#ipubsubsystem)
-- [IPubSubSystemConstructor](../wiki/types#ipubsubsystemconstructor)
-- [IRadioButton](../wiki/types#iradiobutton)
-- [IRadioMenuItemDescription](../wiki/types#iradiomenuitemdescription)
-- [IRemoteInstance](../wiki/types#iremoteinstance)
-- [IRenderData](../wiki/types#irenderdata)
-- [IRenderHTML](../wiki/types#irenderhtml)
-- [IRenderMarkdown](../wiki/types#irendermarkdown)
-- [IRenderW2UIElement](../wiki/types#irenderw2uielement)
-- [IRequestRpcMsg](../wiki/types#irequestrpcmsg)
-- [IRequestTaskWithCallback](../wiki/types#irequesttaskwithcallback)
-- [IRpcResponseMsg](../wiki/types#irpcresponsemsg)
-- [IRpcUnregisterMsg](../wiki/types#irpcunregistermsg)
-- [ISelectionConfig](../wiki/types#iselectionconfig)
-- [ISelectionContextMenuEntry](../wiki/types#iselectioncontextmenuentry)
-- [ISelectionElement](../wiki/types#iselectionelement)
-- [ISelectionGroup](../wiki/types#iselectiongroup)
-- [ISelectionTemplate](../wiki/types#iselectiontemplate)
-- [IServiceEditPage](../wiki/types#iserviceeditpage)
-- [IServiceOptions](../wiki/types#iserviceoptions)
-- [ISpacer](../wiki/types#ispacer)
-- [ITab](../wiki/types#itab)
-- [ITabProps](../wiki/types#itabprops)
-- [ITaskCancelationMsg](../wiki/types#itaskcancelationmsg)
-- [ITextColor](../wiki/types#itextcolor)
-- [IToolbar](../wiki/types#itoolbar)
-- [IToolbarConfig](../wiki/types#itoolbarconfig)
-- [IToolbarElements](../wiki/types#itoolbarelements)
-- [ITopicSetContentOptions](../wiki/types#itopicsetcontentoptions)
-- [IUiDefinition](../wiki/types#iuidefinition)
-- [IUiTheme](../wiki/types#iuitheme)
-- [IValidPromise](../wiki/types#ivalidpromise)
-- [IVersion](../wiki/types#iversion)
-- [IW2UISelection](../wiki/types#iw2uiselection)
-- [IWaitForCallback](../wiki/types#iwaitforcallback)
-- [NODE\_TYPE\_BOOL\_AND](../wiki/types#node_type_bool_and)
-- [NODE\_TYPE\_BOOL\_NOT](../wiki/types#node_type_bool_not)
-- [NODE\_TYPE\_BOOL\_OR](../wiki/types#node_type_bool_or)
-- [NODE\_TYPE\_BOOL\_XOR](../wiki/types#node_type_bool_xor)
-- [NODE\_TYPE\_CONSTANT](../wiki/types#node_type_constant)
-- [NODE\_TYPE\_DATA\_IF](../wiki/types#node_type_data_if)
-- [NODE\_TYPE\_DATA\_TO\_ON\_CHANGE](../wiki/types#node_type_data_to_on_change)
-- [NODE\_TYPE\_DATA\_TO\_ON\_TRUE](../wiki/types#node_type_data_to_on_true)
-- [NODE\_TYPE\_DATA\_TO\_TOKEN](../wiki/types#node_type_data_to_token)
-- [NODE\_TYPE\_EVENT\_TO\_DATA](../wiki/types#node_type_event_to_data)
-- [NODE\_TYPE\_FLOW\_IF](../wiki/types#node_type_flow_if)
-- [NODE\_TYPE\_FLOW\_OPERATION](../wiki/types#node_type_flow_operation)
-- [NODE\_TYPE\_FLOW\_SYNC](../wiki/types#node_type_flow_sync)
-- [NODE\_TYPE\_GROUP](../wiki/types#node_type_group)
-- [NODE\_TYPE\_MODULE](../wiki/types#node_type_module)
-- [NODE\_TYPE\_PLACE](../wiki/types#node_type_place)
-- [NODE\_TYPE\_START](../wiki/types#node_type_start)
-- [NODE\_TYPE\_TOKEN\_TO\_DATA](../wiki/types#node_type_token_to_data)
-- [NODE\_TYPE\_TRANSITION](../wiki/types#node_type_transition)
-- [NODE\_TYPE\_VAR](../wiki/types#node_type_var)
-- [NODE\_TYPE\_WAIT\_FOR](../wiki/types#node_type_wait_for)
-- [PE](../wiki/types#pe)
-- [PN](../wiki/types#pn)
-- [PORT\_ACTION\_FIRE](../wiki/types#port_action_fire)
-- [PORT\_ACTION\_FIRED](../wiki/types#port_action_fired)
-- [PORT\_ACTION\_LOCK](../wiki/types#port_action_lock)
-- [PORT\_ACTION\_RELEASE](../wiki/types#port_action_release)
-- [PORT\_AVOID\_TOKEN](../wiki/types#port_avoid_token)
-- [PORT\_CONSUME\_TOKEN](../wiki/types#port_consume_token)
-- [PORT\_DATA](../wiki/types#port_data)
-- [PORT\_EVENT](../wiki/types#port_event)
-- [PORT\_FLOW\_OP\_DONE](../wiki/types#port_flow_op_done)
-- [PORT\_FLOW\_OP\_ERROR](../wiki/types#port_flow_op_error)
-- [PORT\_FLOW\_OP\_EXECUTE](../wiki/types#port_flow_op_execute)
-- [PORT\_FUNCTION](../wiki/types#port_function)
-- [PORT\_PLACE](../wiki/types#port_place)
-- [PORT\_PRODUCE\_TOKEN](../wiki/types#port_produce_token)
-- [PORT\_REQUIRE\_TOKEN](../wiki/types#port_require_token)
-- [PORT\_SERVICE\_DONE](../wiki/types#port_service_done)
-- [PORT\_SERVICE\_ERROR](../wiki/types#port_service_error)
-- [PORT\_SERVICE\_RESULT](../wiki/types#port_service_result)
-- [TConstructorCallback](../wiki/types#tconstructorcallback)
-- [TGenerateWrapperCallback](../wiki/types#tgeneratewrappercallback)
-- [TGetPorts](../wiki/types#tgetports)
-- [TInstanceManagerPage](../wiki/types#tinstancemanagerpage)
-- [TInstanceManagerPageResult](../wiki/types#tinstancemanagerpageresult)
-- [TLibraries](../wiki/types#tlibraries)
-- [TRenderAngularComponentAtElement](../wiki/types#trenderangularcomponentatelement)
-- [TRenderConfigureServicePage](../wiki/types#trenderconfigureservicepage)
-- [TRenderFunction](../wiki/types#trenderfunction)
-- [TRenderFunctionResult](../wiki/types#trenderfunctionresult)
-- [TRenderInstancePage](../wiki/types#trenderinstancepage)
-- [TRendering](../wiki/types#trendering)
-- [TServiceGetPortsReturn](../wiki/types#tservicegetportsreturn)
-- [TSession](../wiki/types#tsession)
-- [TSettingsObject](../wiki/types#tsettingsobject)
-- [TSimpleSchema](../wiki/types#tsimpleschema)
-- [TValidAsssignmentChecker](../wiki/types#tvalidasssignmentchecker)
-- [TcreateLayoutOptions](../wiki/types#tcreatelayoutoptions)
-- [VALID\_ACTION\_PORTS](../wiki/types#valid_action_ports)
-- [VALID\_BASE\_PORTS](../wiki/types#valid_base_ports)
-- [VALID\_EDGES](../wiki/types#valid_edges)
-- [VALID\_FLOW\_PORTS](../wiki/types#valid_flow_ports)
-- [VALID\_NODES](../wiki/types#valid_nodes)
-- [VALID\_PETRINET\_PORTS](../wiki/types#valid_petrinet_ports)
-- [VALID\_PORTS](../wiki/types#valid_ports)
-- [VALID\_SERVICE\_PORTS](../wiki/types#valid_service_ports)
-- [ValidCallOptions](../wiki/types#validcalloptions)
-- [ValidDefaultSelectors](../wiki/types#validdefaultselectors)
-- [ValidPanels](../wiki/types#validpanels)
-- [ValidSelectorFunction](../wiki/types#validselectorfunction)
-- [callbacks](../wiki/types#callbacks)
-- [edges](../wiki/types#edges)
-- [editor](../wiki/types#editor)
-- [layout](../wiki/types#layout)
-- [nodes](../wiki/types#nodes)
-
-### Namespaces
+## Namespaces
 
 - [nope](../wiki/types.nope)
 - [ui](../wiki/types.ui)
 
-### Interfaces
+## Interfaces
 
 - [IJsonSchema](../wiki/types.IJsonSchema)
-
-### Type Aliases
-
-- [IJsonSchemaBaseTypes](../wiki/types#ijsonschemabasetypes)
-- [IJsonSchemaTypes](../wiki/types#ijsonschematypes)
-- [toConstructor](../wiki/types#toconstructor)
 
 ## References
 
@@ -1606,27 +1369,19 @@ Re-exports [nodes](../wiki/types.ui.editor.nodes)
 
 ### IJsonSchemaBaseTypes
 
-Ƭ **IJsonSchemaBaseTypes**: ``"string"`` \| ``"number"`` \| ``"integer"`` \| ``"object"`` \| ``"array"`` \| ``"boolean"`` \| ``"null"``
-
-#### Defined in
-
-[lib/types/IJSONSchema.ts:1](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/IJSONSchema.ts#L1)
+ **IJsonSchemaBaseTypes**: ``"string"`` \| ``"number"`` \| ``"integer"`` \| ``"object"`` \| ``"array"`` \| ``"boolean"`` \| ``"null"``
 
 ___
 
 ### IJsonSchemaTypes
 
-Ƭ **IJsonSchemaTypes**: [`IJsonSchemaBaseTypes`](../wiki/types#ijsonschemabasetypes) \| [`IJsonSchemaBaseTypes`](../wiki/types#ijsonschemabasetypes)[] \| { `$ref`: `string`  }
-
-#### Defined in
-
-[lib/types/IJSONSchema.ts:9](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/IJSONSchema.ts#L9)
+ **IJsonSchemaTypes**: [`IJsonSchemaBaseTypes`](../wiki/types#ijsonschemabasetypes) \| [`IJsonSchemaBaseTypes`](../wiki/types#ijsonschemabasetypes)[] \| { `$ref`: `string`  }
 
 ___
 
 ### toConstructor
 
-Ƭ **toConstructor**<`T`\>: (...`args`: `any`[]) => `T`
+ **toConstructor**<`T`\>: (...`args`: `any`[]) => `T`
 
 #### Type parameters
 
@@ -1636,7 +1391,7 @@ ___
 
 #### Type declaration
 
-• **new toConstructor**(`...args`): `T`
+**new toConstructor**(`...args`): `T`
 
 ##### Parameters
 
@@ -1647,7 +1402,3 @@ ___
 ##### Returns
 
 `T`
-
-#### Defined in
-
-[lib/types/index.ts:14](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/index.ts#L14)

@@ -2,8 +2,6 @@
 
 [helpers](../wiki/helpers).lazy
 
-## Table of contents
-
-### Classes
+## Classes
 
 - [LazyConstructor](../wiki/helpers.lazy.LazyConstructor)

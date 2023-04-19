@@ -35,38 +35,19 @@ ICommunicationInterface
 - [`EventCommunicationInterface`](../wiki/communication.layers.EventCommunicationInterface)
 - [`MQTTLayer`](../wiki/communication.layers.MQTTLayer)
 
-## Table of contents
-
-### Properties
-
-- [connected](../wiki/types.nope.ICommunicationInterface#connected)
-- [id](../wiki/types.nope.ICommunicationInterface#id)
-- [receivesOwnMessages](../wiki/types.nope.ICommunicationInterface#receivesownmessages)
-
-### Methods
-
-- [detailListeners](../wiki/types.nope.ICommunicationInterface#detaillisteners)
-- [dispose](../wiki/types.nope.ICommunicationInterface#dispose)
-- [emit](../wiki/types.nope.ICommunicationInterface#emit)
-- [on](../wiki/types.nope.ICommunicationInterface#on)
-
 ## Properties
 
 ### connected
 
-• `Readonly` **connected**: [`INopeObservable`](../wiki/observables.INopeObservable)<`boolean`, `boolean`, `boolean`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
+ `Readonly` **connected**: [`INopeObservable`](../wiki/observables.INopeObservable)<`boolean`, `boolean`, `boolean`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
 
 Flag, indication, whether the Layer is connected or not.
-
-#### Defined in
-
-[lib/types/nope/nopeCommunication.interface.ts:115](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCommunication.interface.ts#L115)
 
 ___
 
 ### id
 
-• `Readonly` **id**: `string`
+ `Readonly` **id**: `string`
 
 ID of the Layer.
 
@@ -78,15 +59,11 @@ M.Karkowski
 
 ICommunicationInterface
 
-#### Defined in
-
-[lib/types/nope/nopeCommunication.interface.ts:141](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCommunication.interface.ts#L141)
-
 ___
 
 ### receivesOwnMessages
 
-• `Readonly` **receivesOwnMessages**: `boolean`
+ `Readonly` **receivesOwnMessages**: `boolean`
 
 Used to show, whether the the layer receives its own messages
 
@@ -94,15 +71,11 @@ Used to show, whether the the layer receives its own messages
 
 ICommunicationInterface
 
-#### Defined in
-
-[lib/types/nope/nopeCommunication.interface.ts:122](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCommunication.interface.ts#L122)
-
 ## Methods
 
 ### detailListeners
 
-▸ `Optional` **detailListeners**(`type`, `listeners`): `any`
+`Optional` **detailListeners**(`type`, `listeners`): `any`
 
 Helper to detail the listeners of the "event", "rpc", "data" or "responses"
 
@@ -117,15 +90,11 @@ Helper to detail the listeners of the "event", "rpc", "data" or "responses"
 
 `any`
 
-#### Defined in
-
-[lib/types/nope/nopeCommunication.interface.ts:129](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCommunication.interface.ts#L129)
-
 ___
 
 ### dispose
 
-▸ **dispose**(): `Promise`<`void`\>
+**dispose**(): `Promise`<`void`\>
 
 Disconnect the Layer.
 
@@ -139,15 +108,11 @@ ICommunicationInterface
 
 {Promise<void>}
 
-#### Defined in
-
-[lib/types/nope/nopeCommunication.interface.ts:149](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCommunication.interface.ts#L149)
-
 ___
 
 ### emit
 
-▸ **emit**<`T`\>(`eventname`, `data`): `Promise`<`void`\>
+**emit**<`T`\>(`eventname`, `data`): `Promise`<`void`\>
 
 used to emit some data on the bride. It will distribute the event accors
 
@@ -178,15 +143,11 @@ ICommunicationInterface
 
 {Promise<void>}
 
-#### Defined in
-
-[lib/types/nope/nopeCommunication.interface.ts:107](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCommunication.interface.ts#L107)
-
 ___
 
 ### on
 
-▸ **on**<`T`\>(`eventname`, `cb`): `Promise`<`void`\>
+**on**<`T`\>(`eventname`, `cb`): `Promise`<`void`\>
 
 used to emit some data.
 
@@ -214,7 +175,3 @@ ICommunicationInterface
 #### Returns
 
 `Promise`<`void`\>
-
-#### Defined in
-
-[lib/types/nope/nopeCommunication.interface.ts:92](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeCommunication.interface.ts#L92)

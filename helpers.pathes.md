@@ -2,38 +2,19 @@
 
 [helpers](../wiki/helpers).pathes
 
-## Table of contents
-
-### Interfaces
+## Interfaces
 
 - [TPathCompareResult](../wiki/helpers.pathes.TPathCompareResult)
-
-### Type Aliases
-
-- [TcomparePatternAndPathFunc](../wiki/helpers.pathes#tcomparepatternandpathfunc)
-
-### Variables
-
-- [MULTI\_LEVEL\_WILDCARD](../wiki/helpers.pathes#multi_level_wildcard)
-- [SEPARATOR](../wiki/helpers.pathes#separator)
-- [SINGLE\_LEVEL\_WILDCARD](../wiki/helpers.pathes#single_level_wildcard)
-
-### Functions
-
-- [comparePatternAndPath](../wiki/helpers.pathes#comparepatternandpath)
-- [containsWildcards](../wiki/helpers.pathes#containswildcards)
-- [generateResult](../wiki/helpers.pathes#generateresult)
-- [patternIsValid](../wiki/helpers.pathes#patternisvalid)
 
 ## Type Aliases
 
 ### TcomparePatternAndPathFunc
 
-Ƭ **TcomparePatternAndPathFunc**: (`pattern`: `string`, `path`: `string`, `options?`: { `matchTopicsWithoutWildcards?`: `boolean`  }) => [`TPathCompareResult`](../wiki/helpers.pathes.TPathCompareResult)
+ **TcomparePatternAndPathFunc**: (`pattern`: `string`, `path`: `string`, `options?`: { `matchTopicsWithoutWildcards?`: `boolean`  }) => [`TPathCompareResult`](../wiki/helpers.pathes.TPathCompareResult)
 
 #### Type declaration
 
-▸ (`pattern`, `path`, `options?`): [`TPathCompareResult`](../wiki/helpers.pathes.TPathCompareResult)
+(`pattern`, `path`, `options?`): [`TPathCompareResult`](../wiki/helpers.pathes.TPathCompareResult)
 
 ##### Parameters
 
@@ -48,45 +29,29 @@
 
 [`TPathCompareResult`](../wiki/helpers.pathes.TPathCompareResult)
 
-#### Defined in
-
-[lib/helpers/pathMatchingMethods.ts:109](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/pathMatchingMethods.ts#L109)
-
 ## Variables
 
 ### MULTI\_LEVEL\_WILDCARD
 
-• `Const` **MULTI\_LEVEL\_WILDCARD**: ``"#"``
-
-#### Defined in
-
-[lib/helpers/pathMatchingMethods.ts:10](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/pathMatchingMethods.ts#L10)
+ `Const` **MULTI\_LEVEL\_WILDCARD**: ``"#"``
 
 ___
 
 ### SEPARATOR
 
-• `Const` **SEPARATOR**: ``"/"``
-
-#### Defined in
-
-[lib/helpers/pathMatchingMethods.ts:8](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/pathMatchingMethods.ts#L8)
+ `Const` **SEPARATOR**: ``"/"``
 
 ___
 
 ### SINGLE\_LEVEL\_WILDCARD
 
-• `Const` **SINGLE\_LEVEL\_WILDCARD**: ``"+"``
-
-#### Defined in
-
-[lib/helpers/pathMatchingMethods.ts:9](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/pathMatchingMethods.ts#L9)
+ `Const` **SINGLE\_LEVEL\_WILDCARD**: ``"+"``
 
 ## Functions
 
 ### comparePatternAndPath
 
-▸ **comparePatternAndPath**(`pathPattern`, `contentPath`, `options?`): [`TPathCompareResult`](../wiki/helpers.pathes.TPathCompareResult)
+**comparePatternAndPath**(`pathPattern`, `contentPath`, `options?`): [`TPathCompareResult`](../wiki/helpers.pathes.TPathCompareResult)
 
 Matches the given path, with the pattern and determines, if the path might affect
 the given pattern.
@@ -116,15 +81,11 @@ M.Karkowski
 
 [`TPathCompareResult`](../wiki/helpers.pathes.TPathCompareResult)
 
-#### Defined in
-
-[lib/helpers/pathMatchingMethods.ts:157](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/pathMatchingMethods.ts#L157)
-
 ___
 
 ### containsWildcards
 
-▸ **containsWildcards**(`str`): `boolean`
+**containsWildcards**(`str`): `boolean`
 
 Determines, whether the given string contains a single level card or not.
 
@@ -146,15 +107,11 @@ M.Karkowski
 
 {boolean}
 
-#### Defined in
-
-[lib/helpers/pathMatchingMethods.ts:369](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/pathMatchingMethods.ts#L369)
-
 ___
 
 ### generateResult
 
-▸ **generateResult**(`res?`): [`TPathCompareResult`](../wiki/helpers.pathes.TPathCompareResult)
+**generateResult**(`res?`): [`TPathCompareResult`](../wiki/helpers.pathes.TPathCompareResult)
 
 Helper to generate a Result.
 
@@ -176,15 +133,11 @@ M.Karkowski
 
 {TPathCompareResult}
 
-#### Defined in
-
-[lib/helpers/pathMatchingMethods.ts:125](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/pathMatchingMethods.ts#L125)
-
 ___
 
 ### patternIsValid
 
-▸ **patternIsValid**(`str`): `boolean`
+**patternIsValid**(`str`): `boolean`
 
 Function to test if a pattern is valid
 
@@ -205,7 +158,3 @@ M.Karkowski
 `boolean`
 
 {boolean}
-
-#### Defined in
-
-[lib/helpers/pathMatchingMethods.ts:384](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/pathMatchingMethods.ts#L384)

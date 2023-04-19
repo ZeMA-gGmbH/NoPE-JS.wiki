@@ -65,39 +65,11 @@ INopeRpcManager
 
 - [`NopeRpcManager`](../wiki/dispatcher.rpcManager.NopeRpcManager)
 
-## Table of contents
-
-### Properties
-
-- [methodInterface](../wiki/dispatcher.rpcManager.INopeRpcManager#methodinterface)
-- [methodInterfaceWithOptions](../wiki/dispatcher.rpcManager.INopeRpcManager#methodinterfacewithoptions)
-- [onCancelTask](../wiki/dispatcher.rpcManager.INopeRpcManager#oncanceltask)
-- [ready](../wiki/dispatcher.rpcManager.INopeRpcManager#ready)
-- [services](../wiki/dispatcher.rpcManager.INopeRpcManager#services)
-
-### Methods
-
-- [cancelRunningTasksOfDispatcher](../wiki/dispatcher.rpcManager.INopeRpcManager#cancelrunningtasksofdispatcher)
-- [cancelRunningTasksOfService](../wiki/dispatcher.rpcManager.INopeRpcManager#cancelrunningtasksofservice)
-- [cancelTask](../wiki/dispatcher.rpcManager.INopeRpcManager#canceltask)
-- [clearTasks](../wiki/dispatcher.rpcManager.INopeRpcManager#cleartasks)
-- [dispose](../wiki/dispatcher.rpcManager.INopeRpcManager#dispose)
-- [isProviding](../wiki/dispatcher.rpcManager.INopeRpcManager#isproviding)
-- [performCall](../wiki/dispatcher.rpcManager.INopeRpcManager#performcall)
-- [registerService](../wiki/dispatcher.rpcManager.INopeRpcManager#registerservice)
-- [removeDispatcher](../wiki/dispatcher.rpcManager.INopeRpcManager#removedispatcher)
-- [reset](../wiki/dispatcher.rpcManager.INopeRpcManager#reset)
-- [serviceExists](../wiki/dispatcher.rpcManager.INopeRpcManager#serviceexists)
-- [toDescription](../wiki/dispatcher.rpcManager.INopeRpcManager#todescription)
-- [unregisterAll](../wiki/dispatcher.rpcManager.INopeRpcManager#unregisterall)
-- [unregisterService](../wiki/dispatcher.rpcManager.INopeRpcManager#unregisterservice)
-- [updateDispatcher](../wiki/dispatcher.rpcManager.INopeRpcManager#updatedispatcher)
-
 ## Properties
 
 ### methodInterface
 
-• **methodInterface**: `Object`
+ **methodInterface**: `Object`
 
 A Proxy to the provided Methods (without the Options)
 
@@ -113,15 +85,11 @@ INopeRpcManager
 
 ▪ [index: `string`]: <T\>(...`args`: `any`) => [`INopePromise`](../wiki/promises.INopePromise)<`T`\>
 
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:145](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L145)
-
 ___
 
 ### methodInterfaceWithOptions
 
-• **methodInterfaceWithOptions**: `Object`
+ **methodInterfaceWithOptions**: `Object`
 
 A Proxy to the provided Methods (including the Options)
 
@@ -137,15 +105,11 @@ INopeRpcManager
 
 ▪ [index: `string`]: <T\>(`options`: [`ICallOptions`](../wiki/types.nope.ICallOptions), ...`args`: `any`) => [`INopePromise`](../wiki/promises.INopePromise)<`T`\>
 
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:135](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L135)
-
 ___
 
 ### onCancelTask
 
-• **onCancelTask**: [`INopeEventEmitter`](../wiki/eventEmitter.INopeEventEmitter)<[`ITaskCancelationMsg`](../wiki/types.nope#itaskcancelationmsg), [`ITaskCancelationMsg`](../wiki/types.nope#itaskcancelationmsg), [`ITaskCancelationMsg`](../wiki/types.nope#itaskcancelationmsg), [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
+ **onCancelTask**: [`INopeEventEmitter`](../wiki/eventEmitter.INopeEventEmitter)<[`ITaskCancelationMsg`](../wiki/types.nope#itaskcancelationmsg), [`ITaskCancelationMsg`](../wiki/types.nope#itaskcancelationmsg), [`ITaskCancelationMsg`](../wiki/types.nope#itaskcancelationmsg), [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
 
 Event, which is fired, if a task has been canceled.
 this is called after a the method.
@@ -158,15 +122,11 @@ M.Karkowski
 
 INopeRpcManager
 
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:155](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L155)
-
 ___
 
 ### ready
 
-• **ready**: [`INopeObservable`](../wiki/observables.INopeObservable)<`boolean`, `boolean`, `boolean`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
+ **ready**: [`INopeObservable`](../wiki/observables.INopeObservable)<`boolean`, `boolean`, `boolean`, [`IEventAdditionalData`](../wiki/eventEmitter.IEventAdditionalData)\>
 
 Flag, to show, that the System is ready
 
@@ -178,15 +138,11 @@ M.Karkowski
 
 INopeRpcManager
 
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:127](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L127)
-
 ___
 
 ### services
 
-• **services**: [`IMapBasedMergeData`](../wiki/types.nope.IMapBasedMergeData)<`string`, [`IAvailableServicesMsg`](../wiki/types.nope.IAvailableServicesMsg), `string`, `T`\>
+ **services**: [`IMapBasedMergeData`](../wiki/types.nope.IMapBasedMergeData)<`string`, [`IAvailableServicesMsg`](../wiki/types.nope.IAvailableServicesMsg), `string`, `T`\>
 
 Element showing the available services.
 
@@ -203,15 +159,11 @@ M.Karkowski
 
 INopeRpcManager
 
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:169](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L169)
-
 ## Methods
 
 ### cancelRunningTasksOfDispatcher
 
-▸ **cancelRunningTasksOfDispatcher**(`dispatcher`, `reason`): `void`
+**cancelRunningTasksOfDispatcher**(`dispatcher`, `reason`): `void`
 
 cancel all Tasks of the given dispatcher. If the Dispatcher isnt present,
 an error is raised
@@ -235,15 +187,11 @@ INopeRpcManager
 
 `void`
 
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:225](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L225)
-
 ___
 
 ### cancelRunningTasksOfService
 
-▸ **cancelRunningTasksOfService**(`serviceName`, `reason`): `void`
+**cancelRunningTasksOfService**(`serviceName`, `reason`): `void`
 
 **`Author`**
 
@@ -264,15 +212,11 @@ INopeRpcManager
 
 `void`
 
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:214](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L214)
-
 ___
 
 ### cancelTask
 
-▸ **cancelTask**(`taskId`, `reason`, `quiet?`): `Promise`<`boolean`\>
+**cancelTask**(`taskId`, `reason`, `quiet?`): `Promise`<`boolean`\>
 
 Function to cancel the given Task
 
@@ -296,15 +240,11 @@ INopeRpcManager
 
 `Promise`<`boolean`\>
 
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:204](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L204)
-
 ___
 
 ### clearTasks
 
-▸ **clearTasks**(): `void`
+**clearTasks**(): `void`
 
 Clear all Tasks.
 
@@ -320,15 +260,11 @@ INopeRpcManager
 
 `void`
 
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:313](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L313)
-
 ___
 
 ### dispose
 
-▸ **dispose**(): `Promise`<`void`\>
+**dispose**(): `Promise`<`void`\>
 
 Disposes the StatusManager and thereby,
 
@@ -344,15 +280,11 @@ INopeRpcManager
 
 `Promise`<`void`\>
 
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:339](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L339)
-
 ___
 
 ### isProviding
 
-▸ **isProviding**(`id`): `boolean`
+**isProviding**(`id`): `boolean`
 
 Simple checker, to test, if this rpc-mananger is providing a service with the given id.
 
@@ -368,15 +300,11 @@ Simple checker, to test, if this rpc-mananger is providing a service with the gi
 
 The result
 
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:243](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L243)
-
 ___
 
 ### performCall
 
-▸ **performCall**<`T`\>(`serviceName`, `params`, `options?`): [`INopePromise`](../wiki/promises.INopePromise)<`T`, `any`\>
+**performCall**<`T`\>(`serviceName`, `params`, `options?`): [`INopePromise`](../wiki/promises.INopePromise)<`T`, `any`\>
 
 `performCall` execute a service. All relevant communications are mapped by the `rpcManager`. The user does not know which runtime provides the service.
    - The execution leads to a so called `task` which can be aborted by `cancelTask`. This leads to an exception at the calling unit.
@@ -416,15 +344,11 @@ INopeRpcManager
 
 {INopePromise<T>}
 
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:301](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L301)
-
 ___
 
 ### registerService
 
-▸ **registerService**<`T`\>(`func`, `options`): (...`args`: `any`[]) => `Promise`<`T`\>
+**registerService**<`T`\>(`func`, `options`): (...`args`: `any`[]) => `Promise`<`T`\>
 
 Registers a function
 
@@ -455,7 +379,7 @@ INopeRpcManager
 
 {(...args) => Promise<T>}
 
-▸ (`...args`): `Promise`<`T`\>
+(`...args`): `Promise`<`T`\>
 
 Registers a function
 
@@ -479,15 +403,11 @@ INopeRpcManager
 
 {(...args) => Promise<T>}
 
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:262](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L262)
-
 ___
 
 ### removeDispatcher
 
-▸ **removeDispatcher**(`dispatcher`): `void`
+**removeDispatcher**(`dispatcher`): `void`
 
 Function, that must be called if a dispatcher is is gone. This might be the
 case on slow connections or an a triggered disconnect.
@@ -510,15 +430,11 @@ INopeRpcManager
 
 `void`
 
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:184](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L184)
-
 ___
 
 ### reset
 
-▸ **reset**(): `void`
+**reset**(): `void`
 
 Resets the RPC Manager. This clears all running tasks and unregisters all callbacks
 
@@ -534,15 +450,11 @@ INopeRpcManager
 
 `void`
 
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:329](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L329)
-
 ___
 
 ### serviceExists
 
-▸ **serviceExists**(`id`): `boolean`
+**serviceExists**(`id`): `boolean`
 
 Simple helper to find the existing Services
 
@@ -566,15 +478,11 @@ INopeRpcManager
 
 The result
 
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:235](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L235)
-
 ___
 
 ### toDescription
 
-▸ **toDescription**(): `Object`
+**toDescription**(): `Object`
 
 Description of a RPC-Manager
 
@@ -591,15 +499,11 @@ Description of a RPC-Manager
 | `task.executing` | `string`[] |
 | `task.requested` | { `id`: `string` ; `service`: `string` ; `target`: `string` ; `timeout`: `any`  }[] |
 
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:344](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L344)
-
 ___
 
 ### unregisterAll
 
-▸ **unregisterAll**(): `void`
+**unregisterAll**(): `void`
 
 Unregisters all registered Callbacks
 
@@ -615,15 +519,11 @@ INopeRpcManager
 
 `void`
 
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:321](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L321)
-
 ___
 
 ### unregisterService
 
-▸ **unregisterService**(`func`): `Promise`<`boolean`\>
+**unregisterService**(`func`): `Promise`<`boolean`\>
 
 Helper to unregister an callback.
 
@@ -647,15 +547,11 @@ INopeRpcManager
 
 Success of the Operation
 
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:277](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L277)
-
 ___
 
 ### updateDispatcher
 
-▸ **updateDispatcher**(`dispatcher`): `void`
+**updateDispatcher**(`dispatcher`): `void`
 
 Function, that must be called, to update the available dispatchers.
 
@@ -676,7 +572,3 @@ INopeRpcManager
 #### Returns
 
 `void`
-
-#### Defined in
-
-[lib/types/nope/nopeRpcManager.interface.ts:193](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeRpcManager.interface.ts#L193)

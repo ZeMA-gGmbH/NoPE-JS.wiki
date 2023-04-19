@@ -1,11 +1,9 @@
 # Namespace: promises
 
-## Table of contents
-
-### Classes
+## Classes
 
 - [NopePromise](../wiki/promises.NopePromise)
 
-### Interfaces
+## Interfaces
 
 - [INopePromise](../wiki/promises.INopePromise)

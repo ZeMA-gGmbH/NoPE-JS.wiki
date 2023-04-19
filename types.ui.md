@@ -10,155 +10,17 @@ Martin Karkowski
 
 m.karkowski@zema.de
 
-## Table of contents
-
-### References
-
-- [EDGE\_TYPE\_INFO\_CONSUME\_DATA](../wiki/types.ui#edge_type_info_consume_data)
-- [EDGE\_TYPE\_INFO\_CONSUME\_EVENT](../wiki/types.ui#edge_type_info_consume_event)
-- [EDGE\_TYPE\_INFO\_CONSUME\_PATH](../wiki/types.ui#edge_type_info_consume_path)
-- [EDGE\_TYPE\_INFO\_IS\_SUB\_INFO](../wiki/types.ui#edge_type_info_is_sub_info)
-- [EDGE\_TYPE\_LOGIC\_AVOIDS](../wiki/types.ui#edge_type_logic_avoids)
-- [EDGE\_TYPE\_LOGIC\_CONSUME\_TOKEN](../wiki/types.ui#edge_type_logic_consume_token)
-- [EDGE\_TYPE\_LOGIC\_PRODUCE\_TOKEN](../wiki/types.ui#edge_type_logic_produce_token)
-- [EDGE\_TYPE\_LOGIC\_RELEASES](../wiki/types.ui#edge_type_logic_releases)
-- [EDGE\_TYPE\_LOGIC\_REMOVE\_RELEASES](../wiki/types.ui#edge_type_logic_remove_releases)
-- [EDGE\_TYPE\_LOGIC\_REQUIRES](../wiki/types.ui#edge_type_logic_requires)
-- [EDGE\_TYPE\_LOGIC\_TRIGGERS](../wiki/types.ui#edge_type_logic_triggers)
-- [EDGE\_TYPE\_PLANNER\_AVOIDS](../wiki/types.ui#edge_type_planner_avoids)
-- [EDGE\_TYPE\_PLANNER\_LEADS\_TO](../wiki/types.ui#edge_type_planner_leads_to)
-- [EDGE\_TYPE\_PLANNER\_RELEASES](../wiki/types.ui#edge_type_planner_releases)
-- [EDGE\_TYPE\_PLANNER\_REQUIRES](../wiki/types.ui#edge_type_planner_requires)
-- [IAdaptDataCallback](../wiki/types.ui#iadaptdatacallback)
-- [IAdditionalSelectionContextMenuEntry](../wiki/types.ui#iadditionalselectioncontextmenuentry)
-- [IBaseEdge](../wiki/types.ui#ibaseedge)
-- [IBaseElement](../wiki/types.ui#ibaseelement)
-- [IBaseNode](../wiki/types.ui#ibasenode)
-- [IBasicLayoutComponent](../wiki/types.ui#ibasiclayoutcomponent)
-- [IBreak](../wiki/types.ui#ibreak)
-- [IButton](../wiki/types.ui#ibutton)
-- [ICallback](../wiki/types.ui#icallback)
-- [ICheckbox](../wiki/types.ui#icheckbox)
-- [IColor](../wiki/types.ui#icolor)
-- [ICustomDropDown](../wiki/types.ui#icustomdropdown)
-- [ICustomHTML](../wiki/types.ui#icustomhtml)
-- [ICustomRender](../wiki/types.ui#icustomrender)
-- [IHotKeyAction](../wiki/types.ui#ihotkeyaction)
-- [ILayout](../wiki/types.ui#ilayout)
-- [ILayoutOptions](../wiki/types.ui#ilayoutoptions)
-- [IMenu](../wiki/types.ui#imenu)
-- [IMenuCheckbox](../wiki/types.ui#imenucheckbox)
-- [IMenubar](../wiki/types.ui#imenubar)
-- [IMinProvidedDataSet](../wiki/types.ui#iminprovideddataset)
-- [IPanel](../wiki/types.ui#ipanel)
-- [IPanelControl](../wiki/types.ui#ipanelcontrol)
-- [IPanelInstance](../wiki/types.ui#ipanelinstance)
-- [IPanelOptions](../wiki/types.ui#ipaneloptions)
-- [IPanels](../wiki/types.ui#ipanels)
-- [IPort](../wiki/types.ui#iport)
-- [IPossiblePanels](../wiki/types.ui#ipossiblepanels)
-- [IRadioButton](../wiki/types.ui#iradiobutton)
-- [IRadioMenuItemDescription](../wiki/types.ui#iradiomenuitemdescription)
-- [IRenderHTML](../wiki/types.ui#irenderhtml)
-- [IRenderMarkdown](../wiki/types.ui#irendermarkdown)
-- [IRenderW2UIElement](../wiki/types.ui#irenderw2uielement)
-- [ISelectionConfig](../wiki/types.ui#iselectionconfig)
-- [ISelectionContextMenuEntry](../wiki/types.ui#iselectioncontextmenuentry)
-- [ISelectionElement](../wiki/types.ui#iselectionelement)
-- [ISelectionGroup](../wiki/types.ui#iselectiongroup)
-- [ISelectionTemplate](../wiki/types.ui#iselectiontemplate)
-- [IServiceEditPage](../wiki/types.ui#iserviceeditpage)
-- [ISpacer](../wiki/types.ui#ispacer)
-- [ITab](../wiki/types.ui#itab)
-- [ITabProps](../wiki/types.ui#itabprops)
-- [ITextColor](../wiki/types.ui#itextcolor)
-- [IToolbar](../wiki/types.ui#itoolbar)
-- [IToolbarConfig](../wiki/types.ui#itoolbarconfig)
-- [IToolbarElements](../wiki/types.ui#itoolbarelements)
-- [IW2UISelection](../wiki/types.ui#iw2uiselection)
-- [NODE\_TYPE\_BOOL\_AND](../wiki/types.ui#node_type_bool_and)
-- [NODE\_TYPE\_BOOL\_NOT](../wiki/types.ui#node_type_bool_not)
-- [NODE\_TYPE\_BOOL\_OR](../wiki/types.ui#node_type_bool_or)
-- [NODE\_TYPE\_BOOL\_XOR](../wiki/types.ui#node_type_bool_xor)
-- [NODE\_TYPE\_CONSTANT](../wiki/types.ui#node_type_constant)
-- [NODE\_TYPE\_DATA\_IF](../wiki/types.ui#node_type_data_if)
-- [NODE\_TYPE\_DATA\_TO\_ON\_CHANGE](../wiki/types.ui#node_type_data_to_on_change)
-- [NODE\_TYPE\_DATA\_TO\_ON\_TRUE](../wiki/types.ui#node_type_data_to_on_true)
-- [NODE\_TYPE\_DATA\_TO\_TOKEN](../wiki/types.ui#node_type_data_to_token)
-- [NODE\_TYPE\_EVENT\_TO\_DATA](../wiki/types.ui#node_type_event_to_data)
-- [NODE\_TYPE\_FLOW\_IF](../wiki/types.ui#node_type_flow_if)
-- [NODE\_TYPE\_FLOW\_OPERATION](../wiki/types.ui#node_type_flow_operation)
-- [NODE\_TYPE\_FLOW\_SYNC](../wiki/types.ui#node_type_flow_sync)
-- [NODE\_TYPE\_GROUP](../wiki/types.ui#node_type_group)
-- [NODE\_TYPE\_MODULE](../wiki/types.ui#node_type_module)
-- [NODE\_TYPE\_PLACE](../wiki/types.ui#node_type_place)
-- [NODE\_TYPE\_START](../wiki/types.ui#node_type_start)
-- [NODE\_TYPE\_TOKEN\_TO\_DATA](../wiki/types.ui#node_type_token_to_data)
-- [NODE\_TYPE\_TRANSITION](../wiki/types.ui#node_type_transition)
-- [NODE\_TYPE\_VAR](../wiki/types.ui#node_type_var)
-- [NODE\_TYPE\_WAIT\_FOR](../wiki/types.ui#node_type_wait_for)
-- [PE](../wiki/types.ui#pe)
-- [PN](../wiki/types.ui#pn)
-- [PORT\_ACTION\_FIRE](../wiki/types.ui#port_action_fire)
-- [PORT\_ACTION\_FIRED](../wiki/types.ui#port_action_fired)
-- [PORT\_ACTION\_LOCK](../wiki/types.ui#port_action_lock)
-- [PORT\_ACTION\_RELEASE](../wiki/types.ui#port_action_release)
-- [PORT\_AVOID\_TOKEN](../wiki/types.ui#port_avoid_token)
-- [PORT\_CONSUME\_TOKEN](../wiki/types.ui#port_consume_token)
-- [PORT\_DATA](../wiki/types.ui#port_data)
-- [PORT\_EVENT](../wiki/types.ui#port_event)
-- [PORT\_FLOW\_OP\_DONE](../wiki/types.ui#port_flow_op_done)
-- [PORT\_FLOW\_OP\_ERROR](../wiki/types.ui#port_flow_op_error)
-- [PORT\_FLOW\_OP\_EXECUTE](../wiki/types.ui#port_flow_op_execute)
-- [PORT\_FUNCTION](../wiki/types.ui#port_function)
-- [PORT\_PLACE](../wiki/types.ui#port_place)
-- [PORT\_PRODUCE\_TOKEN](../wiki/types.ui#port_produce_token)
-- [PORT\_REQUIRE\_TOKEN](../wiki/types.ui#port_require_token)
-- [PORT\_SERVICE\_DONE](../wiki/types.ui#port_service_done)
-- [PORT\_SERVICE\_ERROR](../wiki/types.ui#port_service_error)
-- [PORT\_SERVICE\_RESULT](../wiki/types.ui#port_service_result)
-- [TGetPorts](../wiki/types.ui#tgetports)
-- [TRenderAngularComponentAtElement](../wiki/types.ui#trenderangularcomponentatelement)
-- [TRenderFunction](../wiki/types.ui#trenderfunction)
-- [TRenderFunctionResult](../wiki/types.ui#trenderfunctionresult)
-- [TRendering](../wiki/types.ui#trendering)
-- [TServiceGetPortsReturn](../wiki/types.ui#tservicegetportsreturn)
-- [VALID\_ACTION\_PORTS](../wiki/types.ui#valid_action_ports)
-- [VALID\_BASE\_PORTS](../wiki/types.ui#valid_base_ports)
-- [VALID\_EDGES](../wiki/types.ui#valid_edges)
-- [VALID\_FLOW\_PORTS](../wiki/types.ui#valid_flow_ports)
-- [VALID\_NODES](../wiki/types.ui#valid_nodes)
-- [VALID\_PETRINET\_PORTS](../wiki/types.ui#valid_petrinet_ports)
-- [VALID\_PORTS](../wiki/types.ui#valid_ports)
-- [VALID\_SERVICE\_PORTS](../wiki/types.ui#valid_service_ports)
-- [ValidPanels](../wiki/types.ui#validpanels)
-- [callbacks](../wiki/types.ui#callbacks)
-- [edges](../wiki/types.ui#edges)
-- [nodes](../wiki/types.ui#nodes)
-
-### Namespaces
+## Namespaces
 
 - [editor](../wiki/types.ui.editor)
 - [layout](../wiki/types.ui.layout)
 
-### Interfaces
+## Interfaces
 
 - [IDynamicUiRenderData](../wiki/types.ui.IDynamicUiRenderData)
 - [IRenderData](../wiki/types.ui.IRenderData)
 - [IUiDefinition](../wiki/types.ui.IUiDefinition)
 - [TInstanceManagerPageResult](../wiki/types.ui.TInstanceManagerPageResult)
-
-### Type Aliases
-
-- [IUiTheme](../wiki/types.ui#iuitheme)
-- [TInstanceManagerPage](../wiki/types.ui#tinstancemanagerpage)
-- [TLibraries](../wiki/types.ui#tlibraries)
-- [TRenderConfigureServicePage](../wiki/types.ui#trenderconfigureservicepage)
-- [TRenderInstancePage](../wiki/types.ui#trenderinstancepage)
-- [TSession](../wiki/types.ui#tsession)
-- [TSettingsObject](../wiki/types.ui#tsettingsobject)
-- [TSimpleSchema](../wiki/types.ui#tsimpleschema)
-- [TcreateLayoutOptions](../wiki/types.ui#tcreatelayoutoptions)
 
 ## References
 
@@ -890,7 +752,7 @@ Re-exports [nodes](../wiki/types.ui.editor.nodes)
 
 ### IUiTheme
 
-Ƭ **IUiTheme**: `Object`
+ **IUiTheme**: `Object`
 
 #### Type declaration
 
@@ -911,15 +773,11 @@ Re-exports [nodes](../wiki/types.ui.editor.nodes)
 | `font.size` | `number` |
 | `font.type` | `string` |
 
-#### Defined in
-
-[lib/types/ui/helpers.interface.ts:208](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/helpers.interface.ts#L208)
-
 ___
 
 ### TInstanceManagerPage
 
-Ƭ **TInstanceManagerPage**<`T`, `Extension`\>: (`div`: `HTMLDivElement`, `options`: [`IDynamicUiRenderData`](../wiki/types.ui.IDynamicUiRenderData) & { `createInstance`: (`description`: `Partial`<[`IInstanceCreationMsg`](../wiki/types.nope.IInstanceCreationMsg)\>, `options?`: { `assignmentValid?`: [`TValidAsssignmentChecker`](../wiki/types.nope#tvalidasssignmentchecker) ; `selector?`: [`ValidSelectorFunction`](../wiki/dispatcher.rpcManager#validselectorfunction)  }) => `Promise`<`T` & [`IGenericNopeModule`](../wiki/modules.IGenericNopeModule)\> ; `ctorName`: `string` ; `instances`: [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription)[]  } & `Extension`) => `Promise`<[`TInstanceManagerPageResult`](../wiki/types.ui.TInstanceManagerPageResult)\>
+ **TInstanceManagerPage**<`T`, `Extension`\>: (`div`: `HTMLDivElement`, `options`: [`IDynamicUiRenderData`](../wiki/types.ui.IDynamicUiRenderData) & { `createInstance`: (`description`: `Partial`<[`IInstanceCreationMsg`](../wiki/types.nope.IInstanceCreationMsg)\>, `options?`: { `assignmentValid?`: [`TValidAsssignmentChecker`](../wiki/types.nope#tvalidasssignmentchecker) ; `selector?`: [`ValidSelectorFunction`](../wiki/dispatcher.rpcManager#validselectorfunction)  }) => `Promise`<`T` & [`IGenericNopeModule`](../wiki/modules.IGenericNopeModule)\> ; `ctorName`: `string` ; `instances`: [`INopeModuleDescription`](../wiki/modules.INopeModuleDescription)[]  } & `Extension`) => `Promise`<[`TInstanceManagerPageResult`](../wiki/types.ui.TInstanceManagerPageResult)\>
 
 #### Type parameters
 
@@ -930,7 +788,7 @@ ___
 
 #### Type declaration
 
-▸ (`div`, `options`): `Promise`<[`TInstanceManagerPageResult`](../wiki/types.ui.TInstanceManagerPageResult)\>
+(`div`, `options`): `Promise`<[`TInstanceManagerPageResult`](../wiki/types.ui.TInstanceManagerPageResult)\>
 
 UI to define an instance.
 
@@ -945,15 +803,11 @@ UI to define an instance.
 
 `Promise`<[`TInstanceManagerPageResult`](../wiki/types.ui.TInstanceManagerPageResult)\>
 
-#### Defined in
-
-[lib/types/ui/render.callbacks.ts:32](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/render.callbacks.ts#L32)
-
 ___
 
 ### TLibraries
 
-Ƭ **TLibraries**: `Object`
+ **TLibraries**: `Object`
 
 Type containing the external libraries.
 
@@ -977,15 +831,11 @@ Type containing the external libraries.
 | `w2uiHelpers.w2prompt` | (...`args`: `any`) => `any` | - |
 | `w2uiHelpers.w2utils` | `any` | - |
 
-#### Defined in
-
-[lib/types/ui/helpers.interface.ts:55](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/helpers.interface.ts#L55)
-
 ___
 
 ### TRenderConfigureServicePage
 
-Ƭ **TRenderConfigureServicePage**<`T`, `Extension`\>: (`div`: `HTMLDivElement`, `options`: [`IRenderData`](../wiki/types.ui.IRenderData) & { `input`: `T`  } & `Extension`) => `Promise`<[`IServiceEditPage`](../wiki/types.ui.editor.IServiceEditPage)\>
+ **TRenderConfigureServicePage**<`T`, `Extension`\>: (`div`: `HTMLDivElement`, `options`: [`IRenderData`](../wiki/types.ui.IRenderData) & { `input`: `T`  } & `Extension`) => `Promise`<[`IServiceEditPage`](../wiki/types.ui.editor.IServiceEditPage)\>
 
 #### Type parameters
 
@@ -996,7 +846,7 @@ ___
 
 #### Type declaration
 
-▸ (`div`, `options`): `Promise`<[`IServiceEditPage`](../wiki/types.ui.editor.IServiceEditPage)\>
+(`div`, `options`): `Promise`<[`IServiceEditPage`](../wiki/types.ui.editor.IServiceEditPage)\>
 
 Helper to configurate a service
 
@@ -1011,15 +861,11 @@ Helper to configurate a service
 
 `Promise`<[`IServiceEditPage`](../wiki/types.ui.editor.IServiceEditPage)\>
 
-#### Defined in
-
-[lib/types/ui/editor/render.callbacks.ts:11](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/editor/render.callbacks.ts#L11)
-
 ___
 
 ### TRenderInstancePage
 
-Ƭ **TRenderInstancePage**<`T`, `Extension`\>: (`div`: `HTMLDivElement`, `options`: [`IDynamicUiRenderData`](../wiki/types.ui.IDynamicUiRenderData) & { `input`: `T` & [`IGenericNopeModule`](../wiki/modules.IGenericNopeModule)  } & `Extension`) => `Promise`<[`TRenderFunctionResult`](../wiki/types.ui.layout#trenderfunctionresult)\>
+ **TRenderInstancePage**<`T`, `Extension`\>: (`div`: `HTMLDivElement`, `options`: [`IDynamicUiRenderData`](../wiki/types.ui.IDynamicUiRenderData) & { `input`: `T` & [`IGenericNopeModule`](../wiki/modules.IGenericNopeModule)  } & `Extension`) => `Promise`<[`TRenderFunctionResult`](../wiki/types.ui.layout#trenderfunctionresult)\>
 
 #### Type parameters
 
@@ -1030,7 +876,7 @@ ___
 
 #### Type declaration
 
-▸ (`div`, `options`): `Promise`<[`TRenderFunctionResult`](../wiki/types.ui.layout#trenderfunctionresult)\>
+(`div`, `options`): `Promise`<[`TRenderFunctionResult`](../wiki/types.ui.layout#trenderfunctionresult)\>
 
 Helper used, to render the instance details
 
@@ -1045,15 +891,11 @@ Helper used, to render the instance details
 
 `Promise`<[`TRenderFunctionResult`](../wiki/types.ui.layout#trenderfunctionresult)\>
 
-#### Defined in
-
-[lib/types/ui/render.callbacks.ts:18](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/render.callbacks.ts#L18)
-
 ___
 
 ### TSession
 
-Ƭ **TSession**: `Object`
+ **TSession**: `Object`
 
 Descripting a session, which the ui has established.
 
@@ -1069,29 +911,21 @@ Descripting a session, which the ui has established.
 | `required` | `boolean` |
 | `uri` | `string` |
 
-#### Defined in
-
-[lib/types/ui/helpers.interface.ts:29](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/helpers.interface.ts#L29)
-
 ___
 
 ### TSettingsObject
 
-Ƭ **TSettingsObject**: `Object`
+ **TSettingsObject**: `Object`
 
 #### Index signature
 
 ▪ [index: `string`]: `string` \| `number` \| `boolean`
 
-#### Defined in
-
-[lib/types/ui/helpers.interface.ts:26](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/helpers.interface.ts#L26)
-
 ___
 
 ### TSimpleSchema
 
-Ƭ **TSimpleSchema**: `Object`
+ **TSimpleSchema**: `Object`
 
 A Schema to receive an object from the url (use the query pattern)
 
@@ -1099,15 +933,11 @@ A Schema to receive an object from the url (use the query pattern)
 
 ▪ [index: `string`]: ``"number"`` \| ``"integer"`` \| ``"string"`` \| ``"boolean"`` \| { `parse`: (`data`: `string`) => `any` ; `validate`: (`data`: `string`) => `boolean`  }
 
-#### Defined in
-
-[lib/types/ui/helpers.interface.ts:40](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/helpers.interface.ts#L40)
-
 ___
 
 ### TcreateLayoutOptions
 
-Ƭ **TcreateLayoutOptions**: `Object`
+ **TcreateLayoutOptions**: `Object`
 
 #### Type declaration
 
@@ -1119,7 +949,3 @@ ___
 | `id` | `string` | Id of the Layout |
 | `onResizeCallback?` | (`event`: `any`, `panels?`: [`IPossiblePanels`](../wiki/types.ui.layout#ipossiblepanels)) => `void` | Function which is called during resizing. Receives the `event` and the `panels` (containg all panels of the layout) |
 | `width?` | `string` \| `number` | The width, that should be set e.g. `100%` or `100px` |
-
-#### Defined in
-
-[lib/types/ui/helpers.interface.ts:128](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/helpers.interface.ts#L128)

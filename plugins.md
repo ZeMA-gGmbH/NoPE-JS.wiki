@@ -1,22 +1,10 @@
 # Namespace: plugins
 
-## Table of contents
-
-### Variables
-
-- [availablePlugins](../wiki/plugins#availableplugins)
-
-### Functions
-
-- [allPlugins](../wiki/plugins#allplugins)
-- [installPlugins](../wiki/plugins#installplugins)
-- [plugin](../wiki/plugins#plugin)
-
 ## Variables
 
 ### availablePlugins
 
-• `Const` **availablePlugins**: `Object`
+ `Const` **availablePlugins**: `Object`
 
 #### Type declaration
 
@@ -26,15 +14,11 @@
 | `hello` | `Plugin` |
 | `rpcWithCallbacks` | `Plugin` |
 
-#### Defined in
-
-[lib/plugins/index.ts:8](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/plugins/index.ts#L8)
-
 ## Functions
 
 ### allPlugins
 
-▸ **allPlugins**(): `string`[]
+**allPlugins**(): `string`[]
 
 Helper to list all Plugins
 
@@ -44,15 +28,11 @@ Helper to list all Plugins
 
 List of recognized Plugins
 
-#### Defined in
-
-[lib/plugins/plugin.ts:370](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/plugins/plugin.ts#L370)
-
 ___
 
 ### installPlugins
 
-▸ **installPlugins**(`lib`, `plugins`, `log?`): `void`
+**installPlugins**(`lib`, `plugins`, `log?`): `void`
 
 Helper function to install Plugins.
 
@@ -68,15 +48,11 @@ Helper function to install Plugins.
 
 `void`
 
-#### Defined in
-
-[lib/plugins/plugin.ts:292](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/plugins/plugin.ts#L292)
-
 ___
 
 ### plugin
 
-▸ **plugin**(`base`, `extend`, `name?`): `Plugin`
+**plugin**(`base`, `extend`, `name?`): `Plugin`
 
 #### Parameters
 
@@ -89,7 +65,3 @@ ___
 #### Returns
 
 `Plugin`
-
-#### Defined in
-
-[lib/plugins/plugin.ts:230](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/plugins/plugin.ts#L230)

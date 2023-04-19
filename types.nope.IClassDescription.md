@@ -2,31 +2,19 @@
 
 [types](../wiki/types).[nope](../wiki/types.nope).IClassDescription
 
-## Table of contents
-
-### Properties
-
-- [description](../wiki/types.nope.IClassDescription#description)
-- [settings](../wiki/types.nope.IClassDescription#settings)
-- [ui](../wiki/types.nope.IClassDescription#ui)
-
 ## Properties
 
 ### description
 
-• **description**: [`IClassDescriptor`](../wiki/types.nope.IClassDescriptor)<[`INopeModule`](../wiki/modules.INopeModule)\>
+ **description**: [`IClassDescriptor`](../wiki/types.nope.IClassDescriptor)<[`INopeModule`](../wiki/modules.INopeModule)\>
 
 Descriptor of the class
-
-#### Defined in
-
-[lib/types/nope/nopePackage.interface.ts:65](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopePackage.interface.ts#L65)
 
 ___
 
 ### settings
 
-• **settings**: `Object`
+ **settings**: `Object`
 
 Settings used for the creator.
 
@@ -37,15 +25,11 @@ Settings used for the creator.
 | `allowInstanceGeneration?` | `boolean` | You can prevent creating instances. Defaults to `true` |
 | `maxAmountOfInstance?` | `number` | Max amount, of instances, that are allowed to be created by the local dispatcher. (This is only used for hosting.) |
 
-#### Defined in
-
-[lib/types/nope/nopePackage.interface.ts:69](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopePackage.interface.ts#L69)
-
 ___
 
 ### ui
 
-• `Optional` **ui**: `Object`
+ `Optional` **ui**: `Object`
 
 UI Related Methods.
 
@@ -59,7 +43,3 @@ UI Related Methods.
 | `creatorSchema.order` | (`item`: { `[index: string]`: `any`;  }) => `any`[] | Function used sort the inputs given by the schema. |
 | `creatorSchema.schema` | [`IJsonSchema`](../wiki/types.IJsonSchema) | Schema for the init method. |
 | `icon?` | `string` | Helper to get the Icon, it must be available under 'assets/icons/{icon}.png'. Just enter the **name** |
-
-#### Defined in
-
-[lib/types/nope/nopePackage.interface.ts:85](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopePackage.interface.ts#L85)

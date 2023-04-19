@@ -12,17 +12,11 @@ m.karkowski@zema.de
 
 Module, which provides an id-generator, see [generateId](../wiki/helpers.ids#generateid)
 
-## Table of contents
-
-### Functions
-
-- [generateId](../wiki/helpers.ids#generateid)
-
 ## Functions
 
 ### generateId
 
-▸ **generateId**(`options?`): `string`
+**generateId**(`options?`): `string`
 
 Generates an ID.
 
@@ -59,7 +53,3 @@ M.Karkowski
 #### Returns
 
 `string`
-
-#### Defined in
-
-[lib/helpers/idMethods.ts:35](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/idMethods.ts#L35)

@@ -10,93 +10,15 @@ Martin Karkowski
 
 m.karkowski@zema.de
 
-## Table of contents
-
-### References
-
-- [EDGE\_TYPE\_INFO\_CONSUME\_DATA](../wiki/types.ui.editor#edge_type_info_consume_data)
-- [EDGE\_TYPE\_INFO\_CONSUME\_EVENT](../wiki/types.ui.editor#edge_type_info_consume_event)
-- [EDGE\_TYPE\_INFO\_CONSUME\_PATH](../wiki/types.ui.editor#edge_type_info_consume_path)
-- [EDGE\_TYPE\_INFO\_IS\_SUB\_INFO](../wiki/types.ui.editor#edge_type_info_is_sub_info)
-- [EDGE\_TYPE\_LOGIC\_AVOIDS](../wiki/types.ui.editor#edge_type_logic_avoids)
-- [EDGE\_TYPE\_LOGIC\_CONSUME\_TOKEN](../wiki/types.ui.editor#edge_type_logic_consume_token)
-- [EDGE\_TYPE\_LOGIC\_PRODUCE\_TOKEN](../wiki/types.ui.editor#edge_type_logic_produce_token)
-- [EDGE\_TYPE\_LOGIC\_RELEASES](../wiki/types.ui.editor#edge_type_logic_releases)
-- [EDGE\_TYPE\_LOGIC\_REMOVE\_RELEASES](../wiki/types.ui.editor#edge_type_logic_remove_releases)
-- [EDGE\_TYPE\_LOGIC\_REQUIRES](../wiki/types.ui.editor#edge_type_logic_requires)
-- [EDGE\_TYPE\_LOGIC\_TRIGGERS](../wiki/types.ui.editor#edge_type_logic_triggers)
-- [EDGE\_TYPE\_PLANNER\_AVOIDS](../wiki/types.ui.editor#edge_type_planner_avoids)
-- [EDGE\_TYPE\_PLANNER\_LEADS\_TO](../wiki/types.ui.editor#edge_type_planner_leads_to)
-- [EDGE\_TYPE\_PLANNER\_RELEASES](../wiki/types.ui.editor#edge_type_planner_releases)
-- [EDGE\_TYPE\_PLANNER\_REQUIRES](../wiki/types.ui.editor#edge_type_planner_requires)
-- [IBaseEdge](../wiki/types.ui.editor#ibaseedge)
-- [IBaseNode](../wiki/types.ui.editor#ibasenode)
-- [IPort](../wiki/types.ui.editor#iport)
-- [NODE\_TYPE\_BOOL\_AND](../wiki/types.ui.editor#node_type_bool_and)
-- [NODE\_TYPE\_BOOL\_NOT](../wiki/types.ui.editor#node_type_bool_not)
-- [NODE\_TYPE\_BOOL\_OR](../wiki/types.ui.editor#node_type_bool_or)
-- [NODE\_TYPE\_BOOL\_XOR](../wiki/types.ui.editor#node_type_bool_xor)
-- [NODE\_TYPE\_CONSTANT](../wiki/types.ui.editor#node_type_constant)
-- [NODE\_TYPE\_DATA\_IF](../wiki/types.ui.editor#node_type_data_if)
-- [NODE\_TYPE\_DATA\_TO\_ON\_CHANGE](../wiki/types.ui.editor#node_type_data_to_on_change)
-- [NODE\_TYPE\_DATA\_TO\_ON\_TRUE](../wiki/types.ui.editor#node_type_data_to_on_true)
-- [NODE\_TYPE\_DATA\_TO\_TOKEN](../wiki/types.ui.editor#node_type_data_to_token)
-- [NODE\_TYPE\_EVENT\_TO\_DATA](../wiki/types.ui.editor#node_type_event_to_data)
-- [NODE\_TYPE\_FLOW\_IF](../wiki/types.ui.editor#node_type_flow_if)
-- [NODE\_TYPE\_FLOW\_OPERATION](../wiki/types.ui.editor#node_type_flow_operation)
-- [NODE\_TYPE\_FLOW\_SYNC](../wiki/types.ui.editor#node_type_flow_sync)
-- [NODE\_TYPE\_GROUP](../wiki/types.ui.editor#node_type_group)
-- [NODE\_TYPE\_MODULE](../wiki/types.ui.editor#node_type_module)
-- [NODE\_TYPE\_PLACE](../wiki/types.ui.editor#node_type_place)
-- [NODE\_TYPE\_START](../wiki/types.ui.editor#node_type_start)
-- [NODE\_TYPE\_TOKEN\_TO\_DATA](../wiki/types.ui.editor#node_type_token_to_data)
-- [NODE\_TYPE\_TRANSITION](../wiki/types.ui.editor#node_type_transition)
-- [NODE\_TYPE\_VAR](../wiki/types.ui.editor#node_type_var)
-- [NODE\_TYPE\_WAIT\_FOR](../wiki/types.ui.editor#node_type_wait_for)
-- [PE](../wiki/types.ui.editor#pe)
-- [PN](../wiki/types.ui.editor#pn)
-- [PORT\_ACTION\_FIRE](../wiki/types.ui.editor#port_action_fire)
-- [PORT\_ACTION\_FIRED](../wiki/types.ui.editor#port_action_fired)
-- [PORT\_ACTION\_LOCK](../wiki/types.ui.editor#port_action_lock)
-- [PORT\_ACTION\_RELEASE](../wiki/types.ui.editor#port_action_release)
-- [PORT\_AVOID\_TOKEN](../wiki/types.ui.editor#port_avoid_token)
-- [PORT\_CONSUME\_TOKEN](../wiki/types.ui.editor#port_consume_token)
-- [PORT\_DATA](../wiki/types.ui.editor#port_data)
-- [PORT\_EVENT](../wiki/types.ui.editor#port_event)
-- [PORT\_FLOW\_OP\_DONE](../wiki/types.ui.editor#port_flow_op_done)
-- [PORT\_FLOW\_OP\_ERROR](../wiki/types.ui.editor#port_flow_op_error)
-- [PORT\_FLOW\_OP\_EXECUTE](../wiki/types.ui.editor#port_flow_op_execute)
-- [PORT\_FUNCTION](../wiki/types.ui.editor#port_function)
-- [PORT\_PLACE](../wiki/types.ui.editor#port_place)
-- [PORT\_PRODUCE\_TOKEN](../wiki/types.ui.editor#port_produce_token)
-- [PORT\_REQUIRE\_TOKEN](../wiki/types.ui.editor#port_require_token)
-- [PORT\_SERVICE\_DONE](../wiki/types.ui.editor#port_service_done)
-- [PORT\_SERVICE\_ERROR](../wiki/types.ui.editor#port_service_error)
-- [PORT\_SERVICE\_RESULT](../wiki/types.ui.editor#port_service_result)
-- [TRenderConfigureServicePage](../wiki/types.ui.editor#trenderconfigureservicepage)
-- [VALID\_ACTION\_PORTS](../wiki/types.ui.editor#valid_action_ports)
-- [VALID\_BASE\_PORTS](../wiki/types.ui.editor#valid_base_ports)
-- [VALID\_EDGES](../wiki/types.ui.editor#valid_edges)
-- [VALID\_FLOW\_PORTS](../wiki/types.ui.editor#valid_flow_ports)
-- [VALID\_NODES](../wiki/types.ui.editor#valid_nodes)
-- [VALID\_PETRINET\_PORTS](../wiki/types.ui.editor#valid_petrinet_ports)
-- [VALID\_PORTS](../wiki/types.ui.editor#valid_ports)
-- [VALID\_SERVICE\_PORTS](../wiki/types.ui.editor#valid_service_ports)
-
-### Namespaces
+## Namespaces
 
 - [callbacks](../wiki/types.ui.editor.callbacks)
 - [edges](../wiki/types.ui.editor.edges)
 - [nodes](../wiki/types.ui.editor.nodes)
 
-### Interfaces
+## Interfaces
 
 - [IServiceEditPage](../wiki/types.ui.editor.IServiceEditPage)
-
-### Type Aliases
-
-- [TGetPorts](../wiki/types.ui.editor#tgetports)
-- [TServiceGetPortsReturn](../wiki/types.ui.editor#tservicegetportsreturn)
 
 ## References
 
@@ -510,7 +432,7 @@ Re-exports [VALID_SERVICE_PORTS](../wiki/types.ui.editor.nodes#valid_service_por
 
 ### TGetPorts
 
-Ƭ **TGetPorts**<`T`, `Extension`\>: (`options?`: [`IRenderData`](../wiki/types.ui.IRenderData) & { `input`: `T`  } & `Extension`) => `Promise`<[`TServiceGetPortsReturn`](../wiki/types.ui.editor#tservicegetportsreturn)\>
+ **TGetPorts**<`T`, `Extension`\>: (`options?`: [`IRenderData`](../wiki/types.ui.IRenderData) & { `input`: `T`  } & `Extension`) => `Promise`<[`TServiceGetPortsReturn`](../wiki/types.ui.editor#tservicegetportsreturn)\>
 
 #### Type parameters
 
@@ -521,7 +443,7 @@ Re-exports [VALID_SERVICE_PORTS](../wiki/types.ui.editor.nodes#valid_service_por
 
 #### Type declaration
 
-▸ (`options?`): `Promise`<[`TServiceGetPortsReturn`](../wiki/types.ui.editor#tservicegetportsreturn)\>
+(`options?`): `Promise`<[`TServiceGetPortsReturn`](../wiki/types.ui.editor#tservicegetportsreturn)\>
 
 Function, used to define the Ports of a service.
 
@@ -535,15 +457,11 @@ Function, used to define the Ports of a service.
 
 `Promise`<[`TServiceGetPortsReturn`](../wiki/types.ui.editor#tservicegetportsreturn)\>
 
-#### Defined in
-
-[lib/types/ui/editor/IServiceEditPage.ts:29](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/editor/IServiceEditPage.ts#L29)
-
 ___
 
 ### TServiceGetPortsReturn
 
-Ƭ **TServiceGetPortsReturn**: `Object`
+ **TServiceGetPortsReturn**: `Object`
 
 Type to define the Ports of a UI:
 
@@ -553,7 +471,3 @@ Type to define the Ports of a UI:
 | :------ | :------ |
 | `inputs` | { `id`: `string` ; `label`: `string` ; `type?`: [`PORT_DATA`](../wiki/types.ui.editor.nodes#port_data-1) \| [`PORT_FUNCTION`](../wiki/types.ui.editor.nodes#port_function-1)  }[] |
 | `outputs` | { `id`: `string` ; `label`: `string` ; `type?`: [`PORT_DATA`](../wiki/types.ui.editor.nodes#port_data-1) \| [`PORT_FUNCTION`](../wiki/types.ui.editor.nodes#port_function-1)  }[] |
-
-#### Defined in
-
-[lib/types/ui/editor/IServiceEditPage.ts:13](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/editor/IServiceEditPage.ts#L13)

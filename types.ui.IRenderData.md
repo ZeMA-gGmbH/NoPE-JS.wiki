@@ -10,31 +10,17 @@ Helper for the provided data:
 
   ↳ [`IDynamicUiRenderData`](../wiki/types.ui.IDynamicUiRenderData)
 
-## Table of contents
-
-### Properties
-
-- [dispatcher](../wiki/types.ui.IRenderData#dispatcher)
-- [helpers](../wiki/types.ui.IRenderData#helpers)
-- [libraries](../wiki/types.ui.IRenderData#libraries)
-- [logger](../wiki/types.ui.IRenderData#logger)
-- [session](../wiki/types.ui.IRenderData#session)
-
 ## Properties
 
 ### dispatcher
 
-• **dispatcher**: [`INopeDispatcher`](../wiki/dispatcher.INopeDispatcher)
-
-#### Defined in
-
-[lib/types/ui/helpers.interface.ts:523](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/helpers.interface.ts#L523)
+ **dispatcher**: [`INopeDispatcher`](../wiki/dispatcher.INopeDispatcher)
 
 ___
 
 ### helpers
 
-• **helpers**: `Object`
+ **helpers**: `Object`
 
 #### Type declaration
 
@@ -75,38 +61,22 @@ ___
 | `url.getObjectFromQuery` | [object Object] |
 | `url.getObjectFromQueryWithSchema` | [object Object] |
 
-#### Defined in
-
-[lib/types/ui/helpers.interface.ts:229](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/helpers.interface.ts#L229)
-
 ___
 
 ### libraries
 
-• **libraries**: [`TLibraries`](../wiki/types.ui#tlibraries)
-
-#### Defined in
-
-[lib/types/ui/helpers.interface.ts:524](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/helpers.interface.ts#L524)
+ **libraries**: [`TLibraries`](../wiki/types.ui#tlibraries)
 
 ___
 
 ### logger
 
-• **logger**: [`ILogger`](../wiki/logger.ILogger)
-
-#### Defined in
-
-[lib/types/ui/helpers.interface.ts:522](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/helpers.interface.ts#L522)
+ **logger**: [`ILogger`](../wiki/logger.ILogger)
 
 ___
 
 ### session
 
-• **session**: [`IUiDefinition`](../wiki/types.ui.IUiDefinition)
+ **session**: [`IUiDefinition`](../wiki/types.ui.IUiDefinition)
 
 Contains the information about the session.
-
-#### Defined in
-
-[lib/types/ui/helpers.interface.ts:521](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/ui/helpers.interface.ts#L521)

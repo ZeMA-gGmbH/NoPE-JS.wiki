@@ -77,68 +77,31 @@ logger.error("hello from 'error' level")
 
 As you can see you are able to change the log level.
 
-## Table of contents
-
-### Classes
+## Classes
 
 - [LoggerAsEventEmitter](../wiki/logger.LoggerAsEventEmitter)
 
-### Interfaces
+## Interfaces
 
 - [ILogger](../wiki/logger.ILogger)
-
-### Type Aliases
-
-- [LoggerLevel](../wiki/logger#loggerlevel)
-- [TCallback](../wiki/logger#tcallback)
-- [TCallbackWithLevel](../wiki/logger#tcallbackwithlevel)
-- [ValidLoggerDefinition](../wiki/logger#validloggerdefinition)
-
-### Variables
-
-- [DEBUG](../wiki/logger#debug)
-- [ERROR](../wiki/logger#error)
-- [INFO](../wiki/logger#info)
-- [LEVELS](../wiki/logger#levels)
-- [LoggerLevels](../wiki/logger#loggerlevels)
-- [TRACE](../wiki/logger#trace)
-- [WARN](../wiki/logger#warn)
-
-### Functions
-
-- [defineNopeLogger](../wiki/logger#definenopelogger)
-- [enableFor](../wiki/logger#enablefor)
-- [enabledFor](../wiki/logger#enabledfor)
-- [generateLogfilePath](../wiki/logger#generatelogfilepath)
-- [getCentralNopeLogger](../wiki/logger#getcentralnopelogger)
-- [getLogerAsEventEmitter](../wiki/logger#getlogeraseventemitter)
-- [getNopeLogger](../wiki/logger#getnopelogger)
-- [setGlobalLoggerLevel](../wiki/logger#setgloballoggerlevel)
-- [shouldLog](../wiki/logger#shouldlog)
-- [useEventLogger](../wiki/logger#useeventlogger)
-- [useLogFile](../wiki/logger#uselogfile)
 
 ## Type Aliases
 
 ### LoggerLevel
 
-Ƭ **LoggerLevel**: ``"error"`` \| ``"warn"`` \| ``"info"`` \| ``"debug"`` \| ``"trace"``
+ **LoggerLevel**: ``"error"`` \| ``"warn"`` \| ``"info"`` \| ``"debug"`` \| ``"trace"``
 
 Contains the Valid Types of the Loger.
-
-#### Defined in
-
-[lib/logger/nopeLogger.ts:123](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/nopeLogger.ts#L123)
 
 ___
 
 ### TCallback
 
-Ƭ **TCallback**: (`name`: `string`, `msg`: `string`) => `void`
+ **TCallback**: (`name`: `string`, `msg`: `string`) => `void`
 
 #### Type declaration
 
-▸ (`name`, `msg`): `void`
+(`name`, `msg`): `void`
 
 ##### Parameters
 
@@ -151,19 +114,15 @@ ___
 
 `void`
 
-#### Defined in
-
-[lib/logger/eventLogging.ts:14](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/eventLogging.ts#L14)
-
 ___
 
 ### TCallbackWithLevel
 
-Ƭ **TCallbackWithLevel**: (`level`: [`LoggerLevel`](../wiki/logger#loggerlevel), `name`: `string`, `msg`: `string`) => `void`
+ **TCallbackWithLevel**: (`level`: [`LoggerLevel`](../wiki/logger#loggerlevel), `name`: `string`, `msg`: `string`) => `void`
 
 #### Type declaration
 
-▸ (`level`, `name`, `msg`): `void`
+(`level`, `name`, `msg`): `void`
 
 ##### Parameters
 
@@ -177,63 +136,43 @@ ___
 
 `void`
 
-#### Defined in
-
-[lib/logger/eventLogging.ts:15](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/eventLogging.ts#L15)
-
 ___
 
 ### ValidLoggerDefinition
 
-Ƭ **ValidLoggerDefinition**: [`ILogger`](../wiki/logger.ILogger) \| [`LoggerLevel`](../wiki/logger#loggerlevel) \| ``false``
+ **ValidLoggerDefinition**: [`ILogger`](../wiki/logger.ILogger) \| [`LoggerLevel`](../wiki/logger#loggerlevel) \| ``false``
 
 The valid defintion types for the logger.
-
-#### Defined in
-
-[lib/logger/getLogger.ts:45](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/getLogger.ts#L45)
 
 ## Variables
 
 ### DEBUG
 
-• `Const` **DEBUG**: `any`
+ `Const` **DEBUG**: `any`
 
 Debug Logger-Level
-
-#### Defined in
-
-[lib/logger/index.browser.ts:76](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/index.browser.ts#L76)
 
 ___
 
 ### ERROR
 
-• `Const` **ERROR**: `any`
+ `Const` **ERROR**: `any`
 
 Error Logger-Level
-
-#### Defined in
-
-[lib/logger/index.browser.ts:88](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/index.browser.ts#L88)
 
 ___
 
 ### INFO
 
-• `Const` **INFO**: `any`
+ `Const` **INFO**: `any`
 
 Info Logger-Level
-
-#### Defined in
-
-[lib/logger/index.browser.ts:80](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/index.browser.ts#L80)
 
 ___
 
 ### LEVELS
 
-• `Const` **LEVELS**: `Object`
+ `Const` **LEVELS**: `Object`
 
 The valid log-levels
 
@@ -247,51 +186,35 @@ The valid log-levels
 | `trace` | `any` |
 | `warn` | `any` |
 
-#### Defined in
-
-[lib/logger/index.browser.ts:93](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/index.browser.ts#L93)
-
 ___
 
 ### LoggerLevels
 
-• `Const` **LoggerLevels**: `string`[]
+ `Const` **LoggerLevels**: `string`[]
 
 Array containg the Valid Types of the Loger. see [LoggerLevel](../wiki/logger#loggerlevel)
-
-#### Defined in
-
-[lib/logger/nopeLogger.ts:127](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/nopeLogger.ts#L127)
 
 ___
 
 ### TRACE
 
-• `Const` **TRACE**: `any`
+ `Const` **TRACE**: `any`
 
 Tracing Logger-Level
-
-#### Defined in
-
-[lib/logger/index.browser.ts:72](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/index.browser.ts#L72)
 
 ___
 
 ### WARN
 
-• `Const` **WARN**: `any`
+ `Const` **WARN**: `any`
 
 Warn Logger-Level
-
-#### Defined in
-
-[lib/logger/index.browser.ts:84](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/index.browser.ts#L84)
 
 ## Functions
 
 ### defineNopeLogger
 
-▸ **defineNopeLogger**(`param`, `defaultName`): [`ILogger`](../wiki/logger.ILogger)
+**defineNopeLogger**(`param`, `defaultName`): [`ILogger`](../wiki/logger.ILogger)
 
 Helper to define a Logger based on the given Logger-Definition.
 Based on the type, a new logger is created ("LoggerLevel"), the
@@ -314,15 +237,11 @@ M.Karkowski
 
 [`ILogger`](../wiki/logger.ILogger)
 
-#### Defined in
-
-[lib/logger/getLogger.ts:58](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/getLogger.ts#L58)
-
 ___
 
 ### enableFor
 
-▸ **enableFor**(`logger`, `lvl`): `void`
+**enableFor**(`logger`, `lvl`): `void`
 
 Enables the Logger for the desired Level.
 
@@ -337,15 +256,11 @@ Enables the Logger for the desired Level.
 
 `void`
 
-#### Defined in
-
-[lib/logger/nopeLogger.ts:202](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/nopeLogger.ts#L202)
-
 ___
 
 ### enabledFor
 
-▸ **enabledFor**(`logger`, `lvl?`): `boolean` \| [`LoggerLevel`](../wiki/logger#loggerlevel)
+**enabledFor**(`logger`, `lvl?`): `boolean` \| [`LoggerLevel`](../wiki/logger#loggerlevel)
 
 Tests if the Logger is enabled for the level, or extracts the level.
 
@@ -360,15 +275,11 @@ Tests if the Logger is enabled for the level, or extracts the level.
 
 `boolean` \| [`LoggerLevel`](../wiki/logger#loggerlevel)
 
-#### Defined in
-
-[lib/logger/nopeLogger.ts:185](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/nopeLogger.ts#L185)
-
 ___
 
 ### generateLogfilePath
 
-▸ **generateLogfilePath**(`name`): `string`
+**generateLogfilePath**(`name`): `string`
 
 Generates a Log-File Path based on the given name with the following format:
 /logs/{name}_{date}.log
@@ -389,15 +300,11 @@ Generates a Log-File Path based on the given name with the following format:
 
 `string`
 
-#### Defined in
-
-[lib/logger/fileLogging.ts:37](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/fileLogging.ts#L37)
-
 ___
 
 ### getCentralNopeLogger
 
-▸ **getCentralNopeLogger**(): `NopeLogger`
+**getCentralNopeLogger**(): `NopeLogger`
 
 Return the central loger. This logger is a singleton (see [getSingleton](../wiki/helpers.singletons#getsingleton))
 
@@ -413,29 +320,21 @@ M.Karkowski
 
 A Returns the Logger NopeLogger
 
-#### Defined in
-
-[lib/logger/getLogger.ts:20](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/getLogger.ts#L20)
-
 ___
 
 ### getLogerAsEventEmitter
 
-▸ **getLogerAsEventEmitter**(): [`LoggerAsEventEmitter`](../wiki/logger.LoggerAsEventEmitter)
+**getLogerAsEventEmitter**(): [`LoggerAsEventEmitter`](../wiki/logger.LoggerAsEventEmitter)
 
 #### Returns
 
 [`LoggerAsEventEmitter`](../wiki/logger.LoggerAsEventEmitter)
 
-#### Defined in
-
-[lib/logger/eventLogging.ts:109](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/eventLogging.ts#L109)
-
 ___
 
 ### getNopeLogger
 
-▸ **getNopeLogger**(`name`, `level?`): [`ILogger`](../wiki/logger.ILogger)
+**getNopeLogger**(`name`, `level?`): [`ILogger`](../wiki/logger.ILogger)
 
 Helper Function, to create a Logger. Therefore it uses a specific Level and a Lable of the
 Logger. The Logger-Level can be overwritten by the central-logger see [getCentralNopeLogger](../wiki/logger#getcentralnopelogger)
@@ -455,15 +354,11 @@ Logger. The Logger-Level can be overwritten by the central-logger see [getCentra
 
 Returns a Logger.
 
-#### Defined in
-
-[lib/logger/getLogger.ts:38](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/getLogger.ts#L38)
-
 ___
 
 ### setGlobalLoggerLevel
 
-▸ **setGlobalLoggerLevel**(`level`): `void`
+**setGlobalLoggerLevel**(`level`): `void`
 
 Helper Function to set the general Logger Level.
 
@@ -477,15 +372,11 @@ Helper Function to set the general Logger Level.
 
 `void`
 
-#### Defined in
-
-[lib/logger/setGlobalLoggerLevel.ts:16](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/setGlobalLoggerLevel.ts#L16)
-
 ___
 
 ### shouldLog
 
-▸ **shouldLog**(`loggerLevel`, `messageLevel`): `boolean`
+**shouldLog**(`loggerLevel`, `messageLevel`): `boolean`
 
 Helper to test if the message would be logged.
 
@@ -500,15 +391,11 @@ Helper to test if the message would be logged.
 
 `boolean`
 
-#### Defined in
-
-[lib/logger/nopeLogger.ts:212](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/nopeLogger.ts#L212)
-
 ___
 
 ### useEventLogger
 
-▸ **useEventLogger**(): [`LoggerAsEventEmitter`](../wiki/logger.LoggerAsEventEmitter)
+**useEventLogger**(): [`LoggerAsEventEmitter`](../wiki/logger.LoggerAsEventEmitter)
 
 Function to use a log file instead of the console log.
 
@@ -518,15 +405,11 @@ Function to use a log file instead of the console log.
 
 [`LoggerAsEventEmitter`](../wiki/logger.LoggerAsEventEmitter)
 
-#### Defined in
-
-[lib/logger/eventLogging.ts:121](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/eventLogging.ts#L121)
-
 ___
 
 ### useLogFile
 
-▸ **useLogFile**(`pathToFile?`, `bufferSize?`): () => `Promise`<`void`\>
+**useLogFile**(`pathToFile?`, `bufferSize?`): () => `Promise`<`void`\>
 
 Function to use a log file instead of the console log.
 
@@ -551,12 +434,8 @@ M.Karkowski
 
 `fn`
 
-▸ (): `Promise`<`void`\>
+(): `Promise`<`void`\>
 
 ##### Returns
 
 `Promise`<`void`\>
-
-#### Defined in
-
-[lib/logger/fileLogging.ts:50](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/logger/fileLogging.ts#L50)

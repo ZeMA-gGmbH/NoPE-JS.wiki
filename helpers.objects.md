@@ -2,39 +2,11 @@
 
 [helpers](../wiki/helpers).objects
 
-## Table of contents
-
-### Variables
-
-- [SPLITCHAR](../wiki/helpers.objects#splitchar)
-
-### Functions
-
-- [convertData](../wiki/helpers.objects#convertdata)
-- [copy](../wiki/helpers.objects#copy)
-- [deepAssign](../wiki/helpers.objects#deepassign)
-- [deepClone](../wiki/helpers.objects#deepclone)
-- [deepEqual](../wiki/helpers.objects#deepequal)
-- [deflattenObject](../wiki/helpers.objects#deflattenobject)
-- [flattenObject](../wiki/helpers.objects#flattenobject)
-- [flattenObjectType](../wiki/helpers.objects#flattenobjecttype)
-- [getType](../wiki/helpers.objects#gettype)
-- [isFloat](../wiki/helpers.objects#isfloat)
-- [isInt](../wiki/helpers.objects#isint)
-- [isObject](../wiki/helpers.objects#isobject)
-- [isObjectOrArray](../wiki/helpers.objects#isobjectorarray)
-- [keepPropertiesOfObject](../wiki/helpers.objects#keeppropertiesofobject)
-- [objectToMap](../wiki/helpers.objects#objecttomap)
-- [recursiveForEach](../wiki/helpers.objects#recursiveforeach)
-- [rgetattr](../wiki/helpers.objects#rgetattr)
-- [rqueryAttr](../wiki/helpers.objects#rqueryattr)
-- [rsetattr](../wiki/helpers.objects#rsetattr)
-
 ## Variables
 
 ### SPLITCHAR
 
-• `Const` **SPLITCHAR**: ``"/"``
+ `Const` **SPLITCHAR**: ``"/"``
 
 **`Author`**
 
@@ -48,15 +20,11 @@ m.karkowski@zema.de
 
 [description]
 
-#### Defined in
-
-[lib/helpers/objectMethods.ts:7](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L7)
-
 ## Functions
 
 ### convertData
 
-▸ **convertData**<`T`\>(`data`, `props`): `T`[]
+**convertData**<`T`\>(`data`, `props`): `T`[]
 
 Helper to query data from an object.
 
@@ -137,15 +105,11 @@ let result = convert_data(data, [
 
 Returns an array
 
-#### Defined in
-
-[lib/helpers/objectMethods.ts:189](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L189)
-
 ___
 
 ### copy
 
-▸ **copy**<`T`\>(`value`): `T`
+**copy**<`T`\>(`value`): `T`
 
 Copys the Object. Creates a Deep-Copy
 of the Function
@@ -170,15 +134,11 @@ of the Function
 
 A Copy of the Value
 
-#### Defined in
-
-[lib/helpers/objectMethods.ts:327](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L327)
-
 ___
 
 ### deepAssign
 
-▸ **deepAssign**(`target`, `source`): `any`
+**deepAssign**(`target`, `source`): `any`
 
 Function for deeply assigning
 
@@ -195,15 +155,11 @@ Function for deeply assigning
 
 `any`
 
-#### Defined in
-
-[lib/helpers/objectMethods.ts:651](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L651)
-
 ___
 
 ### deepClone
 
-▸ **deepClone**<`T`\>(`obj`): `T`
+**deepClone**<`T`\>(`obj`): `T`
 
 Function to deeply clone the given object.
 
@@ -231,15 +187,11 @@ M.Karkowski
 
 {T}
 
-#### Defined in
-
-[lib/helpers/objectMethods.ts:670](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L670)
-
 ___
 
 ### deepEqual
 
-▸ **deepEqual**(`a`, `b`): `boolean`
+**deepEqual**(`a`, `b`): `boolean`
 
 Compares deep a and b.
 
@@ -254,15 +206,11 @@ Compares deep a and b.
 
 `boolean`
 
-#### Defined in
-
-[lib/helpers/objectMethods.ts:712](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L712)
-
 ___
 
 ### deflattenObject
 
-▸ **deflattenObject**(`_flattenObject`, `options`): `any`
+**deflattenObject**(`_flattenObject`, `options`): `any`
 
 Deflattens an Dict Based Object. The Object it self is represented
 as Map, whereas the Key represents the path.
@@ -288,15 +236,11 @@ M.Karkowski
 
 {*}
 
-#### Defined in
-
-[lib/helpers/objectMethods.ts:615](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L615)
-
 ___
 
 ### flattenObject
 
-▸ **flattenObject**(`data`, `options?`): `Map`<`string`, `any`\>
+**flattenObject**(`data`, `options?`): `Map`<`string`, `any`\>
 
 Flattens an Object to a Map.
 
@@ -331,15 +275,11 @@ For Instance:
 
 The flatten Object
 
-#### Defined in
-
-[lib/helpers/objectMethods.ts:412](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L412)
-
 ___
 
 ### flattenObjectType
 
-▸ **flattenObjectType**(`data`, `options?`): `Map`<`string`, `string`\>
+**flattenObjectType**(`data`, `options?`): `Map`<`string`, `string`\>
 
 Exports the used Types of an Object. The result is the
 a Map, where the key represents the path and the value
@@ -368,15 +308,11 @@ M.Karkowski
 
 {Map<string, string>} key = path; value = type of element;
 
-#### Defined in
-
-[lib/helpers/objectMethods.ts:568](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L568)
-
 ___
 
 ### getType
 
-▸ **getType**(`obj`): `string`
+**getType**(`obj`): `string`
 
 Helper to get the Type of an Object.
 
@@ -390,15 +326,11 @@ Helper to get the Type of an Object.
 
 `string`
 
-#### Defined in
-
-[lib/helpers/objectMethods.ts:700](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L700)
-
 ___
 
 ### isFloat
 
-▸ **isFloat**(`value`): `boolean`
+**isFloat**(`value`): `boolean`
 
 Checks whether the Value is a Float
 
@@ -416,15 +348,11 @@ Checks whether the Value is a Float
 
 Result
 
-#### Defined in
-
-[lib/helpers/objectMethods.ts:315](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L315)
-
 ___
 
 ### isInt
 
-▸ **isInt**(`value`): `boolean`
+**isInt**(`value`): `boolean`
 
 Checks whether the Value is an Integer
 
@@ -442,15 +370,11 @@ Checks whether the Value is an Integer
 
 Result
 
-#### Defined in
-
-[lib/helpers/objectMethods.ts:304](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L304)
-
 ___
 
 ### isObject
 
-▸ **isObject**(`value`): `boolean`
+**isObject**(`value`): `boolean`
 
 Checks whether the Value is an Object
 
@@ -467,16 +391,12 @@ Checks whether the Value is an Object
 `boolean`
 
 Flag showing whether the Presented Data is an Object
-
-#### Defined in
-
-[lib/helpers/objectMethods.ts:370](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L370)
 
 ___
 
 ### isObjectOrArray
 
-▸ **isObjectOrArray**(`value`): `boolean`
+**isObjectOrArray**(`value`): `boolean`
 
 Checks whether the Value is an Object
 
@@ -494,15 +414,11 @@ Checks whether the Value is an Object
 
 Flag showing whether the Presented Data is an Object
 
-#### Defined in
-
-[lib/helpers/objectMethods.ts:387](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L387)
-
 ___
 
 ### keepPropertiesOfObject
 
-▸ **keepPropertiesOfObject**(`obj`, `properties`): `any`
+**keepPropertiesOfObject**(`obj`, `properties`): `any`
 
 Function to adapt the Object and only return a specific amount of elements.
 
@@ -517,15 +433,11 @@ Function to adapt the Object and only return a specific amount of elements.
 
 `any`
 
-#### Defined in
-
-[lib/helpers/objectMethods.ts:777](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L777)
-
 ___
 
 ### objectToMap
 
-▸ **objectToMap**(`_obj`): `Map`<`string`, `any`\>
+**objectToMap**(`_obj`): `Map`<`string`, `any`\>
 
 Function Converts a Object to a Map.
 
@@ -541,15 +453,11 @@ Function Converts a Object to a Map.
 
 `Map`<`string`, `any`\>
 
-#### Defined in
-
-[lib/helpers/objectMethods.ts:347](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L347)
-
 ___
 
 ### recursiveForEach
 
-▸ **recursiveForEach**(`obj`, `prefix?`, `dataCallback`, `_SPLITCHAR?`, `_callOnlyOnValues?`, `_maxDepth?`, `_parent?`, `_level?`): `any`
+**recursiveForEach**(`obj`, `prefix?`, `dataCallback`, `_SPLITCHAR?`, `_callOnlyOnValues?`, `_maxDepth?`, `_parent?`, `_level?`): `any`
 
 Function, that will iterate over an object.
 It will call the callback on every element.
@@ -579,15 +487,11 @@ M.Karkowski
 
 {*}
 
-#### Defined in
-
-[lib/helpers/objectMethods.ts:470](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L470)
-
 ___
 
 ### rgetattr
 
-▸ **rgetattr**<`T`\>(`_data`, `_path`, `_default?`, `_SPLITCHAR?`): `T` \| ``null``
+**rgetattr**<`T`\>(`_data`, `_path`, `_default?`, `_SPLITCHAR?`): `T` \| ``null``
 
 Function to recurvely get an Attribute of the Object.
 
@@ -620,15 +524,11 @@ data = [{a:1},{a:2}]; rgetattr(data, "0/a") -> 0; rgetattr(data,"hallo", "defaul
 
 The extracted data.
 
-#### Defined in
-
-[lib/helpers/objectMethods.ts:27](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L27)
-
 ___
 
 ### rqueryAttr
 
-▸ **rqueryAttr**<`T`\>(`data`, `query`): { `data`: `T` ; `path`: `string`  }[]
+**rqueryAttr**<`T`\>(`data`, `query`): { `data`: `T` ; `path`: `string`  }[]
 
 Helper to query data from an object.
 
@@ -657,15 +557,11 @@ data = [{a:1},{a:2}]; rqueryAttr(data, "+/a") -> [{path: "0/a", data: 0},{path: 
 
 Returns an array
 
-#### Defined in
-
-[lib/helpers/objectMethods.ts:77](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L77)
-
 ___
 
 ### rsetattr
 
-▸ **rsetattr**(`_data`, `_path`, `_value`, `_SPLITCHAR?`): `void`
+**rsetattr**(`_data`, `_path`, `_value`, `_SPLITCHAR?`): `void`
 
 Function to Set recursely a Attribute of an Object
 
@@ -687,7 +583,3 @@ M.Karkowski
 #### Returns
 
 `void`
-
-#### Defined in
-
-[lib/helpers/objectMethods.ts:254](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/helpers/objectMethods.ts#L254)

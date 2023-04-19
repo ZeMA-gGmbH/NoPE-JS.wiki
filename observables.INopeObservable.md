@@ -227,49 +227,19 @@ This code results in:
 
 - [`NopeObservable`](../wiki/observables.NopeObservable)
 
-## Table of contents
-
-### Properties
-
-- [\_value](../wiki/observables.INopeObservable#_value)
-- [disablePublishing](../wiki/observables.INopeObservable#disablepublishing)
-- [getter](../wiki/observables.INopeObservable#getter)
-- [hasSubscriptions](../wiki/observables.INopeObservable#hassubscriptions)
-- [id](../wiki/observables.INopeObservable#id)
-- [observable](../wiki/observables.INopeObservable#observable)
-- [observerLength](../wiki/observables.INopeObservable#observerlength)
-- [options](../wiki/observables.INopeObservable#options)
-- [setter](../wiki/observables.INopeObservable#setter)
-
-### Methods
-
-- [dispose](../wiki/observables.INopeObservable#dispose)
-- [emit](../wiki/observables.INopeObservable#emit)
-- [forcePublish](../wiki/observables.INopeObservable#forcepublish)
-- [getContent](../wiki/observables.INopeObservable#getcontent)
-- [once](../wiki/observables.INopeObservable#once)
-- [setContent](../wiki/observables.INopeObservable#setcontent)
-- [subscribe](../wiki/observables.INopeObservable#subscribe)
-- [waitFor](../wiki/observables.INopeObservable#waitfor)
-- [waitForUpdate](../wiki/observables.INopeObservable#waitforupdate)
-
 ## Properties
 
 ### \_value
 
-• **\_value**: `T`
+ **\_value**: `T`
 
 Accessor to the currently stored value.
-
-#### Defined in
-
-[lib/types/nope/nopeObservable.interface.ts:310](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeObservable.interface.ts#L310)
 
 ___
 
 ### disablePublishing
 
-• **disablePublishing**: `boolean`
+ **disablePublishing**: `boolean`
 
 Flag to Disable Publishing of the emitter. This results in 
 **not** inform the relevant subscriber / observers.
@@ -278,19 +248,15 @@ Flag to Disable Publishing of the emitter. This results in
 
 [INopeEventEmitter](../wiki/eventEmitter.INopeEventEmitter).[disablePublishing](../wiki/eventEmitter.INopeEventEmitter#disablepublishing)
 
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:204](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L204)
-
 ___
 
 ### getter
 
-• **getter**: (`value`: `T`) => `G`
+ **getter**: (`value`: `T`) => `G`
 
 #### Type declaration
 
-▸ (`value`): `G`
+(`value`): `G`
 
 Helper to transform the data using a getter.
 
@@ -308,15 +274,11 @@ Helper to transform the data using a getter.
 
 [INopeEventEmitter](../wiki/eventEmitter.INopeEventEmitter).[getter](../wiki/eventEmitter.INopeEventEmitter#getter)
 
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:189](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L189)
-
 ___
 
 ### hasSubscriptions
 
-• `Readonly` **hasSubscriptions**: `boolean`
+ `Readonly` **hasSubscriptions**: `boolean`
 
 Flag, showing if there exists any subscription this particular observer.
 
@@ -324,15 +286,11 @@ Flag, showing if there exists any subscription this particular observer.
 
 [INopeEventEmitter](../wiki/eventEmitter.INopeEventEmitter).[hasSubscriptions](../wiki/eventEmitter.INopeEventEmitter#hassubscriptions)
 
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:257](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L257)
-
 ___
 
 ### id
 
-• `Readonly` **id**: `string`
+ `Readonly` **id**: `string`
 
 An id of the Observable. This might be usefull for debugging.
 
@@ -340,29 +298,21 @@ An id of the Observable. This might be usefull for debugging.
 
 [INopeEventEmitter](../wiki/eventEmitter.INopeEventEmitter).[id](../wiki/eventEmitter.INopeEventEmitter#id)
 
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:159](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L159)
-
 ___
 
 ### observable
 
-• **observable**: `BehaviorSubject`<[`IObservableType`](../wiki/observables#iobservabletype)<`G`, `AD`\>\>
+ **observable**: `BehaviorSubject`<[`IObservableType`](../wiki/observables#iobservabletype)<`G`, `AD`\>\>
 
 The original Observable. Implemented by an Behaviour Subject.
 See here: https://www.learnrxjs.io/learn-rxjs/subjects/behaviorsubject
 for more details.
 
-#### Defined in
-
-[lib/types/nope/nopeObservable.interface.ts:305](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeObservable.interface.ts#L305)
-
 ___
 
 ### observerLength
 
-• `Readonly` **observerLength**: `number`
+ `Readonly` **observerLength**: `number`
 
 Returns the amout of interessed Subscribers / Observers.
 
@@ -370,15 +320,11 @@ Returns the amout of interessed Subscribers / Observers.
 
 [INopeEventEmitter](../wiki/eventEmitter.INopeEventEmitter).[observerLength](../wiki/eventEmitter.INopeEventEmitter#observerlength)
 
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:265](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L265)
-
 ___
 
 ### options
 
-• **options**: `any`
+ **options**: `any`
 
 options.
 
@@ -386,19 +332,15 @@ options.
 
 [INopeEventEmitter](../wiki/eventEmitter.INopeEventEmitter).[options](../wiki/eventEmitter.INopeEventEmitter#options)
 
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:164](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L164)
-
 ___
 
 ### setter
 
-• **setter**: (`value`: `S`, `options?`: `Partial`<`AD`\>) => { `data`: `T` ; `valid`: `boolean`  }
+ **setter**: (`value`: `S`, `options?`: `Partial`<`AD`\>) => { `data`: `T` ; `valid`: `boolean`  }
 
 #### Type declaration
 
-▸ (`value`, `options?`): `Object`
+(`value`, `options?`): `Object`
 
 Property, a custom setter.
 
@@ -429,15 +371,11 @@ If not required the setter must be set to `null`
 
 [INopeEventEmitter](../wiki/eventEmitter.INopeEventEmitter).[setter](../wiki/eventEmitter.INopeEventEmitter#setter)
 
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:176](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L176)
-
 ## Methods
 
 ### dispose
 
-▸ **dispose**(): `void`
+**dispose**(): `void`
 
 Function, used to dispose the observable.
 Every item will be unsubscribed.
@@ -450,15 +388,11 @@ Every item will be unsubscribed.
 
 [INopeEventEmitter](../wiki/eventEmitter.INopeEventEmitter).[dispose](../wiki/eventEmitter.INopeEventEmitter#dispose)
 
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:210](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L210)
-
 ___
 
 ### emit
 
-▸ **emit**(`value`, `options?`): `boolean`
+**emit**(`value`, `options?`): `boolean`
 
 Function to update the Content
 
@@ -477,15 +411,11 @@ Function to update the Content
 
 [INopeEventEmitter](../wiki/eventEmitter.INopeEventEmitter).[emit](../wiki/eventEmitter.INopeEventEmitter#emit)
 
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:198](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L198)
-
 ___
 
 ### forcePublish
 
-▸ **forcePublish**(`options?`): `boolean`
+**forcePublish**(`options?`): `boolean`
 
 Function to Force an Update.
 
@@ -499,15 +429,11 @@ Function to Force an Update.
 
 `boolean`
 
-#### Defined in
-
-[lib/types/nope/nopeObservable.interface.ts:327](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeObservable.interface.ts#L327)
-
 ___
 
 ### getContent
 
-▸ **getContent**(): `G`
+**getContent**(): `G`
 
 Function to extract the Content.
 If a Getter is provided, the [getter](../wiki/eventEmitter.INopeEventEmitter#getter) will be used
@@ -517,15 +443,11 @@ to Transform the data.
 
 `G`
 
-#### Defined in
-
-[lib/types/nope/nopeObservable.interface.ts:334](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeObservable.interface.ts#L334)
-
 ___
 
 ### once
 
-▸ **once**(`func`, `options?`): [`INopeObserver`](../wiki/eventEmitter.INopeObserver)
+**once**(`func`, `options?`): [`INopeObserver`](../wiki/eventEmitter.INopeObserver)
 
 Creates a Subscription for the value of the Event Emitter. After one Update the Subscription will be deleted
 
@@ -544,15 +466,11 @@ Creates a Subscription for the value of the Event Emitter. After one Update the 
 
 [INopeEventEmitter](../wiki/eventEmitter.INopeEventEmitter).[once](../wiki/eventEmitter.INopeEventEmitter#once)
 
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:227](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L227)
-
 ___
 
 ### setContent
 
-▸ **setContent**(`value`, `options?`): `boolean`
+**setContent**(`value`, `options?`): `boolean`
 
 Function to update the Content
 
@@ -567,15 +485,11 @@ Function to update the Content
 
 `boolean`
 
-#### Defined in
-
-[lib/types/nope/nopeObservable.interface.ts:319](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeObservable.interface.ts#L319)
-
 ___
 
 ### subscribe
 
-▸ **subscribe**(`listener`, `options?`): [`INopeObserver`](../wiki/eventEmitter.INopeObserver)
+**subscribe**(`listener`, `options?`): [`INopeObserver`](../wiki/eventEmitter.INopeObserver)
 
 A Function to subscribe to updates of the Event Emitter.
 
@@ -594,15 +508,11 @@ A Function to subscribe to updates of the Event Emitter.
 
 [INopeEventEmitter](../wiki/eventEmitter.INopeEventEmitter).[subscribe](../wiki/eventEmitter.INopeEventEmitter#subscribe)
 
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:217](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L217)
-
 ___
 
 ### waitFor
 
-▸ **waitFor**(`testCallback?`, `options?`): `Promise`<`G`\>
+**waitFor**(`testCallback?`, `options?`): `Promise`<`G`\>
 
 Async Function to Wait for an Update until the given `testCallback` returns `true`.
 The `testCallback` defaultly test for `true`
@@ -624,15 +534,11 @@ Contains the Data, which firstly fullfilled the `testCallback`
 
 [INopeEventEmitter](../wiki/eventEmitter.INopeEventEmitter).[waitFor](../wiki/eventEmitter.INopeEventEmitter#waitfor)
 
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:240](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L240)
-
 ___
 
 ### waitForUpdate
 
-▸ **waitForUpdate**(`options?`): `Promise`<`G`\>
+**waitForUpdate**(`options?`): `Promise`<`G`\>
 
 Async Function to Wait for an Update. No specific condition must match. 
 The code will be just awaited until an updat is received.
@@ -650,7 +556,3 @@ The code will be just awaited until an updat is received.
 #### Inherited from
 
 [INopeEventEmitter](../wiki/eventEmitter.INopeEventEmitter).[waitForUpdate](../wiki/eventEmitter.INopeEventEmitter#waitforupdate)
-
-#### Defined in
-
-[lib/types/nope/nopeEventEmitter.interface.ts:252](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeEventEmitter.interface.ts#L252)

@@ -8,21 +8,11 @@
 
   ↳ [`IHostOverview`](../wiki/dispatcher.IHostOverview)
 
-## Table of contents
-
-### Properties
-
-- [cores](../wiki/types.nope.IHost#cores)
-- [cpu](../wiki/types.nope.IHost#cpu)
-- [name](../wiki/types.nope.IHost#name)
-- [os](../wiki/types.nope.IHost#os)
-- [ram](../wiki/types.nope.IHost#ram)
-
 ## Properties
 
 ### cores
 
-• **cores**: `number`
+ **cores**: `number`
 
 Number of Cores
 
@@ -30,15 +20,11 @@ Number of Cores
 
 M.Karkowski
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:36](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L36)
-
 ___
 
 ### cpu
 
-• **cpu**: `Object`
+ **cpu**: `Object`
 
 Some Details about the Model
 
@@ -54,35 +40,23 @@ M.Karkowski
 | `speed` | `number` |
 | `usage` | `number` |
 
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:42](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L42)
-
 ___
 
 ### name
 
-• **name**: `string`
-
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:58](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L58)
+ **name**: `string`
 
 ___
 
 ### os
 
-• **os**: `string`
-
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:49](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L49)
+ **os**: `string`
 
 ___
 
 ### ram
 
-• **ram**: `Object`
+ **ram**: `Object`
 
 #### Type declaration
 
@@ -91,7 +65,3 @@ ___
 | `free` | `number` |
 | `total` | `number` |
 | `usedPerc` | `number` |
-
-#### Defined in
-
-[lib/types/nope/nopeConnectivityManager.interface.ts:50](https://github.com/ZeMA-gGmbH/NoPE-JS/blob/c4c8613/lib/types/nope/nopeConnectivityManager.interface.ts#L50)

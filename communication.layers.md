@@ -2,9 +2,7 @@
 
 [communication](../wiki/communication).layers
 
-## Table of contents
-
-### Classes
+## Classes
 
 - [EventCommunicationInterface](../wiki/communication.layers.EventCommunicationInterface)
 - [IoSocketClientLayer](../wiki/communication.layers.IoSocketClientLayer)
